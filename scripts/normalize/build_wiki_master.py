@@ -75,12 +75,21 @@ def main() -> int:
             idx[key(z["title"])].append((z["issue_id"], zsid, z))
             if z["zebrack_title_id"]:
                 z_title_ids[z["zebrack_title_id"]].append((z["issue_id"], zsid, z))
+    zkeys = {k for k, v in idx.items() if any(a[1] == zsid for a in v)}
     last_with_contents = max((pos[i] for i in has_contents), default=-1)
 
     manga, pubs, periods = [], [], []
     for w in wiki:
         keys = {key(w["title"])} | {key(t) for cid in link.get(w["wiki_no"], []) for t in cands[cid]["raw_titles"].split(" | ")}
         apps = [a for k in keys for a in idx.get(k, [])]
+        if not any(a[1] == zsid for a in apps) and zkeys:
+            k0 = key(w["title"])
+            wn0 = names(w["creator"]) | names(w["original_creator"])
+            for zk in zkeys:
+                if len(k0) >= 3 and len(zk) >= 3 and zk.startswith(k0):
+                    for a in idx[zk]:
+                        if a[1] == zsid and (wn0 & names(a[2]["credit"] or "") or any(x in (a[2]["credit"] or "") for x in wn0)):
+                            apps.append(a)
         tids = {a[2]["zebrack_title_id"] for a in apps if a[1] == zsid and a[2].get("zebrack_title_id")}
         apps += [a for t in tids for a in z_title_ids[t]]
         seen, uniq = set(), []
@@ -113,11 +122,15 @@ def main() -> int:
         if w["end_status"] == "ongoing":
             latest = issues[last_with_contents]["issue_id"] if last_with_contents >= 0 else None
             ec = check(latest) if latest and (not ws or pos[latest] >= pos[ws]) else "no_contents_data"
+            notes_all = (w["notes"] or "") + (w["end_raw"] or "")
+            if ec == "absent" and any(t in notes_all for t in ("不定期", "隔週")) and app_issues \
+                    and pos[app_issues[-1]] >= last_with_contents - 52:
+                ec = "present_recent_irregular"  # 不定期・隔週連載: 直近52号以内に掲載あり
         else:
             ec = check(we)
         if sc == "absent" or ec == "absent":
             status = "unresolved"
-        elif sc == "present" and ec == "present":
+        elif sc == "present" and ec in ("present", "present_recent_irregular"):
             status = "probable_serialization"
         else:
             status = "possible_serialization"

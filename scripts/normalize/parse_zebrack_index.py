@@ -72,12 +72,21 @@ def main() -> int:
     if not d.exists():
         print("zebrack raw index not present; skip")
         return 0
+    # backnumber id (集英社公式一覧の id。合併号は後ろの号数のこともある) -> issue_id（合併号は前の号数）
+    official = {}
+    op = INTERIM / "shueisha_backnumber.csv"
+    if op.exists():
+        with open(op, encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                if r["parse_status"] == "ok":
+                    official[r["official_id"]] = f"JUMP-{int(r['issue_year']):04d}-{int(r['issue_number']):02d}"
     out = []
     for p in sorted(d.glob("*.bin")):
         m = re.match(r"(\d{4})-(\d{1,2})_(\d+)\.bin", p.name)
         if not m:
             continue
-        iid = f"JUMP-{int(m.group(1)):04d}-{int(m.group(2)):02d}"
+        iid = official.get(f"{m.group(1)}-{m.group(2)}") or official.get(f"{m.group(1)}-{int(m.group(2))}") \
+            or f"JUMP-{int(m.group(1)):04d}-{int(m.group(2)):02d}"
         try:
             rows = parse(p.read_bytes())
         except Exception as e:  # noqa: BLE001
@@ -86,7 +95,8 @@ def main() -> int:
             continue
         for n, r in enumerate(rows, 1):
             raw = r[3]
-            title = re.sub(r"[（(][^）)]*(カラー|読切|読み切り|特別|出張|休載|最終回|新連載|連載)[^）)]*[）)]", "", raw).strip()
+            title = re.sub(r"[（(][^）)]*(カラー|読切|読み切り|特別|出張|休載|最終回|新連載|連載)[^）)]*[）)]", "", raw)
+            title = re.sub(r"\s*(モノクロ版|カラー版)$", "", title).strip()
             out.append({"issue_id": iid, "zebrack_issue_id": m.group(3), "seq": n, "raw_title": raw, "title": title,
                         "credit": r.get(4), "start_page": r.get(6), "zebrack_title_id": r.get(7), "parse_status": "ok"})
     write_csv(INTERIM / "zebrack_contents.csv", out, ["issue_id", "zebrack_issue_id", "seq", "raw_title", "title", "credit",
