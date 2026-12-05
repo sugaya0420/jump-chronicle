@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import collections
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -26,9 +27,11 @@ ISSUE_FIELDS = [
     "issue_id", "magazine_id", "magazine_title", "issue_year", "issue_number", "combined_issue_number",
     "is_combined", "publication_date", "publication_date_combined_end", "release_date", "date_precision",
     "edition_type", "total_volume_number", "volume_number", "page_count", "price", "contents_available",
-    "contents_item_count", "manga_item_count", "source_id", "madb_issue_ids", "madb_date_published",
+    "contents_item_count", "manga_item_count", "contents_status", "contents_page_coverage", "source_id", "madb_issue_ids", "madb_date_published",
     "verification_status", "notes",
 ]
+# 目次細目が覆うページ数 / 総ページ数 がこれ未満なら partial（経験的閾値。docs/research_policy.md）
+PARTIAL_THRESHOLD = 0.8
 DISC_FIELDS = ["discrepancy_id", "entity_type", "entity_id", "field", "value_a", "source_a", "value_b", "source_b",
                "severity", "status", "note"]
 
@@ -38,6 +41,12 @@ def to_int(v):
         return int(str(v).strip())
     except (TypeError, ValueError):
         return None
+
+
+def issue_no(v):
+    """'42' / 'No.42' -> 42 (1.2.x では 'No.42' 表記がある)。それ以外の形は None（推測しない）。"""
+    m = re.fullmatch(r"\s*(?:No\.\s*)?(\d+)\s*", str(v)) if v is not None else None
+    return int(m.group(1)) if m else None
 
 
 def ymd(y, m, d):
@@ -68,7 +77,7 @@ def main() -> int:
 
     groups = collections.defaultdict(list)
     for r in recs:
-        y, n = to_int(r.get("yearDisplayed")), to_int(r.get("issueNumberDisplayed"))
+        y, n = to_int(r.get("yearDisplayed")), issue_no(r.get("issueNumberDisplayed"))
         groups[(y, n)].append(r)
 
     disc = []
@@ -85,12 +94,17 @@ def main() -> int:
         mag = madb_local_id(r0["isPartOf"])
         iid = f"{prefix}-{y:04d}-{n:02d}" if y and n else f"{prefix}-UNKNOWN-{madb_local_id(r0['@id'])}"
         # merge + conflict detection over the fields we publish
+        picked = {}
+
         def pick(field):
+            if field in picked:
+                return picked[field]
             vals = sorted({str(r.get(field)) for r in rs if r.get(field) not in (None, "")})
             if len(vals) > 1:
                 add_disc(iid, field, vals[0], " | ".join(vals[1:]), "major" if field in ("totalVolumeNumber", "dateReleased", "monthDisplayed", "dayDisplayed") else "minor",
                          f"MADB has {len(rs)} records for this issue: " + ",".join(madb_local_id(x['@id']) for x in rs))
-            return vals[0] if vals else None
+            picked[field] = vals[0] if vals else None
+            return picked[field]
         comb_flag = pick("combinedIssue")
         comb_no = pick("issueNumberDisplayedCombined")
         pub, prec = ymd(y, pick("monthDisplayed"), pick("dayDisplayed"))
@@ -112,16 +126,39 @@ def main() -> int:
             notes.append("MADB上は合併号だが相手号数の記載なし（未補完）")
         if pick("totalVolumeNumber") is None:
             notes.append("通巻番号なし")
+        # 目次データの完全性区分（complete は一次資料で全項目を確認した場合のみ。現段階では付与しない）
+        cov_ratio = None
+        pc = to_int(str(pick("numberOfPages") or "").rstrip("p"))
+        if items and pc:
+            pages = set()
+            for c in items:
+                try:
+                    a0 = int(float(c["page_start"]))
+                    b0 = int(float(c["page_end"] or c["page_start"]))
+                    pages |= set(range(a0, b0 + 1))
+                except ValueError:
+                    pass
+            cov_ratio = round(len(pages) / pc, 3)
+        per_rec = {tuple(sorted((c["title"], c["page_start"]) for c in contents.get(i, []))) for i in ids}
+        if not items:
+            cstatus = "missing"
+        elif len([x for x in per_rec if x]) > 1 or (cov_ratio is not None and cov_ratio > 1.05):
+            cstatus = "conflicting"
+        elif cov_ratio is not None and cov_ratio < PARTIAL_THRESHOLD:
+            cstatus = "partial"
+        else:
+            cstatus = "available_unverified"
         rows.append({
             "issue_id": iid, "magazine_id": lineage[mag]["magazine_id"], "magazine_title": lineage[mag]["title"],
             "issue_year": y, "issue_number": n,
-            "combined_issue_number": f"{n}-{to_int(comb_no)}" if comb_no else None,
+            "combined_issue_number": f"{n}-{issue_no(comb_no)}" if comb_no and issue_no(comb_no) else None,
             "is_combined": bool(comb_flag), "publication_date": pub, "publication_date_combined_end": comb_end,
             "release_date": rel, "date_precision": prec, "edition_type": "print",
             "total_volume_number": to_int(pick("totalVolumeNumber")), "volume_number": to_int(pick("volumeNumber")),
             "page_count": to_int(str(pick("numberOfPages") or "").rstrip("p")), "price": pick("price"),
             "contents_available": bool(items), "contents_item_count": len(items),
             "manga_item_count": sum(1 for c in items if c["genre"] == "マンガ作品"),
+            "contents_status": cstatus, "contents_page_coverage": cov_ratio,
             "source_id": sid, "madb_issue_ids": ";".join(ids), "madb_date_published": pick("datePublished"),
             "verification_status": "secondary_archive_bibliographic",
             "notes": "；".join(notes) or None,
@@ -179,7 +216,12 @@ def main() -> int:
             outliers.add(r["issue_id"])
     clean_tv = sorted(r["total_volume_number"] for r in tv_rows if r["issue_id"] not in outliers)
     clean_set = set(clean_tv)
-    missing_tv = [t for t in range(clean_tv[0], clean_tv[-1] + 1) if t not in clean_set] if clean_tv else []
+    # 欠番は「隣接する観測号の年差が1以内」の区間だけで数える（資料が何年も欠けている区間は収録範囲外として別扱い）
+    clean_rows = [r for r in tv_rows if r["issue_id"] not in outliers]
+    missing_tv = []
+    for p_, q_ in zip(clean_rows, clean_rows[1:]):
+        if q_["issue_year"] - p_["issue_year"] <= 1:
+            missing_tv += [t for t in range(p_["total_volume_number"] + 1, q_["total_volume_number"]) if t not in clean_set]
     date_gaps = []
     for p, q in zip(seq_all, seq_all[1:]):
         if not (p["publication_date"] and q["publication_date"] and p["date_precision"] == q["date_precision"] == "day"):
@@ -224,6 +266,7 @@ def main() -> int:
         per_year.append({
             "year": yv, "observed_physical_issues": len(yr),
             "observed_with_contents": sum(1 for r in yr if r["contents_available"]),
+            "contents_status_counts": dict(sorted(collections.Counter(r["contents_status"] for r in yr).items())),
             "first_issue_number_seen": min(covered) if covered else None, "max_issue_number_seen": max_no,
             "last_publication_date_seen": max((r["publication_date"] for r in yr), default=None),
             "issue_numbers_not_seen_below_max": missing_nums,
@@ -242,6 +285,7 @@ def main() -> int:
             "decade": f"{d0}s", "years": [ys[0]["year"], ys[-1]["year"]],
             "observed_physical_issues": sum(p["observed_physical_issues"] for p in ys),
             "observed_with_contents": sum(p["observed_with_contents"] for p in ys),
+            "contents_status_counts": dict(sorted(sum((collections.Counter(p["contents_status_counts"]) for p in ys), collections.Counter()).items())),
             "years_no_data": [p["year"] for p in ys if p["status"] == "no_data_in_source"],
             "years_gaps_detected": [p["year"] for p in ys if p["status"] == "gaps_detected"],
             "years_no_gap_detected": [p["year"] for p in ys if p["status"] == "no_gap_detected"],
@@ -255,6 +299,11 @@ def main() -> int:
         "source_id": sid, "reference_date": ref_date,
         "physical_issues_in_master": len(rows), "madb_issue_records": len(recs),
         "issues_with_contents": sum(1 for r in rows if r["contents_available"]),
+        "contents_holding_rate": {"numerator": sum(1 for r in rows if r["contents_available"]), "denominator": len(rows),
+                                  "denominator_basis": "issue_master収録号（創刊〜基準日の全号ではない）"},
+        "contents_completeness_confirmed_rate": {"numerator": sum(1 for r in rows if r["contents_status"] == "complete"),
+                                                 "denominator": len(rows), "note": "complete は一次資料で全項目確認した号のみ"},
+        "contents_status_counts": dict(sorted(collections.Counter(r["contents_status"] for r in rows).items())),
         "contents_items": sum(r["contents_item_count"] for r in rows),
         "first_issue": seq_all[0]["issue_id"] if rows else None, "last_issue": seq_all[-1]["issue_id"] if rows else None,
         "last_publication_date_in_source": max((r["publication_date"] for r in rows if r["publication_date"]), default=None),
@@ -267,6 +316,33 @@ def main() -> int:
         "open_discrepancies": len(disc),
         "per_decade": decades, "per_year": per_year,
     }
+    # 号別の欠損一覧（発行号）と目次欠損・完全性一覧
+    gaps = []
+    for py in per_year:
+        y = py["year"]
+        if py["status"] == "no_data_in_source":
+            gaps.append({"year": y, "gap_type": "no_issue_data_in_source", "issue_ref": "", "detail": "この年の号レコードがMADBにない"})
+            continue
+        for n in py["issue_numbers_not_seen_below_max"]:
+            gaps.append({"year": y, "gap_type": "issue_number_not_seen", "issue_ref": f"{prefix}-{y:04d}-{n:02d}", "detail": ""})
+        if py["year_end_check"] == "not_evaluable":
+            gaps.append({"year": y, "gap_type": "year_end_not_evaluable", "issue_ref": "", "detail": f"最大号数 {py['max_issue_number_seen']} 以降の有無は通巻で確認できない"})
+        elif py["year_end_check"].startswith("total_volume_gap"):
+            gaps.append({"year": y, "gap_type": "year_end_total_volume_gap", "issue_ref": "", "detail": py["year_end_check"]})
+        for g in py["publication_date_gaps"]:
+            gaps.append({"year": y, "gap_type": "publication_date_gap_review", "issue_ref": g["before"],
+                         "detail": f"{g['after']}→{g['before']} {g['days']}日 (許容{g['allowed_days']}日)"})
+        for t in py["total_volume_gaps_inside_year_informational"]:
+            gaps.append({"year": y, "gap_type": "total_volume_number_gap_unresolved", "issue_ref": "", "detail": f"通巻{t}"})
+    last_seen = seq_all[-1] if seq_all else None
+    if last_seen:
+        gaps.append({"year": last_seen["issue_year"], "gap_type": "after_source_coverage", "issue_ref": last_seen["issue_id"],
+                     "detail": f"{last_seen['issue_id']}（{last_seen['publication_date']}）より後〜{ref_date}はこの資料に収録なし"})
+    write_csv(REPORTS / "issue_gaps.csv", gaps, ["year", "gap_type", "issue_ref", "detail"])
+    cg = [{"issue_id": r["issue_id"], "contents_status": r["contents_status"], "contents_page_coverage": r["contents_page_coverage"],
+           "contents_item_count": r["contents_item_count"], "manga_item_count": r["manga_item_count"]}
+          for r in rows if r["contents_status"] != "available_unverified"]
+    write_csv(REPORTS / "contents_gaps.csv", cg, ["issue_id", "contents_status", "contents_page_coverage", "contents_item_count", "manga_item_count"])
     coverage["open_discrepancies"] = len(disc)
     write_json(REPORTS / "coverage.json", coverage)
     write_csv(REPORTS / "discrepancies.csv", disc, DISC_FIELDS)

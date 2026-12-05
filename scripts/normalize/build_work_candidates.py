@@ -4,7 +4,6 @@ This is an INTERIM candidate list, not manga_master: no serialization/one-shot c
 title variants (only Unicode NFKC + whitespace normalisation), and no outside sources.
 
 Outputs:
-  data/interim/work_candidates__<sid>.csv
   reports/key_works_preview.md   test-case works from the spec §7.3, with per-issue presence
 """
 from __future__ import annotations
@@ -60,7 +59,6 @@ def main() -> int:
             "issues_marked_shinrensai": len({c["madb_issue_id"] for c in cs if "新連載" in (c["note"] or "")}),
             "source_id": sid,
         })
-    write_csv(INTERIM / f"work_candidates__{sid}.csv", rows, FIELDS)
 
     # key works preview
     L = ["# 重点検証作品プレビュー（自動生成・MADB目次のみ・未検証）\n",

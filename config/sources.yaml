@@ -19,12 +19,14 @@ sources:
     publisher: 独立行政法人国立美術館 国立アートリサーチセンター
     url: https://github.com/mediaarts-db/dataset/releases/tag/1.2.22
     version: "1.2.22 (published 2026-11-20T06:10:09Z)"
-    access_method: GitHub Releases asset（ユーザー端末経由で取得、SHA-256照合）
+    access_method: GitHub Releases asset（ユーザー端末でcurl取得→SHA-256を公式digestと照合）
     license: 同上
     redistribution_of_raw: not_committed_by_policy
     derived_from: MADB
     independent_research: true
-    status: pending_download
+    status: fetched
+    note: "102=雑誌各号, 105=雑誌, 106=雑誌掲載履歴, 108=雑誌内容細目(Supplement), 108-2=号→細目の順序, 109/109-2=所蔵情報（未使用）。zip内ファイル日付: 102/105 2026-08-20, 106/108/108-2 2025-08-21, 109系 2026-11-19"
+    skip_files: ["metadata109"]
     # GitHub API が公開している asset digest（照合用）
     assets:
       metadata102_json.zip: {size: 7679689, sha256: e9d805a5e6bb8d3ba2e236ccfcd6a3fde6b981128cca325320986662e656177d}
@@ -51,12 +53,34 @@ sources:
     url: https://ndlsearch.ndl.go.jp/
     status: not_accessible_from_build_env
   - source_id: JAJANKEN
-    name: ジャジャン研
+    name: ジャジャン研（週刊少年ジャンプ掲載順研究所）
     layer: 3
     url: https://www.jajanken.net/
-    status: not_accessible_from_build_env
+    derived_from: MADB
+    independent_research: partial
+    status: surveyed_not_fetched
+    note: "サイト説明（/about/ 最終更新2022-12-05）: 掲載データ・サブタイトルは主にMADBを編集・加工。欠落・未更新分は管理人がネット調査や購入した本誌で補完。→ MADBと一致しても独立確認とみなさない。1968〜2026年の号索引あり。データ利用条件の明示なし（大量取得は未実施、レビュー事項）。robots.txtは一般クローラを禁止していない"
   - source_id: MANGASEEK
     name: まんがseek
     layer: 3
     url: https://mangaseek.net/
     status: not_accessible_from_build_env
+  - source_id: SHUEISHA_WSJ_BACKNUMBER
+    name: 集英社『週刊少年ジャンプ』公式サイト バックナンバー一覧（backnumber.json）
+    layer: 1
+    publisher: 集英社
+    url: https://www.shonenjump.com/j/backnumber/
+    version: "取得時点のJSON（2026-12-05確認 600件 2014年27号〜2026年53号）"
+    access_method: "公式ページが読み込むJSONを1リクエスト取得（robots.txt Crawl-delay 2）"
+    license: "明示なし。号数・合併表記・発売日の事実のみ利用し、原データ・画像は保存/再配布しない"
+    redistribution_of_raw: not_committed
+    derived_from: publisher
+    independent_research: true
+    status: surveyed_pending_fetch
+    note: "号単位の一次情報（発売日・合併号）。目次は含まない。各号リンク先のゼブラックは利用規約同意が必要かつ「無断複製転送禁止」のため使用しない。"
+  - source_id: ZEBRACK
+    name: ゼブラック（集英社 電子書店）雑誌号ページ
+    layer: 1
+    url: https://zebrack-comic.shueisha.co.jp/
+    status: not_used
+    note: "利用規約への同意が必要。サイト表示「このサイトのデータの著作権は集英社が保有します。無断複製転送放送等は禁止」。自動取得しない。"

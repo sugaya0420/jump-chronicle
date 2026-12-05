@@ -11,6 +11,8 @@ from scripts.lib.common import MASTER, load_yaml, read_csv  # noqa: E402
 
 ALLOWED_VERIFICATION = {"secondary_archive_bibliographic", "primary_confirmed", "multi_source_confirmed", "unverified"}
 ALLOWED_LEVELS = {"S", "A", "B", "C", "D", "U"}
+ALLOWED_CONTENTS_STATUS = {"complete", "partial", "available_unverified", "missing", "conflicting"}
+ALLOWED_PUB_TYPES = {"regular_candidate", "one_shot", "special", "serialization", "unclassified"}
 ALLOWED_PERIOD_TYPES = {"regular_serialization", "irregular_serialization", "confirmed_hiatus", "confirmed_non_publication",
                         "suspension", "resumed_serialization", "transfer", "unknown"}
 
@@ -67,6 +69,12 @@ def check_all() -> list[str]:
         # release_date only from a source field (never derived)
         if r["release_date"] and r["source_id"].startswith("MADB") is False:
             errs.append(f"{iid}: release_date from unexpected source")
+        if r["contents_status"] not in ALLOWED_CONTENTS_STATUS:
+            errs.append(f"{iid}: bad contents_status {r['contents_status']}")
+        if r["contents_status"] == "complete" and r["verification_status"] != "primary_confirmed":
+            errs.append(f"{iid}: contents_status complete without primary confirmation")
+        if (r["contents_status"] == "missing") != (r["contents_available"] != "True"):
+            errs.append(f"{iid}: contents_status/contents_available mismatch")
         if r["contents_available"] == "True" and r["contents_item_count"] in ("", "0"):
             errs.append(f"{iid}: contents_available but no items")
 
@@ -95,6 +103,18 @@ def check_all() -> list[str]:
         for f in ("first_issue_id", "last_issue_id"):
             if m[f] and m[f] not in iids:
                 errs.append(f"{m['manga_id']}: {f} not in issue_master")
+        pos = {r["issue_id"]: i for i, r in enumerate(issues)}
+        chain = [m.get(f) for f in ("first_appearance_issue_id", "first_serialization_issue_id", "last_serialization_issue_id", "last_appearance_issue_id")]
+        if chain[0] and chain[1] and pos[chain[0]] > pos[chain[1]]:
+            errs.append(f"{m['manga_id']}: first_appearance after first_serialization")
+        if chain[2] and chain[3] and pos[chain[2]] > pos[chain[3]]:
+            errs.append(f"{m['manga_id']}: last_serialization after last_appearance")
+        if chain[1] and chain[2] and pos[chain[1]] > pos[chain[2]]:
+            errs.append(f"{m['manga_id']}: serialization end before start")
+        if not m["last_serialization_issue_id"] and m["end_date"]:
+            errs.append(f"{m['manga_id']}: end_date without last_serialization_issue_id")
+        if m["verification_level"] in ("S", "A", "B") and m["source_id"].startswith("MADB"):
+            errs.append(f"{m['manga_id']}: level {m['verification_level']} from MADB only")
         if m["serialization_status"] == "ongoing" and m["end_date"]:
             errs.append(f"{m['manga_id']}: ongoing but end_date set")
     for p in read_csv(MASTER / "serialization_periods.csv"):
@@ -102,9 +122,17 @@ def check_all() -> list[str]:
             errs.append(f"{p['period_id']}: bad period_type")
         if p["manga_id"] not in mids:
             errs.append(f"{p['period_id']}: unknown manga_id")
+        if p["period_type"] in ("confirmed_hiatus", "confirmed_non_publication") and p["verification_status"] == "candidate_unverified":
+            errs.append(f"{p['period_id']}: hiatus/non-publication confirmed from unverified contents")
+    pub_ids = set()
     for p in read_csv(MASTER / "publication_records.csv"):
         if p["manga_id"] not in mids or p["issue_id"] not in iids:
             errs.append(f"{p['publication_id']}: FK violation")
+        if p["publication_id"] in pub_ids:
+            errs.append(f"{p['publication_id']}: duplicate publication_id")
+        pub_ids.add(p["publication_id"])
+        if p["publication_type"] not in ALLOWED_PUB_TYPES:
+            errs.append(f"{p['publication_id']}: bad publication_type")
     return errs
 
 

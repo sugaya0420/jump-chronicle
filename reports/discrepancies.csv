@@ -1,25 +1,25 @@
 discrepancy_id,entity_type,entity_id,field,value_a,source_a,value_b,source_b,severity,status,note
-D-00001,issue,JUMP-2012-36,numberOfPages,36,MADB_DATASET_V1_1,520,MADB_DATASET_V1_1,minor,open,"MADB has 2 records for this issue: M616435,M616436"
-D-00002,issue,JUMP-1970-11,total_volume_number,52,MADB_DATASET_V1_1,JUMP-2000-52,MADB_DATASET_V1_1,major,open,同一通巻番号が複数の号に付与されている
-D-00003,issue,JUMP-1971-10,total_volume_number,106,MADB_DATASET_V1_1,JUMP-1971-13,MADB_DATASET_V1_1,major,open,同一通巻番号が複数の号に付与されている
-D-00004,issue,JUMP-1971-39,total_volume_number,133,MADB_DATASET_V1_1,JUMP-1971-40,MADB_DATASET_V1_1,major,open,同一通巻番号が複数の号に付与されている
-D-00005,issue,JUMP-1978-18,total_volume_number,485,MADB_DATASET_V1_1,JUMP-1998-12,MADB_DATASET_V1_1,major,open,同一通巻番号が複数の号に付与されている
-D-00006,issue,JUMP-2011-14,total_volume_number,2115,MADB_DATASET_V1_1,JUMP-2011-16,MADB_DATASET_V1_1,major,open,同一通巻番号が複数の号に付与されている
-D-00007,issue,JUMP-1971-11,total_volume_number,104,MADB_DATASET_V1_1,JUMP-1971-10=106,MADB_DATASET_V1_1,major,open,号順に並べたとき通巻番号が増加していない
-D-00008,issue,JUMP-1971-40,total_volume_number,133,MADB_DATASET_V1_1,JUMP-1971-39=133,MADB_DATASET_V1_1,major,open,号順に並べたとき通巻番号が増加していない
-D-00009,issue,JUMP-1998-12,total_volume_number,485,MADB_DATASET_V1_1,JUMP-1998-11=1484,MADB_DATASET_V1_1,major,open,号順に並べたとき通巻番号が増加していない
-D-00010,issue,JUMP-2000-52,total_volume_number,52,MADB_DATASET_V1_1,JUMP-2000-51=1618,MADB_DATASET_V1_1,major,open,号順に並べたとき通巻番号が増加していない
-D-00011,issue,JUMP-2011-15,total_volume_number,2114,MADB_DATASET_V1_1,JUMP-2011-14=2115,MADB_DATASET_V1_1,major,open,号順に並べたとき通巻番号が増加していない
-D-00012,issue,JUMP-1972-02,publication_date,9,MADB_DATASET_V1_1,allowed<=7 after JUMP-1972-01,MADB_DATASET_V1_1,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
-D-00013,issue,JUMP-1989-08,publication_date,8,MADB_DATASET_V1_1,allowed<=7 after JUMP-1989-07,MADB_DATASET_V1_1,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
-D-00014,issue,JUMP-1990-21,publication_date,14,MADB_DATASET_V1_1,allowed<=7 after JUMP-1990-20,MADB_DATASET_V1_1,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
-D-00015,issue,JUMP-1992-21,publication_date,14,MADB_DATASET_V1_1,allowed<=7 after JUMP-1992-20,MADB_DATASET_V1_1,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
-D-00016,issue,JUMP-1992-36,publication_date,14,MADB_DATASET_V1_1,allowed<=7 after JUMP-1992-35,MADB_DATASET_V1_1,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
-D-00017,issue,JUMP-2000-07,publication_date,15,MADB_DATASET_V1_1,allowed<=14 after JUMP-2000-05,MADB_DATASET_V1_1,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
-D-00018,issue,JUMP-2012-36,publication_date,14,MADB_DATASET_V1_1,allowed<=7 after JUMP-2012-35,MADB_DATASET_V1_1,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
-D-00019,issue,JUMP-2012-45,publication_date,38,MADB_DATASET_V1_1,allowed<=7 after JUMP-2012-44,MADB_DATASET_V1_1,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
-D-00020,issue,JUMP-2012-46,publication_date,-24,MADB_DATASET_V1_1,allowed<=7 after JUMP-2012-45,MADB_DATASET_V1_1,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
-D-00021,issue,JUMP-2013-22,publication_date,14,MADB_DATASET_V1_1,allowed<=7 after JUMP-2013-21,MADB_DATASET_V1_1,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
-D-00022,issue,JUMP-2013-37,publication_date,14,MADB_DATASET_V1_1,allowed<=7 after JUMP-2013-36,MADB_DATASET_V1_1,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
-D-00023,issue,JUMP-2017-08,publication_date,9,MADB_DATASET_V1_1,allowed<=7 after JUMP-2017-07,MADB_DATASET_V1_1,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
-D-00024,issue,JUMP-2017-21,publication_date,13,MADB_DATASET_V1_1,allowed<=7 after JUMP-2017-20,MADB_DATASET_V1_1,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
+D-00001,issue,JUMP-2012-36,numberOfPages,36,MADB_DATASET_1_2_22,520,MADB_DATASET_1_2_22,minor,open,"MADB has 2 records for this issue: M616435,M616436"
+D-00002,issue,JUMP-1970-11,total_volume_number,52,MADB_DATASET_1_2_22,JUMP-2000-52,MADB_DATASET_1_2_22,major,open,同一通巻番号が複数の号に付与されている
+D-00003,issue,JUMP-1971-10,total_volume_number,106,MADB_DATASET_1_2_22,JUMP-1971-13,MADB_DATASET_1_2_22,major,open,同一通巻番号が複数の号に付与されている
+D-00004,issue,JUMP-1971-39,total_volume_number,133,MADB_DATASET_1_2_22,JUMP-1971-40,MADB_DATASET_1_2_22,major,open,同一通巻番号が複数の号に付与されている
+D-00005,issue,JUMP-1978-18,total_volume_number,485,MADB_DATASET_1_2_22,JUMP-1998-12,MADB_DATASET_1_2_22,major,open,同一通巻番号が複数の号に付与されている
+D-00006,issue,JUMP-2011-14,total_volume_number,2115,MADB_DATASET_1_2_22,JUMP-2011-16,MADB_DATASET_1_2_22,major,open,同一通巻番号が複数の号に付与されている
+D-00007,issue,JUMP-1971-11,total_volume_number,104,MADB_DATASET_1_2_22,JUMP-1971-10=106,MADB_DATASET_1_2_22,major,open,号順に並べたとき通巻番号が増加していない
+D-00008,issue,JUMP-1971-40,total_volume_number,133,MADB_DATASET_1_2_22,JUMP-1971-39=133,MADB_DATASET_1_2_22,major,open,号順に並べたとき通巻番号が増加していない
+D-00009,issue,JUMP-1998-12,total_volume_number,485,MADB_DATASET_1_2_22,JUMP-1998-11=1484,MADB_DATASET_1_2_22,major,open,号順に並べたとき通巻番号が増加していない
+D-00010,issue,JUMP-2000-52,total_volume_number,52,MADB_DATASET_1_2_22,JUMP-2000-51=1618,MADB_DATASET_1_2_22,major,open,号順に並べたとき通巻番号が増加していない
+D-00011,issue,JUMP-2011-15,total_volume_number,2114,MADB_DATASET_1_2_22,JUMP-2011-14=2115,MADB_DATASET_1_2_22,major,open,号順に並べたとき通巻番号が増加していない
+D-00012,issue,JUMP-1972-02,publication_date,9,MADB_DATASET_1_2_22,allowed<=7 after JUMP-1972-01,MADB_DATASET_1_2_22,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
+D-00013,issue,JUMP-1989-08,publication_date,8,MADB_DATASET_1_2_22,allowed<=7 after JUMP-1989-07,MADB_DATASET_1_2_22,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
+D-00014,issue,JUMP-1990-21,publication_date,14,MADB_DATASET_1_2_22,allowed<=7 after JUMP-1990-20,MADB_DATASET_1_2_22,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
+D-00015,issue,JUMP-1992-21,publication_date,14,MADB_DATASET_1_2_22,allowed<=7 after JUMP-1992-20,MADB_DATASET_1_2_22,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
+D-00016,issue,JUMP-1992-36,publication_date,14,MADB_DATASET_1_2_22,allowed<=7 after JUMP-1992-35,MADB_DATASET_1_2_22,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
+D-00017,issue,JUMP-2000-07,publication_date,15,MADB_DATASET_1_2_22,allowed<=14 after JUMP-2000-05,MADB_DATASET_1_2_22,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
+D-00018,issue,JUMP-2012-36,publication_date,14,MADB_DATASET_1_2_22,allowed<=7 after JUMP-2012-35,MADB_DATASET_1_2_22,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
+D-00019,issue,JUMP-2012-45,publication_date,38,MADB_DATASET_1_2_22,allowed<=7 after JUMP-2012-44,MADB_DATASET_1_2_22,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
+D-00020,issue,JUMP-2012-46,publication_date,-24,MADB_DATASET_1_2_22,allowed<=7 after JUMP-2012-45,MADB_DATASET_1_2_22,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
+D-00021,issue,JUMP-2013-22,publication_date,14,MADB_DATASET_1_2_22,allowed<=7 after JUMP-2013-21,MADB_DATASET_1_2_22,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
+D-00022,issue,JUMP-2013-37,publication_date,14,MADB_DATASET_1_2_22,allowed<=7 after JUMP-2013-36,MADB_DATASET_1_2_22,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
+D-00023,issue,JUMP-2017-08,publication_date,9,MADB_DATASET_1_2_22,allowed<=7 after JUMP-2017-07,MADB_DATASET_1_2_22,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性
+D-00024,issue,JUMP-2017-21,publication_date,13,MADB_DATASET_1_2_22,allowed<=7 after JUMP-2017-20,MADB_DATASET_1_2_22,review,open,同年内の連続する号の表示日付間隔が刊行サイクル（合併号考慮）で説明できない。合併号フラグ欠落または日付誤りの可能性

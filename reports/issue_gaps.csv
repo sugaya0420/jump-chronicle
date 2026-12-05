@@ -1,0 +1,120 @@
+year,gap_type,issue_ref,detail
+1968,year_end_not_evaluable,,最大号数 11 以降の有無は通巻で確認できない
+1969,total_volume_number_gap_unresolved,,通巻22
+1969,total_volume_number_gap_unresolved,,通巻27
+1969,total_volume_number_gap_unresolved,,通巻29
+1969,total_volume_number_gap_unresolved,,通巻31
+1970,total_volume_number_gap_unresolved,,通巻66
+1971,total_volume_number_gap_unresolved,,通巻96
+1971,total_volume_number_gap_unresolved,,通巻103
+1971,total_volume_number_gap_unresolved,,通巻104
+1971,total_volume_number_gap_unresolved,,通巻132
+1971,total_volume_number_gap_unresolved,,通巻133
+1972,publication_date_gap_review,JUMP-1972-02,JUMP-1972-01→JUMP-1972-02 9日 (許容7日)
+1972,total_volume_number_gap_unresolved,,通巻161
+1972,total_volume_number_gap_unresolved,,通巻176
+1972,total_volume_number_gap_unresolved,,通巻186
+1973,total_volume_number_gap_unresolved,,通巻216
+1973,total_volume_number_gap_unresolved,,通巻234
+1974,total_volume_number_gap_unresolved,,通巻285
+1974,total_volume_number_gap_unresolved,,通巻294
+1975,total_volume_number_gap_unresolved,,通巻307
+1975,total_volume_number_gap_unresolved,,通巻320
+1975,total_volume_number_gap_unresolved,,通巻339
+1976,total_volume_number_gap_unresolved,,通巻361
+1976,total_volume_number_gap_unresolved,,通巻373
+1976,total_volume_number_gap_unresolved,,通巻392
+1976,total_volume_number_gap_unresolved,,通巻405
+1976,total_volume_number_gap_unresolved,,通巻409
+1977,total_volume_number_gap_unresolved,,通巻415
+1977,total_volume_number_gap_unresolved,,通巻428
+1977,total_volume_number_gap_unresolved,,通巻450
+1977,total_volume_number_gap_unresolved,,通巻464
+1978,total_volume_number_gap_unresolved,,通巻470
+1978,total_volume_number_gap_unresolved,,通巻482
+1978,total_volume_number_gap_unresolved,,通巻501
+1978,total_volume_number_gap_unresolved,,通巻506
+1978,total_volume_number_gap_unresolved,,通巻517
+1979,total_volume_number_gap_unresolved,,通巻526
+1979,total_volume_number_gap_unresolved,,通巻538
+1979,total_volume_number_gap_unresolved,,通巻556
+1979,total_volume_number_gap_unresolved,,通巻571
+1980,total_volume_number_gap_unresolved,,通巻579
+1980,total_volume_number_gap_unresolved,,通巻591
+1980,total_volume_number_gap_unresolved,,通巻610
+1980,total_volume_number_gap_unresolved,,通巻625
+1981,total_volume_number_gap_unresolved,,通巻633
+1981,total_volume_number_gap_unresolved,,通巻647
+1981,total_volume_number_gap_unresolved,,通巻664
+1981,total_volume_number_gap_unresolved,,通巻679
+1982,total_volume_number_gap_unresolved,,通巻687
+1982,total_volume_number_gap_unresolved,,通巻701
+1982,total_volume_number_gap_unresolved,,通巻737
+1983,total_volume_number_gap_unresolved,,通巻788
+1989,publication_date_gap_review,JUMP-1989-08,JUMP-1989-07→JUMP-1989-08 8日 (許容7日)
+1990,publication_date_gap_review,JUMP-1990-21,JUMP-1990-20→JUMP-1990-21 14日 (許容7日)
+1992,publication_date_gap_review,JUMP-1992-21,JUMP-1992-20→JUMP-1992-21 14日 (許容7日)
+1992,publication_date_gap_review,JUMP-1992-36,JUMP-1992-35→JUMP-1992-36 14日 (許容7日)
+1998,total_volume_number_gap_unresolved,,通巻1485
+2000,year_end_not_evaluable,,最大号数 52 以降の有無は通巻で確認できない
+2000,publication_date_gap_review,JUMP-2000-07,JUMP-2000-05→JUMP-2000-07 15日 (許容14日)
+2011,total_volume_number_gap_unresolved,,通巻2113
+2011,total_volume_number_gap_unresolved,,通巻2114
+2012,publication_date_gap_review,JUMP-2012-36,JUMP-2012-35→JUMP-2012-36 14日 (許容7日)
+2012,publication_date_gap_review,JUMP-2012-45,JUMP-2012-44→JUMP-2012-45 38日 (許容7日)
+2012,publication_date_gap_review,JUMP-2012-46,JUMP-2012-45→JUMP-2012-46 -24日 (許容7日)
+2013,publication_date_gap_review,JUMP-2013-22,JUMP-2013-21→JUMP-2013-22 14日 (許容7日)
+2013,publication_date_gap_review,JUMP-2013-37,JUMP-2013-36→JUMP-2013-37 14日 (許容7日)
+2017,publication_date_gap_review,JUMP-2017-08,JUMP-2017-07→JUMP-2017-08 9日 (許容7日)
+2017,publication_date_gap_review,JUMP-2017-21,JUMP-2017-20→JUMP-2017-21 13日 (許容7日)
+2018,year_end_not_evaluable,,最大号数 28 以降の有無は通巻で確認できない
+2019,no_issue_data_in_source,,この年の号レコードがMADBにない
+2020,no_issue_data_in_source,,この年の号レコードがMADBにない
+2021,no_issue_data_in_source,,この年の号レコードがMADBにない
+2022,issue_number_not_seen,JUMP-2022-01,
+2022,issue_number_not_seen,JUMP-2022-02,
+2022,issue_number_not_seen,JUMP-2022-03,
+2022,issue_number_not_seen,JUMP-2022-04,
+2022,issue_number_not_seen,JUMP-2022-05,
+2022,issue_number_not_seen,JUMP-2022-06,
+2022,issue_number_not_seen,JUMP-2022-07,
+2022,issue_number_not_seen,JUMP-2022-08,
+2022,issue_number_not_seen,JUMP-2022-09,
+2022,issue_number_not_seen,JUMP-2022-10,
+2022,issue_number_not_seen,JUMP-2022-11,
+2022,issue_number_not_seen,JUMP-2022-12,
+2022,issue_number_not_seen,JUMP-2022-13,
+2022,issue_number_not_seen,JUMP-2022-14,
+2022,issue_number_not_seen,JUMP-2022-15,
+2022,issue_number_not_seen,JUMP-2022-16,
+2022,issue_number_not_seen,JUMP-2022-17,
+2022,issue_number_not_seen,JUMP-2022-18,
+2022,issue_number_not_seen,JUMP-2022-19,
+2022,issue_number_not_seen,JUMP-2022-20,
+2022,issue_number_not_seen,JUMP-2022-21,
+2022,issue_number_not_seen,JUMP-2022-22,
+2022,issue_number_not_seen,JUMP-2022-23,
+2022,issue_number_not_seen,JUMP-2022-24,
+2022,issue_number_not_seen,JUMP-2022-25,
+2022,issue_number_not_seen,JUMP-2022-26,
+2022,issue_number_not_seen,JUMP-2022-27,
+2022,issue_number_not_seen,JUMP-2022-28,
+2022,issue_number_not_seen,JUMP-2022-29,
+2022,issue_number_not_seen,JUMP-2022-30,
+2022,issue_number_not_seen,JUMP-2022-31,
+2022,issue_number_not_seen,JUMP-2022-32,
+2022,issue_number_not_seen,JUMP-2022-33,
+2022,issue_number_not_seen,JUMP-2022-34,
+2022,issue_number_not_seen,JUMP-2022-35,
+2022,issue_number_not_seen,JUMP-2022-36,
+2022,issue_number_not_seen,JUMP-2022-37,
+2022,issue_number_not_seen,JUMP-2022-38,
+2022,issue_number_not_seen,JUMP-2022-39,
+2022,issue_number_not_seen,JUMP-2022-40,
+2022,issue_number_not_seen,JUMP-2022-41,
+2022,year_end_not_evaluable,,最大号数 52 以降の有無は通巻で確認できない
+2023,no_issue_data_in_source,,この年の号レコードがMADBにない
+2024,no_issue_data_in_source,,この年の号レコードがMADBにない
+2025,no_issue_data_in_source,,この年の号レコードがMADBにない
+2026,no_issue_data_in_source,,この年の号レコードがMADBにない
+2022,after_source_coverage,JUMP-2022-52,JUMP-2022-52（2022-12-12）より後〜2026-12-05はこの資料に収録なし

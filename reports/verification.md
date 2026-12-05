@@ -10,7 +10,7 @@
 
 ## 公的アーカイブ（第2層）書誌
 
-- issue_master の全 2416 行が MADB 書誌（verification_status = secondary_archive_bibliographic）。
+- issue_master の全 2427 行が MADB 書誌（verification_status = secondary_archive_bibliographic）。
 
 ## 未解決の不一致（上位）
 

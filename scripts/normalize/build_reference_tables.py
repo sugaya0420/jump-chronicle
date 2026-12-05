@@ -40,6 +40,10 @@ def main() -> int:
         {"source_id": "MADB_DATASET_V1_1", "depends_on": "MADB", "relation": "snapshot_of", "note": "MADB本体のスナップショット"},
         {"source_id": "MADB_DATASET_1_2_22", "depends_on": "MADB", "relation": "snapshot_of",
          "note": "MADB本体のスナップショット。V1_1とは独立資料として数えない"},
+        {"source_id": "JAJANKEN", "depends_on": "MADB", "relation": "primarily_derived_from",
+         "note": "サイト自己申告。MADB欠落分のみ独自補完（本誌・ネット・コミックス）。項目ごとの由来は区別不能"},
+        {"source_id": "SHUEISHA_WSJ_BACKNUMBER", "depends_on": "publisher", "relation": "official_publisher_listing",
+         "note": "MADBとは独立（出版社自身の公表）"},
     ]
     write_csv(MASTER / "source_dependencies.csv", deps, DEP_FIELDS)
     genres = load_yaml("genres.yaml")["genres"]
