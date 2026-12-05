@@ -47,9 +47,9 @@ def test_gaki_daisho_1983_is_not_serialization_end(manga, pubs):
     assert recs and all(p["publication_type"] == "one_shot" for p in recs)   # 「特別巨弾読切」
 
 
-@pytest.mark.parametrize("title", ["ONE PIECE", "HUNTER×HUNTER", "ブラッククローバー"])
+@pytest.mark.parametrize("title", ["ONE PIECE", "HUNTER×HUNTER"])
 def test_works_running_at_source_end_have_no_end(manga, title):
-    """MADB目次の収録末尾まで続く作品は終了号・終了日を持たない（基準日で埋めない）。"""
+    """連載中の作品は終了号・終了日を持たない（基準日で埋めない）。"""
     m = manga[title]
     assert m["last_serialization_issue_id"] == ""
     assert m["end_date"] == ""
@@ -63,9 +63,23 @@ def test_hunter_gaps_are_unknown_not_hiatus(manga):
     assert not any(p["period_type"] in ("confirmed_hiatus", "confirmed_non_publication") for p in periods)
 
 
-def test_ruri_dragon_absent_from_madb(manga):
-    """ルリドラゴン（2022年連載開始）は MADB 1.2.22 の目次に無い。欠損として扱い、存在しない作品とはみなさない。"""
-    assert "ルリドラゴン" not in manga
+def test_black_clover_end_from_list_not_reference_date(manga):
+    """ブラッククローバーは Wikipedia 上 2023年38号で本誌終了（移籍）。MADB 目次は 2017年33号までなので終了号の照合は未了。"""
+    m = manga["ブラッククローバー"]
+    assert m["last_serialization_issue_id"] == "JUMP-2023-38"
+    assert m["end_issue_check"] in ("no_contents_data", "present")
+    assert m["verification_level"] == "U"
+
+
+def test_ruri_dragon_listed_but_not_in_madb(manga):
+    """ルリドラゴン（2022年連載開始）は MADB 目次の範囲外。Wikipedia 一覧にはあるが目次照合は未了。"""
+    m = manga["ルリドラゴン"]
+    assert not m["madb_candidate_id"]
+    assert m["determination_status"] != "probable_serialization" or m["check_sources"] and "ZEBRACK" in m["check_sources"]
+
+
+def test_listed_works_never_confirmed(manga):
+    assert not any(m["determination_status"].startswith("confirmed") for m in manga.values())
 
 
 def test_candidate_count_is_not_reported_as_serial_count():

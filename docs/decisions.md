@@ -51,3 +51,11 @@ contents_status を導入。2,371/2,821 は「目次データ保有率」であ�
 - Wikipedia は改題作品を別作品、単行本巻数が継続する第2部を同一作品として扱う独自の単位を持つ。単位の違いは duplicate_or_series_merge_candidate として記録する。
 - 2017年34号以降の作品は Wikipedia 側にのみ存在（wiki_only_outside_madb_contents_range）。目次欠損を連載終了・休載の根拠にしない。
 - ゼブラック・少年ジャンプ＋は利用規約が個人利用以外の複製を禁止しているため、オーナー判断（2026-12-05）により使用しない。
+
+## D-014 作品マスターを Wikipedia 一覧ベースに変更し、目次で照合する（オーナー指示 2026-12-05）
+- オーナー指示「ウィキをもとに作成して、ゼブラックで確認するようにして」により、manga_master の作品リストを Wikipedia「週刊少年ジャンプ連載作品の一覧」とする。CLAUDE.md 絶対ルール2（作品名一覧起点の調査禁止）と対立するため ChatGPT レビュー対象。号→目次→作品の逆引き（MADB 掲載パターン候補 all_candidates / madb_pattern_serialization.csv）は並行して維持し、両者の差分を source_reconciliation で管理する。
+- 判定: Wikipedia 掲載＋開始号と終了号（連載中は目次がある最新号）に目次上の掲載あり → probable_serialization。目次があるのに掲載が見つからない → unresolved。目次データが無い → possible_serialization。confirmed_* は付けない。
+- first/last_appearance は目次で観測した掲載と Wikipedia の開始・終了号のうち最も早い/遅い号。同名別作品の混入を防ぐため、開始〜終了±104号の範囲外の掲載は作者一致の場合のみ採用。
+- 連載期間内で目次があるのに掲載が無い3号超の区間は period_type=unknown（休載確定にしない）。
+- 電子版限定作品（7行）は scope_status=needs_review_digital_only、判定 unresolved。
+- ゼブラック目次（集英社の電子版、2014年27号〜）はオーナーの明示許可を得て照合にのみ使う。生データは Mac / data/raw のみ、コミットしない。電子版の収録内容であり紙版と異なる可能性がある。

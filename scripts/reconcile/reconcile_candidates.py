@@ -49,7 +49,7 @@ def main() -> int:
     last_contents = max(i for i, r in enumerate(issues) if r["contents_available"] == "True")
     last_contents_id = issues[last_contents]["issue_id"]
     cands = read_csv(MASTER / "all_candidates.csv")
-    manga = {m["manga_id"]: m for m in read_csv(MASTER / "manga_master.csv")}
+    manga = {m["manga_id"]: m for m in read_csv(MASTER / "madb_pattern_serialization.csv")}
     wiki = read_csv(wiki_path)
 
     by_key = collections.defaultdict(list)

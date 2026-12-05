@@ -25,7 +25,9 @@ def main() -> int:
     L.append(f"- 収録範囲: {cov['first_issue']} 〜 {cov['last_issue']}（最終表示日付 {cov['last_cover_date_in_source']}）")
     L.append(f"- 目次細目あり: {cov['issues_with_contents']} 号 / 細目 {cov['contents_items']} 件")
     L.append(f"- 未解決の不一致: {len(disc)} 件 {sev}")
-    L.append(f"- manga_master（連載候補・未検証）: {len(manga)} 件。正式連載作品数ではない")
+    wm = json.loads((REPORTS / "wiki_master_summary.json").read_text(encoding="utf-8")) if (REPORTS / "wiki_master_summary.json").exists() else {}
+    L.append(f"- manga_master（Wikipedia 一覧ベース・未検証）: {len(manga)} 件。確定した連載作品数ではない。判定状態: "
+             + " / ".join(f"{k} {v}" for k, v in wm.get("by_determination_status", {}).items()))
     ver = read_csv(MASTER / "verification_records.csv")
     issues = read_csv(MASTER / "issue_master.csv")
     import collections as _c

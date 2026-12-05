@@ -18,7 +18,9 @@ STEPS = [
     ["scripts/normalize/build_work_candidates.py", "--source-id", "{sid}"],
     ["scripts/normalize/build_phase4.py", "--source-id", "{sid}"],
     ["scripts/normalize/parse_wikipedia_list.py"],
+    ["scripts/normalize/parse_zebrack_index.py"],
     ["scripts/reconcile/reconcile_candidates.py", "--source-id", "{sid}"],
+    ["scripts/normalize/build_wiki_master.py", "--source-id", "{sid}"],
     ["scripts/validate/validate_master.py"],
     ["scripts/export/render_reports.py"],
 ]

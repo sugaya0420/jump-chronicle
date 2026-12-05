@@ -1,0 +1,31 @@
+{
+  "work_list_source": "WIKIPEDIA_WSJ_LIST",
+  "contents_sources": [
+    "MADB_DATASET_1_2_22"
+  ],
+  "manga_master_rows": 797,
+  "print": 790,
+  "digital_only": 7,
+  "by_determination_status": {
+    "possible_serialization": 140,
+    "probable_serialization": 633,
+    "unresolved": 24
+  },
+  "start_end_checks": {
+    "absent/absent": 5,
+    "absent/present": 5,
+    "no_contents_data/no_contents_data": 124,
+    "no_contents_data/not_applicable": 1,
+    "present/absent": 7,
+    "present/no_contents_data": 21,
+    "present/not_applicable": 1,
+    "present/present": 633
+  },
+  "publication_records": 42968,
+  "serialization_periods": 976,
+  "issues_with_contents": {
+    "MADB_DATASET_1_2_22": 2371,
+    "ZEBRACK_INDEX": 0
+  },
+  "note": "manga_master は Wikipedia 一覧を作品リストとし、目次で開始号・終了号の掲載を照合したもの。全件 verification_level U。行数を確定した連載作品数として扱わない。"
+}

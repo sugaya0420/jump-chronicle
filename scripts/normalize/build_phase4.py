@@ -248,9 +248,10 @@ def main() -> int:
                                 "source_id": sid, "verification_status": "candidate_unverified",
                                 "basis": "MADB目次に掲載記録なし（目次は未検証のため休載とは確定しない）"})
 
-    write_csv(MASTER / "manga_master.csv", manga, MANGA_FIELDS)
-    write_csv(MASTER / "publication_records.csv", pubs, PUB_FIELDS)
-    write_csv(MASTER / "serialization_periods.csv", periods, PERIOD_FIELDS)
+    # MADB 掲載パターンによる連載候補（D-014 以降、manga_master は Wikipedia 一覧ベースで build_wiki_master.py が生成）
+    write_csv(MASTER / "madb_pattern_serialization.csv", manga, MANGA_FIELDS)
+    write_csv(INTERIM / f"madb_pattern_publication_records__{sid}.csv", pubs, PUB_FIELDS)
+    write_csv(INTERIM / f"madb_pattern_serialization_periods__{sid}.csv", periods, PERIOD_FIELDS)
     # 確定除外は一次資料等の根拠があるものだけ（現時点 0件）。機械分類の非連載候補は暫定除外として保持
     write_csv(MASTER / "excluded_candidates.csv", excluded, EXC_FIELDS)
     write_csv(MASTER / "all_candidates.csv", cand_rows, CAND_FIELDS)
