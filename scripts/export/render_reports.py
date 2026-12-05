@@ -19,19 +19,30 @@ def main() -> int:
     L = []
     L.append("# 進捗・品質レポート（自動生成: scripts/export/render_reports.py）\n")
     L.append(f"- 集計基準日: {cov['reference_date']}")
-    L.append(f"- 使用データ: `{cov['source_id']}`")
+    L.append(f"- 使用データ: `{cov['source_id']}` ＋ 集英社公式バックナンバー一覧（SHUEISHA_WSJ_BACKNUMBER）")
     L.append(f"- 発行号マスター: {cov['physical_issues_in_master']} 物理号（MADB 号レコード {cov['madb_issue_records']} 件を統合）")
     L.append(f"- 収録範囲: {cov['first_issue']} 〜 {cov['last_issue']}（最終表示日付 {cov['last_publication_date_in_source']}）")
     L.append(f"- 目次細目あり: {cov['issues_with_contents']} 号 / 細目 {cov['contents_items']} 件")
     L.append(f"- 未解決の不一致: {len(disc)} 件 {sev}")
-    L.append(f"- 作品マスター: {len(manga)} 件（Phase 4 で生成予定）\n")
+    L.append(f"- manga_master（連載候補・未検証）: {len(manga)} 件。正式連載作品数ではない")
+    ver = read_csv(MASTER / "verification_records.csv")
+    issues = read_csv(MASTER / "issue_master.csv")
+    import collections as _c
+    vs = _c.Counter(r["verification_status"] for r in issues)
+    cand = json.loads((REPORTS / "candidate_classification.json").read_text(encoding="utf-8")) if (REPORTS / "candidate_classification.json").exists() else {}
+    hold = cov["contents_holding_rate"]
+    L.append(f"- 発行号の検証状態: {dict(vs)}")
+    L.append(f"- 号単位の項目照合（verification_records）: {dict(_c.Counter((v['field'], v['result']) for v in ver))}\n")
     L.append("## 品質指標（指示書 §12）\n")
     L.append("| 指標 | 実績 | 分母の根拠 |\n|---|---|---|")
-    L.append(f"| 発行号捕捉率 | 未算出 | 創刊〜基準日の全発行号数が未確定（MADB単独では確定不可）|")
-    L.append(f"| 目次確認率（MADB目次あり/マスター号数） | {cov['issues_with_contents']}/{cov['physical_issues_in_master']} | 分母はマスター収録号のみ。未収録期間を含まない |")
-    for k in ("候補作品処理率", "独立した複数資料による照合率", "一次資料確認率", "ジャンル分類率"):
+    L.append("| 発行号捕捉率 | 未確定 | 号数連続性・年末連続性では欠落0（下表）。ただし全発行号数を独立に確定した資料は未入手 |")
+    L.append(f"| 目次データ保有率 | {hold['numerator']}/{hold['denominator']} | 分母は issue_master の全号 |")
+    L.append(f"| 目次完全性確認率 | {cov['contents_completeness_confirmed_rate']['numerator']}/{cov['contents_completeness_confirmed_rate']['denominator']} | complete は一次資料で全項目を確認した号のみ |")
+    L.append(f"| 発行号の一次資料（公式一覧）照合 | {vs.get('primary_official_listing', 0)}/{len(issues)} | 集英社公式一覧は2014年27号以降のみ |")
+    L.append(f"| 作品候補の処理率（分類済み/候補） | {cand.get('work_candidates', 0) - cand.get('by_class', {}).get('unclassified', 0)}/{cand.get('work_candidates', 0)} | MADB目次のマンガ作品項目から作った候補（機械判定・未検証） |")
+    for k in ("独立した複数資料による照合率（作品）", "一次資料確認率（作品）", "ジャンル分類率"):
         L.append(f"| {k} | 0%（未着手） | — |")
-    L.append(f"| 事実データの出典記録率（issue_master） | 100% | 全行に source_id と madb_issue_ids |")
+    L.append(f"| 事実データの出典記録率（issue_master） | 100% | 全行に source_id と MADB ID または公式一覧ID |")
     L.append(f"| 未解決の重大な不一致 | {sev.get('critical', 0) + sev.get('major', 0)} | discrepancies.csv |\n")
     L.append("## 年代別の発行号捕捉状況\n")
     L.append("| 年代 | 収録号数 | 目次あり | データなしの年 | 欠落検出の年 | 年末連続性を評価できない年 | 号数欠落 | 日付間隔の要確認 | 通巻欠番(参考) |")

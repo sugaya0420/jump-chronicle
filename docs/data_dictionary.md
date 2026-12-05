@@ -41,3 +41,22 @@ severity（critical/major/minor/review）, status（open/resolved）, note。
 ## source_master.csv
 source_id, name, layer(1-4), publisher, url, version, access_method, license, redistribution_of_raw,
 derived_from, independent_research, status, note。
+
+## issue_master 追加列（Gate 1 対応）
+| 列 | 内容 |
+|---|---|
+| contents_status | complete（一次資料で全項目確認済みのみ）/ partial（目次細目が覆うページ < 総ページの80%）/ available_unverified / missing / conflicting（重複レコード間で細目が異なる、またはページ被覆 > 105%）|
+| contents_page_coverage | 目次細目のページ範囲の和集合 / 総ページ数 |
+| release_date_source | release_date を採った資料（MADB dateReleased または集英社公式一覧）|
+| official_listing_id | 集英社公式バックナンバー一覧の id（例 2026-43）|
+| confirmed_by | 号の存在を記録している資料（;区切り）|
+| verification_status | primary_official_listing = 集英社公式一覧に掲載（号の存在・号数・合併表記・発売日のみ。表紙日付・目次は対象外）|
+
+## manga_master 追加列（Phase 4・候補）
+first_appearance_issue_id（初掲載号）/ first_serialization_issue_id（正式連載開始号の候補）/ last_serialization_issue_id（正式連載終了号の候補）/
+last_appearance_issue_id（特別編等を含む最終掲載号）/ first_serialization_basis・last_serialization_basis（new_serial_marker / consecutive_run_start /
+final_marker / consecutive_run_end / source_contents_end_reached）/ candidate_class / creators / source_id。
+first_issue_id・last_issue_id は first/last_serialization_issue_id と同値。資料の目次収録末尾まで続く作品は終了号・終了日を空欄とする。
+
+## publication_records.publication_type
+regular_candidate（通常回の候補）/ one_shot（目次に読切表記）/ special（番外編・特別編・出張掲載・外伝・4コマ企画）。

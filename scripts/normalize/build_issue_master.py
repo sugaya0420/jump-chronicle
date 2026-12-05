@@ -28,6 +28,7 @@ ISSUE_FIELDS = [
     "is_combined", "publication_date", "publication_date_combined_end", "release_date", "date_precision",
     "edition_type", "total_volume_number", "volume_number", "page_count", "price", "contents_available",
     "contents_item_count", "manga_item_count", "contents_status", "contents_page_coverage", "source_id", "madb_issue_ids", "madb_date_published",
+    "release_date_source", "official_listing_id", "confirmed_by",
     "verification_status", "notes",
 ]
 # 目次細目が覆うページ数 / 総ページ数 がこれ未満なら partial（経験的閾値。docs/research_policy.md）
@@ -161,8 +162,71 @@ def main() -> int:
             "contents_status": cstatus, "contents_page_coverage": cov_ratio,
             "source_id": sid, "madb_issue_ids": ";".join(ids), "madb_date_published": pick("datePublished"),
             "verification_status": "secondary_archive_bibliographic",
+            "release_date_source": sid if rel else None, "official_listing_id": None, "confirmed_by": sid,
             "notes": "；".join(notes) or None,
         })
+
+    # ---- 集英社公式バックナンバー一覧（第1層）との統合・照合 ----
+    ver = []
+    off_path = INTERIM / "shueisha_backnumber.csv"
+    if off_path.exists():
+        osid = "SHUEISHA_WSJ_BACKNUMBER"
+        by_key = {(r["issue_year"], r["issue_number"]): r for r in rows}
+        for o in read_csv(off_path):
+            if o["parse_status"] != "ok":
+                continue
+            y, n = int(o["issue_year"]), int(o["issue_number"])
+            partner = int(o["combined_partner"]) if o["combined_partner"] else None
+            iid = f"{prefix}-{y:04d}-{n:02d}"
+            r = by_key.get((y, n))
+            def vrec(field, value, result):
+                ver.append({"verification_id": f"V-{len(ver) + 1:06d}", "entity_type": "issue", "entity_id": iid, "field": field,
+                            "value": value, "source_id": osid, "source_layer": 1, "checked_at": ref_date,
+                            "method": "official_backnumber_listing", "result": result})
+            if r is None:
+                rows.append({
+                    "issue_id": iid, "magazine_id": "WSJ", "magazine_title": "週刊少年ジャンプ", "issue_year": y, "issue_number": n,
+                    "combined_issue_number": f"{n}-{partner}" if partner else None, "is_combined": bool(partner),
+                    "publication_date": None, "publication_date_combined_end": None, "release_date": o["release_date"],
+                    "date_precision": "unknown", "edition_type": "print", "total_volume_number": None, "volume_number": None,
+                    "page_count": None, "price": None, "contents_available": False, "contents_item_count": 0, "manga_item_count": 0,
+                    "contents_status": "missing", "contents_page_coverage": None, "source_id": osid, "madb_issue_ids": None,
+                    "madb_date_published": None, "release_date_source": osid, "official_listing_id": o["official_id"],
+                    "confirmed_by": osid, "verification_status": "primary_official_listing",
+                    "notes": "集英社公式バックナンバー一覧のみ（表紙表示日付・通巻・目次は未取得）",
+                })
+                vrec("existence", "listed", "source_only")
+                continue
+            r["official_listing_id"] = o["official_id"]
+            r["confirmed_by"] = f"{r['confirmed_by']};{osid}"
+            r["verification_status"] = "primary_official_listing"
+            vrec("existence", "listed", "match")
+            # 発売日
+            if r["release_date"]:
+                res = "match" if r["release_date"] == o["release_date"] else "mismatch"
+                vrec("release_date", o["release_date"], res)
+                if res == "mismatch":
+                    add_disc(iid, "release_date", r["release_date"], o["release_date"], "major",
+                             "MADB dateReleased と集英社公式の発売日が不一致", sb=osid)
+            else:
+                r["release_date"], r["release_date_source"] = o["release_date"], osid
+                vrec("release_date", o["release_date"], "filled_from_primary")
+            # 合併号
+            mp = int(r["combined_issue_number"].split("-")[1]) if r["combined_issue_number"] else None
+            if partner or mp or r["is_combined"]:
+                res = "match" if partner == mp and bool(partner) == bool(r["is_combined"]) else "mismatch"
+                vrec("combined_issue_number", f"{n}-{partner}" if partner else "", res)
+                if res == "mismatch":
+                    if partner and not mp and r["is_combined"]:
+                        r["combined_issue_number"] = f"{n}-{partner}"
+                        vrec("combined_issue_number", f"{n}-{partner}", "filled_from_primary")
+                    else:
+                        add_disc(iid, "combined_issue_number", r["combined_issue_number"] or ("合併(相手不明)" if r["is_combined"] else "単独"),
+                                 f"{n}-{partner}" if partner else "単独", "major", "MADB と集英社公式で合併号の扱いが不一致", sb=osid)
+        rows.sort(key=lambda r: (r["issue_year"] or 0, r["issue_number"] or 0))
+    from scripts.lib.common import MASTER as _M  # noqa: E402
+    write_csv(_M / "verification_records.csv", ver,
+              ["verification_id", "entity_type", "entity_id", "field", "value", "source_id", "source_layer", "checked_at", "method", "result"])
 
     # combined partner numbers must not also exist as their own row
     present = {(r["issue_year"], r["issue_number"]): r["issue_id"] for r in rows}
@@ -255,11 +319,18 @@ def main() -> int:
                 and last["issue_id"] not in outliers and nxt[0]["issue_id"] not in outliers:
             diff = nxt[0]["total_volume_number"] - last["total_volume_number"]
             year_end = "continuous_by_total_volume" if diff == 1 else f"total_volume_gap_{diff - 1}"
+        elif last and nxt and last["release_date"] and nxt[0]["release_date"]:
+            # 通巻が無い年は発売日の間隔で評価（週刊: 7日、合併号は14日。祝日等の前倒し・後ろ倒しに3日の余裕）
+            d = (_dt.date.fromisoformat(nxt[0]["release_date"]) - _dt.date.fromisoformat(last["release_date"])).days
+            allowed = 7 * (2 if last["is_combined"] else 1) + 3
+            year_end = "continuous_by_release_date" if 0 < d <= allowed else f"release_date_gap_{d}d"
+        elif last and not nxt and yv == ref_year:
+            year_end = "after_reference_date"
         else:
             year_end = "not_evaluable"
         if not yr:
             status = "no_data_in_source"
-        elif missing_nums or gaps_dt or year_end.startswith("total_volume_gap"):
+        elif missing_nums or gaps_dt or year_end.startswith(("total_volume_gap", "release_date_gap")):
             status = "gaps_detected"
         else:
             status = "no_gap_detected"
@@ -268,7 +339,8 @@ def main() -> int:
             "observed_with_contents": sum(1 for r in yr if r["contents_available"]),
             "contents_status_counts": dict(sorted(collections.Counter(r["contents_status"] for r in yr).items())),
             "first_issue_number_seen": min(covered) if covered else None, "max_issue_number_seen": max_no,
-            "last_publication_date_seen": max((r["publication_date"] for r in yr), default=None),
+            "last_publication_date_seen": max((r["publication_date"] for r in yr if r["publication_date"]), default=None),
+            "last_release_date_seen": max((r["release_date"] for r in yr if r["release_date"]), default=None),
             "issue_numbers_not_seen_below_max": missing_nums,
             "publication_date_gaps": gaps_dt,
             "year_end_check": year_end,

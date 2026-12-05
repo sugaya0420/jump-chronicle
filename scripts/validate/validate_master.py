@@ -9,7 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from scripts.lib.common import MASTER, load_yaml, read_csv  # noqa: E402
 
-ALLOWED_VERIFICATION = {"secondary_archive_bibliographic", "primary_confirmed", "multi_source_confirmed", "unverified"}
+ALLOWED_VERIFICATION = {"secondary_archive_bibliographic", "primary_official_listing", "primary_confirmed", "multi_source_confirmed", "unverified"}
 ALLOWED_LEVELS = {"S", "A", "B", "C", "D", "U"}
 ALLOWED_CONTENTS_STATUS = {"complete", "partial", "available_unverified", "missing", "conflicting"}
 ALLOWED_PUB_TYPES = {"regular_candidate", "one_shot", "special", "serialization", "unclassified"}
@@ -39,7 +39,7 @@ def check_all() -> list[str]:
     for r in issues:
         iid = r["issue_id"]
         # required provenance
-        if not r["source_id"] or not r["madb_issue_ids"]:
+        if not r["source_id"] or not (r["madb_issue_ids"] or r["official_listing_id"]):
             errs.append(f"{iid}: missing provenance")
         # future dates
         for f in ("publication_date", "release_date", "publication_date_combined_end"):
@@ -67,8 +67,10 @@ def check_all() -> list[str]:
         if r["verification_status"] == "primary_confirmed" and (not src or src["layer"] != "1"):
             errs.append(f"{iid}: primary_confirmed but source layer is not 1")
         # release_date only from a source field (never derived)
-        if r["release_date"] and r["source_id"].startswith("MADB") is False:
-            errs.append(f"{iid}: release_date from unexpected source")
+        if r["release_date"] and r["release_date_source"] not in sources:
+            errs.append(f"{iid}: release_date without a recorded source field")
+        if r["verification_status"] == "primary_official_listing" and (not r["official_listing_id"] or sources.get("SHUEISHA_WSJ_BACKNUMBER", {}).get("layer") != "1"):
+            errs.append(f"{iid}: primary_official_listing without official listing id")
         if r["contents_status"] not in ALLOWED_CONTENTS_STATUS:
             errs.append(f"{iid}: bad contents_status {r['contents_status']}")
         if r["contents_status"] == "complete" and r["verification_status"] != "primary_confirmed":

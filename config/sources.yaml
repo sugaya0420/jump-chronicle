@@ -76,7 +76,7 @@ sources:
     redistribution_of_raw: not_committed
     derived_from: publisher
     independent_research: true
-    status: surveyed_pending_fetch
+    status: fetched
     note: "号単位の一次情報（発売日・合併号）。目次は含まない。各号リンク先のゼブラックは利用規約同意が必要かつ「無断複製転送禁止」のため使用しない。"
   - source_id: ZEBRACK
     name: ゼブラック（集英社 電子書店）雑誌号ページ

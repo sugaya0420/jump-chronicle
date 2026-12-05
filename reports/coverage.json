@@ -1,28 +1,28 @@
 {
   "source_id": "MADB_DATASET_1_2_22",
   "reference_date": "2026-12-05",
-  "physical_issues_in_master": 2427,
+  "physical_issues_in_master": 2821,
   "madb_issue_records": 2429,
   "issues_with_contents": 2371,
   "contents_holding_rate": {
     "numerator": 2371,
-    "denominator": 2427,
+    "denominator": 2821,
     "denominator_basis": "issue_master収録号（創刊〜基準日の全号ではない）"
   },
   "contents_completeness_confirmed_rate": {
     "numerator": 0,
-    "denominator": 2427,
+    "denominator": 2821,
     "note": "complete は一次資料で全項目確認した号のみ"
   },
   "contents_status_counts": {
     "available_unverified": 2366,
     "conflicting": 3,
-    "missing": 56,
+    "missing": 450,
     "partial": 2
   },
   "contents_items": 74854,
   "first_issue": "JUMP-1968-01",
-  "last_issue": "JUMP-2022-52",
+  "last_issue": "JUMP-2026-53",
   "last_publication_date_in_source": "2022-12-12",
   "total_volume_number_range_clean": [
     1,
@@ -99,7 +99,7 @@
   "total_volume_note": "通巻欠番は増刊号等が通巻を消費している可能性があり、本誌欠号の証拠としては扱わない（未検証）。",
   "issue_capture_rate_to_reference_date": null,
   "issue_capture_rate_note": "創刊〜集計基準日までの全発行号数（分母）は未確定のため捕捉率は算出しない。号数連続性・発行日間隔による欠落検出結果を報告する。",
-  "open_discrepancies": 24,
+  "open_discrepancies": 27,
   "per_decade": [
     {
       "decade": "1960s",
@@ -262,16 +262,14 @@
         2010,
         2019
       ],
-      "observed_physical_issues": 409,
+      "observed_physical_issues": 480,
       "observed_with_contents": 366,
       "contents_status_counts": {
         "available_unverified": 364,
         "conflicting": 2,
-        "missing": 43
+        "missing": 114
       },
-      "years_no_data": [
-        2019
-      ],
+      "years_no_data": [],
       "years_gaps_detected": [
         2012,
         2013,
@@ -283,11 +281,10 @@
         2014,
         2015,
         2016,
-        2018
+        2018,
+        2019
       ],
-      "years_year_end_not_evaluable": [
-        2018
-      ],
+      "years_year_end_not_evaluable": [],
       "missing_issue_numbers": 0,
       "publication_date_gaps": 7,
       "total_volume_gaps_informational": 2
@@ -298,27 +295,24 @@
         2020,
         2026
       ],
-      "observed_physical_issues": 11,
+      "observed_physical_issues": 334,
       "observed_with_contents": 0,
       "contents_status_counts": {
-        "missing": 11
+        "missing": 334
       },
-      "years_no_data": [
+      "years_no_data": [],
+      "years_gaps_detected": [],
+      "years_no_gap_detected": [
         2020,
         2021,
+        2022,
         2023,
         2024,
         2025,
         2026
       ],
-      "years_gaps_detected": [
-        2022
-      ],
-      "years_no_gap_detected": [],
-      "years_year_end_not_evaluable": [
-        2022
-      ],
-      "missing_issue_numbers": 41,
+      "years_year_end_not_evaluable": [],
+      "missing_issue_numbers": 0,
       "publication_date_gaps": 0,
       "total_volume_gaps_informational": 0
     }
@@ -334,6 +328,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 11,
       "last_publication_date_seen": "1968-12-26",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "not_evaluable",
@@ -352,6 +347,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 28,
       "last_publication_date_seen": "1969-12-29",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -374,6 +370,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1970-12-21",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -393,6 +390,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 53,
       "last_publication_date_seen": "1971-12-27",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -416,6 +414,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 53,
       "last_publication_date_seen": "1972-12-18",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [
         {
@@ -445,6 +444,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 53,
       "last_publication_date_seen": "1973-12-17",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -465,6 +465,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 53,
       "last_publication_date_seen": "1974-12-30",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -485,6 +486,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1975-12-29",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -506,6 +508,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1976-12-27",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -529,6 +532,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1977-12-26",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -551,6 +555,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1978-12-25",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -575,6 +580,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1979-12-24",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -598,6 +604,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1980-12-29",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -620,6 +627,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 53,
       "last_publication_date_seen": "1981-12-14",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -642,6 +650,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1982-12-13",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -663,6 +672,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1983-12-12",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -682,6 +692,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1984-12-10",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -699,6 +710,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1985-12-09",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -716,6 +728,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1986-12-08",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -733,6 +746,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1987-12-07",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -750,6 +764,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 53,
       "last_publication_date_seen": "1988-12-12",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -767,6 +782,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1989-12-11",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [
         {
@@ -792,6 +808,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 53,
       "last_publication_date_seen": "1990-12-17",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [
         {
@@ -818,6 +835,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1991-12-16",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -835,6 +853,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1992-12-14",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [
         {
@@ -867,6 +886,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1993-12-13",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -885,6 +905,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1994-12-12",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -902,6 +923,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1995-12-11",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -919,6 +941,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1996-12-09",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -936,6 +959,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1997-12-08",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -953,6 +977,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "1998-12-07",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -972,6 +997,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 53,
       "last_publication_date_seen": "1999-12-06",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -989,6 +1015,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "2000-12-11",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [
         {
@@ -1014,6 +1041,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "2001-12-10",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -1031,6 +1059,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "2002-12-09",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -1048,6 +1077,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "2003-12-08",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -1065,6 +1095,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 53,
       "last_publication_date_seen": "2004-12-13",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -1082,6 +1113,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "2005-12-12",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -1099,6 +1131,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "2006-12-11",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -1116,6 +1149,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "2007-12-10",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -1133,6 +1167,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "2008-12-08",
+      "last_release_date_seen": null,
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -1150,6 +1185,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 53,
       "last_publication_date_seen": "2009-12-14",
+      "last_release_date_seen": "2009-11-30",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -1167,6 +1203,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "2010-12-13",
+      "last_release_date_seen": "2010-11-29",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -1184,6 +1221,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 51,
       "last_publication_date_seen": "2011-12-12",
+      "last_release_date_seen": "2011-11-28",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -1205,6 +1243,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "2012-12-10",
+      "last_release_date_seen": "2012-11-26",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [
         {
@@ -1244,6 +1283,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "2013-12-09",
+      "last_release_date_seen": "2013-11-25",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [
         {
@@ -1276,6 +1316,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "2014-12-08",
+      "last_release_date_seen": "2014-11-22",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -1293,6 +1334,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 53,
       "last_publication_date_seen": "2015-12-14",
+      "last_release_date_seen": "2015-11-30",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -1310,6 +1352,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "2016-12-12",
+      "last_release_date_seen": "2016-11-28",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
       "year_end_check": "continuous_by_total_volume",
@@ -1328,6 +1371,7 @@
       "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "2017-12-11",
+      "last_release_date_seen": "2017-11-27",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [
         {
@@ -1352,184 +1396,165 @@
     },
     {
       "year": 2018,
-      "observed_physical_issues": 25,
+      "observed_physical_issues": 48,
       "observed_with_contents": 0,
       "contents_status_counts": {
-        "missing": 25
+        "missing": 48
       },
       "first_issue_number_seen": 1,
-      "max_issue_number_seen": 28,
+      "max_issue_number_seen": 52,
       "last_publication_date_seen": "2018-06-25",
+      "last_release_date_seen": "2018-11-26",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
-      "year_end_check": "not_evaluable",
+      "year_end_check": "continuous_by_release_date",
       "total_volume_gaps_inside_year_informational": [],
       "expected_physical_issues": null,
       "status": "no_gap_detected"
     },
     {
       "year": 2019,
-      "observed_physical_issues": 0,
+      "observed_physical_issues": 48,
       "observed_with_contents": 0,
-      "contents_status_counts": {},
-      "first_issue_number_seen": null,
-      "max_issue_number_seen": null,
+      "contents_status_counts": {
+        "missing": 48
+      },
+      "first_issue_number_seen": 1,
+      "max_issue_number_seen": 52,
       "last_publication_date_seen": null,
+      "last_release_date_seen": "2019-11-25",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
-      "year_end_check": "not_evaluable",
+      "year_end_check": "continuous_by_release_date",
       "total_volume_gaps_inside_year_informational": [],
       "expected_physical_issues": null,
-      "status": "no_data_in_source"
+      "status": "no_gap_detected"
     },
     {
       "year": 2020,
-      "observed_physical_issues": 0,
+      "observed_physical_issues": 47,
       "observed_with_contents": 0,
-      "contents_status_counts": {},
-      "first_issue_number_seen": null,
-      "max_issue_number_seen": null,
+      "contents_status_counts": {
+        "missing": 47
+      },
+      "first_issue_number_seen": 1,
+      "max_issue_number_seen": 52,
       "last_publication_date_seen": null,
+      "last_release_date_seen": "2020-11-30",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
-      "year_end_check": "not_evaluable",
+      "year_end_check": "continuous_by_release_date",
       "total_volume_gaps_inside_year_informational": [],
       "expected_physical_issues": null,
-      "status": "no_data_in_source"
+      "status": "no_gap_detected"
     },
     {
       "year": 2021,
-      "observed_physical_issues": 0,
+      "observed_physical_issues": 47,
       "observed_with_contents": 0,
-      "contents_status_counts": {},
-      "first_issue_number_seen": null,
-      "max_issue_number_seen": null,
+      "contents_status_counts": {
+        "missing": 47
+      },
+      "first_issue_number_seen": 1,
+      "max_issue_number_seen": 52,
       "last_publication_date_seen": null,
+      "last_release_date_seen": "2021-11-29",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
-      "year_end_check": "not_evaluable",
+      "year_end_check": "continuous_by_release_date",
       "total_volume_gaps_inside_year_informational": [],
       "expected_physical_issues": null,
-      "status": "no_data_in_source"
+      "status": "no_gap_detected"
     },
     {
       "year": 2022,
-      "observed_physical_issues": 11,
+      "observed_physical_issues": 48,
       "observed_with_contents": 0,
       "contents_status_counts": {
-        "missing": 11
+        "missing": 48
       },
-      "first_issue_number_seen": 42,
+      "first_issue_number_seen": 1,
       "max_issue_number_seen": 52,
       "last_publication_date_seen": "2022-12-12",
-      "issue_numbers_not_seen_below_max": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        33,
-        34,
-        35,
-        36,
-        37,
-        38,
-        39,
-        40,
-        41
-      ],
+      "last_release_date_seen": "2022-11-28",
+      "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
-      "year_end_check": "not_evaluable",
+      "year_end_check": "continuous_by_release_date",
       "total_volume_gaps_inside_year_informational": [],
       "expected_physical_issues": null,
-      "status": "gaps_detected"
+      "status": "no_gap_detected"
     },
     {
       "year": 2023,
-      "observed_physical_issues": 0,
+      "observed_physical_issues": 48,
       "observed_with_contents": 0,
-      "contents_status_counts": {},
-      "first_issue_number_seen": null,
-      "max_issue_number_seen": null,
+      "contents_status_counts": {
+        "missing": 48
+      },
+      "first_issue_number_seen": 1,
+      "max_issue_number_seen": 52,
       "last_publication_date_seen": null,
+      "last_release_date_seen": "2023-11-27",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
-      "year_end_check": "not_evaluable",
+      "year_end_check": "continuous_by_release_date",
       "total_volume_gaps_inside_year_informational": [],
       "expected_physical_issues": null,
-      "status": "no_data_in_source"
+      "status": "no_gap_detected"
     },
     {
       "year": 2024,
-      "observed_physical_issues": 0,
+      "observed_physical_issues": 48,
       "observed_with_contents": 0,
-      "contents_status_counts": {},
-      "first_issue_number_seen": null,
-      "max_issue_number_seen": null,
+      "contents_status_counts": {
+        "missing": 48
+      },
+      "first_issue_number_seen": 1,
+      "max_issue_number_seen": 52,
       "last_publication_date_seen": null,
+      "last_release_date_seen": "2024-11-25",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
-      "year_end_check": "not_evaluable",
+      "year_end_check": "continuous_by_release_date",
       "total_volume_gaps_inside_year_informational": [],
       "expected_physical_issues": null,
-      "status": "no_data_in_source"
+      "status": "no_gap_detected"
     },
     {
       "year": 2025,
-      "observed_physical_issues": 0,
+      "observed_physical_issues": 48,
       "observed_with_contents": 0,
-      "contents_status_counts": {},
-      "first_issue_number_seen": null,
-      "max_issue_number_seen": null,
+      "contents_status_counts": {
+        "missing": 48
+      },
+      "first_issue_number_seen": 1,
+      "max_issue_number_seen": 52,
       "last_publication_date_seen": null,
+      "last_release_date_seen": "2025-11-25",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
-      "year_end_check": "not_evaluable",
+      "year_end_check": "continuous_by_release_date",
       "total_volume_gaps_inside_year_informational": [],
       "expected_physical_issues": null,
-      "status": "no_data_in_source"
+      "status": "no_gap_detected"
     },
     {
       "year": 2026,
-      "observed_physical_issues": 0,
+      "observed_physical_issues": 48,
       "observed_with_contents": 0,
-      "contents_status_counts": {},
-      "first_issue_number_seen": null,
-      "max_issue_number_seen": null,
+      "contents_status_counts": {
+        "missing": 48
+      },
+      "first_issue_number_seen": 1,
+      "max_issue_number_seen": 53,
       "last_publication_date_seen": null,
+      "last_release_date_seen": "2026-11-30",
       "issue_numbers_not_seen_below_max": [],
       "publication_date_gaps": [],
-      "year_end_check": "not_evaluable",
+      "year_end_check": "after_reference_date",
       "total_volume_gaps_inside_year_informational": [],
       "expected_physical_issues": null,
-      "status": "no_data_in_source"
+      "status": "no_gap_detected"
     }
   ]
 }

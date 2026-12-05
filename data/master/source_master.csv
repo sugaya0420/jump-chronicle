@@ -6,5 +6,5 @@ MADB_LOD_DOWNLOAD_PAGE,MADB Lab LODダウンロードページ,2,,https://mediag
 MANGASEEK,まんがseek,3,,https://mangaseek.net/,,,,,,,not_accessible_from_build_env,
 NDL_SEARCH,国立国会図書館サーチ,2,,https://ndlsearch.ndl.go.jp/,,,,,,,not_accessible_from_build_env,
 SHUEISHA_OFFICIAL,集英社公式サイト・少年ジャンプ公式,1,,https://www.shonenjump.com/j/,,,,,,,not_yet_researched,
-SHUEISHA_WSJ_BACKNUMBER,集英社『週刊少年ジャンプ』公式サイト バックナンバー一覧（backnumber.json）,1,集英社,https://www.shonenjump.com/j/backnumber/,取得時点のJSON（2026-12-05確認 600件 2014年27号〜2026年53号）,公式ページが読み込むJSONを1リクエスト取得（robots.txt Crawl-delay 2）,明示なし。号数・合併表記・発売日の事実のみ利用し、原データ・画像は保存/再配布しない,not_committed,publisher,True,surveyed_pending_fetch,号単位の一次情報（発売日・合併号）。目次は含まない。各号リンク先のゼブラックは利用規約同意が必要かつ「無断複製転送禁止」のため使用しない。
+SHUEISHA_WSJ_BACKNUMBER,集英社『週刊少年ジャンプ』公式サイト バックナンバー一覧（backnumber.json）,1,集英社,https://www.shonenjump.com/j/backnumber/,取得時点のJSON（2026-12-05確認 600件 2014年27号〜2026年53号）,公式ページが読み込むJSONを1リクエスト取得（robots.txt Crawl-delay 2）,明示なし。号数・合併表記・発売日の事実のみ利用し、原データ・画像は保存/再配布しない,not_committed,publisher,True,fetched,号単位の一次情報（発売日・合併号）。目次は含まない。各号リンク先のゼブラックは利用規約同意が必要かつ「無断複製転送禁止」のため使用しない。
 ZEBRACK,ゼブラック（集英社 電子書店）雑誌号ページ,1,,https://zebrack-comic.shueisha.co.jp/,,,,,,,not_used,利用規約への同意が必要。サイト表示「このサイトのデータの著作権は集英社が保有します。無断複製転送放送等は禁止」。自動取得しない。

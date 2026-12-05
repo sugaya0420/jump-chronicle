@@ -43,6 +43,14 @@ def test_release_dates_are_verbatim():
     for line in open(p, encoding="utf-8"):
         r = json.loads(line)
         released[r["@id"].rsplit("/", 1)[-1]] = r.get("dateReleased")
+    official = {}
+    op = INTERIM / "shueisha_backnumber.csv"
+    if op.exists():
+        official = {r["official_id"]: r["release_date"] for r in read_csv(op)}
     for row in read_csv(MASTER / "issue_master.csv"):
-        if row["release_date"]:
+        if not row["release_date"]:
+            continue
+        if row["release_date_source"] == "SHUEISHA_WSJ_BACKNUMBER":
+            assert official.get(row["official_listing_id"]) == row["release_date"]
+        else:
             assert row["release_date"] in {released[i] for i in row["madb_issue_ids"].split(";")}
