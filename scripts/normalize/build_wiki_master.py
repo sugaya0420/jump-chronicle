@@ -214,7 +214,9 @@ def main() -> int:
                     run = []
     fields = MANGA_FIELDS + [f for f in EXTRA if f not in MANGA_FIELDS]
     write_csv(MASTER / "manga_master.csv", manga, fields)
-    write_csv(MASTER / "publication_records.csv", pubs, PUB_FIELDS)
+    # ゼブラック由来の掲載記録は公開リポジトリに入れない（規約配慮）。照合結果のみ manga_master に残す
+    write_csv(MASTER / "publication_records.csv", [p for p in pubs if p["source_id"] != zsid], PUB_FIELDS)
+    write_csv(INTERIM / "publication_records_zebrack.csv", [p for p in pubs if p["source_id"] == zsid], PUB_FIELDS)
     write_csv(MASTER / "serialization_periods.csv", periods, PERIOD_FIELDS)
     cnt = collections.Counter(m["determination_status"] for m in manga)
     chk = collections.Counter((m["start_issue_check"], m["end_issue_check"]) for m in manga)
