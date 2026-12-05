@@ -15,6 +15,7 @@ STEPS = [
     ["scripts/normalize/extract_madb_jump.py", "--source-id", "{sid}"],
     ["scripts/normalize/build_issue_master.py", "--source-id", "{sid}"],
     ["scripts/normalize/build_reference_tables.py"],
+    ["scripts/normalize/build_work_candidates.py", "--source-id", "{sid}"],
     ["scripts/validate/validate_master.py"],
     ["scripts/export/render_reports.py"],
 ]
