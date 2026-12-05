@@ -1,0 +1,6 @@
+source_id,depends_on,relation,note
+MADB_DATASET_V1_1,MADB,snapshot_of,MADB本体のスナップショット
+MADB_DATASET_1_2_22,MADB,snapshot_of,MADB本体のスナップショット。V1_1とは独立資料として数えない
+JAJANKEN,MADB,primarily_derived_from,サイト自己申告。MADB欠落分のみ独自補完（本誌・ネット・コミックス）。項目ごとの由来は区別不能
+SHUEISHA_WSJ_BACKNUMBER,publisher,official_publisher_listing,MADBとは独立（出版社自身の公表）
+WIKIPEDIA_WSJ_LIST,NISHIMURA_MANGA_HENSHUJUTSU_LIST,cites_as_reference,参考文献に西村繁男『まんが編集術』巻末全作品リスト（〜1998年）と本誌各号。MADB由来の記載なし。編集者・時期ごとの依拠資料は区別不能

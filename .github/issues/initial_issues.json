@@ -1,0 +1,66 @@
+[
+  {
+    "title": "[01] プロジェクト初期構築・要件定義",
+    "body": "**フェーズ**: Phase 1\n\n## 目的\nREADME/CLAUDE.md/docs/設定/ディレクトリ/CI を整備する。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\nREADME.md, CLAUDE.md, docs/*.md, config/*.yaml, .github/workflows/validate.yml\n\n## 完了条件\nCI が緑、docs に要件・方針・辞書・決定記録がある\n\n## 依存関係\nなし\n"
+  },
+  {
+    "title": "[02] MADB公式データセットの取得と利用条件確認",
+    "body": "**フェーズ**: Phase 2\n\n## 目的\nMADB データセットの最新版・収録範囲・利用条件を確認し、再実行可能な取得スクリプトで取得する（SHA-256・取得日時・URL・版を記録）。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\nscripts/fetch/fetch_madb.py, data/reference/fetch_manifest.json, config/sources.yaml\n\n## 完了条件\n最新リリース（現時点 1.2.22）の必要 asset を取得し公式 digest と一致\n\n## 依存関係\n#1\n"
+  },
+  {
+    "title": "[03] 全発行号マスター構築",
+    "body": "**フェーズ**: Phase 3\n\n## 目的\n創刊号〜集計基準日の全発行号を issue_master.csv に。合併号・号数年/表示日付/発売日の分離、年代別の欠落集計。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\ndata/master/issue_master.csv/json, reports/coverage.json\n\n## 完了条件\nMADB 収録範囲で号数欠落0または理由付き。MADB 未収録期間（2018年後半〜）の補完方針が決まっている\n\n## 依存関係\n#2\n"
+  },
+  {
+    "title": "[04] 全掲載実績データ抽出",
+    "body": "**フェーズ**: Phase 4\n\n## 目的\n各号の目次細目から本誌掲載実績を抽出し publication_records.csv を生成。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\ndata/master/publication_records.csv\n\n## 完了条件\n全号の目次細目が処理済み、未処理件数0\n\n## 依存関係\n#3\n"
+  },
+  {
+    "title": "[05] 全連載作品候補マスター生成",
+    "body": "**フェーズ**: Phase 4\n\n## 目的\n掲載実績から作品候補の和集合を作り、タイトル・作者を正規化、連載/読切を区別。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\nmanga_master.csv, title_aliases.csv, author_master.csv, manga_authors.csv, excluded_candidates.csv\n\n## 完了条件\n候補処理率100%、重複0\n\n## 依存関係\n#4\n"
+  },
+  {
+    "title": "[06] 独立した複数資料との突合",
+    "body": "**フェーズ**: Phase 5\n\n## 目的\nMADB と独立な資料（専門DB等）と開始・終了号を照合。依存関係を記録。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\nverification_records.csv, discrepancies.csv, source_dependencies.csv\n\n## 完了条件\n照合率と不一致を報告\n\n## 依存関係\n#5\n"
+  },
+  {
+    "title": "[07] 集英社・本誌による一次情報検証",
+    "body": "**フェーズ**: Phase 5\n\n## 目的\n集英社公式・本誌現物・公式電子版で開始/終了号等を確認。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\nverification_records.csv\n\n## 完了条件\n一次資料確認率を項目単位で報告\n\n## 依存関係\n#5\n"
+  },
+  {
+    "title": "[08] 休載・中断・移籍データ構築",
+    "body": "**フェーズ**: Phase 5\n\n## 目的\nserialization_periods.csv を構築。資料不足は unknown、休載確定は資料がある場合のみ。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\nserialization_periods.csv\n\n## 完了条件\nHUNTER×HUNTER・ブラッククローバー等の重点作品で検証\n\n## 依存関係\n#4 #7\n"
+  },
+  {
+    "title": "[09] 全作品のジャンル分類",
+    "body": "**フェーズ**: Phase 6\n\n## 目的\n主ジャンル1・副ジャンル複数。公式ジャンルと独自分類を区別、AI分類は根拠とレビュー記録付き。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\nmanga_genres.csv\n\n## 完了条件\n分類率100%\n\n## 依存関係\n#5\n"
+  },
+  {
+    "title": "[10] キーカラー設定",
+    "body": "**フェーズ**: Phase 6\n\n## 目的\n可視化用の独自キーカラー（公式指定ではない）を理由付きで設定。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\ncolor_master.csv\n\n## 完了条件\n全作品に色と理由\n\n## 依存関係\n#5\n"
+  },
+  {
+    "title": "[11] 自動テスト・データ品質検証",
+    "body": "**フェーズ**: Phase 6\n\n## 目的\n指示書 §13 のテストを網羅し CI で実行。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\ntests/, scripts/validate/\n\n## 完了条件\n§13 全項目が実装済み\n\n## 依存関係\n#1\n"
+  },
+  {
+    "title": "[12] HTML可視化の実装",
+    "body": "**フェーズ**: Phase 7\n\n## 目的\nA案（白基調・左作品名・右年代軸・キーカラー横棒）。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\nweb/\n\n## 完了条件\nマスターデータ連携で全作品表示\n\n## 依存関係\n#9 #10 #11\n"
+  },
+  {
+    "title": "[13] 検索・フィルター・ソート・ズーム機能",
+    "body": "**フェーズ**: Phase 7\n\n## 目的\n検索、複数ジャンル・期間・年代・状態・検証レベルの絞り込み、ソート、拡大縮小。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\nweb/\n\n## 完了条件\n§16 基本機能を満たす\n\n## 依存関係\n#12\n"
+  },
+  {
+    "title": "[14] 年代アニメーション実装",
+    "body": "**フェーズ**: Phase 7\n\n## 目的\n1968年からの再生・一時停止・シーク・速度・年代ジャンプ。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\nweb/\n\n## 完了条件\n§16 アニメーション要件を満たす\n\n## 依存関係\n#12\n"
+  },
+  {
+    "title": "[15] 公開前の品質・権利監査",
+    "body": "**フェーズ**: Phase 7\n\n## 目的\n公開前に品質指標と権利（画像・ロゴ不使用等）を監査し ChatGPT レビュー。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\n監査レポート\n\n## 完了条件\nユーザー承認\n\n## 依存関係\n#11 #13 #14\n"
+  },
+  {
+    "title": "[16] 新刊発売時の更新処理",
+    "body": "**フェーズ**: 運用\n\n## 目的\nMADB 新リリース・新刊に追随する更新手順と自動化。\n\n## 作業内容\n- 指示書の該当節に従う（docs/requirements.md）\n- 推測補完禁止・出典記録（CLAUDE.md）\n\n## 成果物\nscripts/, docs/\n\n## 完了条件\n手順書と再実行で差分が出る\n\n## 依存関係\n#3 #4\n"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "source_id": "SHUEISHA_WSJ_BACKNUMBER",
+  "url": "https://www.shonenjump.com/j/assets/json/backnumber.json",
+  "fetched_at": "2026-12-05T18:26:36+00:00",
+  "bytes": 239853,
+  "sha256": "66dac9fdc9a30a7af448dd54e1fd76eba90b4176307788dfe8b2d9d730d8c8d8",
+  "items": 600,
+  "unparsed": 0,
+  "robots": "User-Agent: * / Crawl-delay: 2 (2026-12-05 確認)",
+  "redistribution_of_raw": "not_committed (集英社サイトのデータ。号数・発売日の事実のみ派生利用)"
+}

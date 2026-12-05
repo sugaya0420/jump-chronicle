@@ -1,0 +1,15 @@
+# プロジェクト独自の編集分類（公式ジャンルではない）
+genres:
+  - {genre_id: G01, name: バトル・アクション}
+  - {genre_id: G02, name: 冒険・ファンタジー}
+  - {genre_id: G03, name: ギャグ・コメディ}
+  - {genre_id: G04, name: スポーツ}
+  - {genre_id: G05, name: 恋愛・ラブコメ}
+  - {genre_id: G06, name: SF・科学}
+  - {genre_id: G07, name: ミステリー・サスペンス}
+  - {genre_id: G08, name: ホラー・オカルト}
+  - {genre_id: G09, name: 学園・青春}
+  - {genre_id: G10, name: 日常・人間ドラマ}
+  - {genre_id: G11, name: 歴史・時代劇}
+  - {genre_id: G12, name: 料理・職業・専門分野}
+  - {genre_id: G99, name: 未分類}

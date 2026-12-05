@@ -1,0 +1,14 @@
+genre_id,name,kind
+G01,バトル・アクション,project_editorial
+G02,冒険・ファンタジー,project_editorial
+G03,ギャグ・コメディ,project_editorial
+G04,スポーツ,project_editorial
+G05,恋愛・ラブコメ,project_editorial
+G06,SF・科学,project_editorial
+G07,ミステリー・サスペンス,project_editorial
+G08,ホラー・オカルト,project_editorial
+G09,学園・青春,project_editorial
+G10,日常・人間ドラマ,project_editorial
+G11,歴史・時代劇,project_editorial
+G12,料理・職業・専門分野,project_editorial
+G99,未分類,project_editorial

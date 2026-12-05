@@ -1,0 +1,20 @@
+project: JUMP CHRONICLE
+description: 週刊少年ジャンプ歴代連載作品データベース
+# 集計基準日。これより後の日付を持つデータはテストで弾く。
+reference_date: "2026-12-05"
+timezone: Asia/Tokyo
+target_period:
+  first_issue: "1968 創刊号（少年ジャンプ 1968年8月1日号）"
+  last_issue_on_or_before: "2026-12-05"
+# 雑誌系譜。MADBの雑誌IDは名前空間URIではなく識別子末尾（C番号）で照合する
+# （MADBは2024-11-26にURI名前空間を mediaarts-db.bunka.go.jp → mediaarts-db.artmuseums.go.jp へ変更）。
+magazine_lineage:
+  - magazine_id: SJ
+    madb_id: C119465
+    title: 少年ジャンプ
+    note: 創刊時の誌名。1968-08-01〜1969-10-13 月2回刊。号数は週刊化後も年内で継続。
+  - magazine_id: WSJ
+    madb_id: C119459
+    title: 週刊少年ジャンプ
+    note: 1969年20号（1969-11-03表示）から週刊化。
+issue_id_prefix: JUMP

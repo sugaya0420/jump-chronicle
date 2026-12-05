@@ -1,0 +1,25 @@
+{
+  "source_a": "MADB_DATASET_1_2_22",
+  "source_b": "WIKIPEDIA_WSJ_LIST",
+  "madb_contents_last_issue": "JUMP-2017-33",
+  "wikipedia_rows": 797,
+  "madb_candidates": 2297,
+  "union_rows": 2430,
+  "wiki_rows_matched": 672,
+  "madb_candidates_matched": 677,
+  "madb_serialization_candidates_matched": 643,
+  "categories": {
+    "creator_mismatch": 18,
+    "duplicate_or_series_merge_candidate": 19,
+    "end_issue_mismatch": 44,
+    "madb_only_other_candidate": 1589,
+    "madb_only_serialization_candidate": 31,
+    "matches_provisional_exclusion": 35,
+    "same_title_different_work_candidate": 2,
+    "start_issue_mismatch": 28,
+    "title_mismatch": 70,
+    "wiki_only_in_madb_contents_range": 4,
+    "wiki_only_outside_madb_contents_range": 121
+  },
+  "note": "Wikipedia は第4層（一般百科事典）。一致しても判定状態は上げない。両資料の一致は独立資料との照合件数として報告するが、一次資料確認ではない。"
+}

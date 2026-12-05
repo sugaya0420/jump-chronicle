@@ -1,0 +1,165 @@
+manga_id,canonical_title,categories,category_count,details
+W983f28015f,BASTARD!! -暗黒の破壊神-（背徳の掟編）,duplicate_or_series_merge_candidate;end_issue_mismatch;matches_provisional_exclusion;start_issue_mismatch;status_unresolved;title_mismatch,6,duplicate_or_series_merge_candidate: Wikipedia 1行に MADB 候補が複数: BASTARD!! -暗黒の破壊神- / BASTARD!! 暗黒の破壊神 | title_mismatch: 表記ゆれ候補（作者一致） | start_issue_mismatch: wiki=JUMP-1997-05 madb=JUMP-1988-14（連載候補の連載開始） | end_issue_mismatch: wiki=JUMP-2000-36 madb=JUMP-1989-36 | title_mismatch: 表記ゆれ候補（作者一致） | start_issue_mismatch: wiki=JUMP-1997-05 madb=JUMP-1998-30（初掲載） | matches_provisional_exclusion: MADB側の分類=unclassified 掲載12号 最長ラン1 | duplicate_or_series_merge_candidate: MADB 候補1件に Wikipedia 行が複数: p313:BASTARD!! -暗黒の破壊神- / p430:BASTARD!! -暗黒の破壊神-（背徳の掟編）
+Wc7a13b5b2e,スティール・ボール・ラン,duplicate_or_series_merge_candidate;end_issue_mismatch;matches_provisional_exclusion;start_issue_mismatch;title_mismatch,5,duplicate_or_series_merge_candidate: Wikipedia 1行に MADB 候補が複数: STEEL BALL RUN / 岸辺露伴は動かない | title_mismatch: 表記が異なる（作者一致・掲載期間が重なる） | end_issue_mismatch: wiki=JUMP-2004-47 madb=JUMP-2004-39 | title_mismatch: 表記が異なる（作者一致・掲載期間が重なる） | start_issue_mismatch: wiki=JUMP-2004-08 madb=JUMP-1997-30（初掲載） | end_issue_mismatch: wiki=JUMP-2004-47 madb=JUMP-2013-46 | matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン1
+Wb6f9553cb8,-蹴球伝-フィールドの狼 FW陣!,duplicate_or_series_merge_candidate;end_issue_mismatch;start_issue_mismatch;title_mismatch,4,duplicate_or_series_merge_candidate: Wikipedia 1行に MADB 候補が複数: FW陣! ー蹴球伝ーフィールドの狼 / キャプテン翼 | title_mismatch: 表記が異なる（作者一致・掲載期間が重なる） | title_mismatch: 表記が異なる（作者一致・掲載期間が重なる） | start_issue_mismatch: wiki=JUMP-1999-13 madb=JUMP-1981-18（連載候補の連載開始） | end_issue_mismatch: wiki=JUMP-1999-30 madb=JUMP-1983-29
+Wa1b99db07d,BASTARD!! -暗黒の破壊神-,duplicate_or_series_merge_candidate;end_issue_mismatch;matches_provisional_exclusion;start_issue_mismatch,4,duplicate_or_series_merge_candidate: Wikipedia 1行に MADB 候補が複数: BASTARD!! -暗黒の破壊神- / BASTARD!! 暗黒の破壊神 | start_issue_mismatch: wiki=JUMP-1988-14 madb=JUMP-1998-30（初掲載） | end_issue_mismatch: wiki=JUMP-1989-36 madb=JUMP-2000-36 | matches_provisional_exclusion: MADB側の分類=unclassified 掲載12号 最長ラン1 | duplicate_or_series_merge_candidate: MADB 候補1件に Wikipedia 行が複数: p313:BASTARD!! -暗黒の破壊神- / p430:BASTARD!! -暗黒の破壊神-（背徳の掟編）
+W28bfa09f3d,E-ROBOT,duplicate_or_series_merge_candidate;end_issue_mismatch;matches_provisional_exclusion;start_issue_mismatch,4,duplicate_or_series_merge_candidate: Wikipedia 1行に MADB 候補が複数: E-ROBOT / E-Robot | start_issue_mismatch: wiki=JUMP-2014-52 madb=JUMP-2014-09（初掲載） | end_issue_mismatch: wiki=JUMP-2015-12 madb=JUMP-2014-09 | matches_provisional_exclusion: MADB側の分類=one_shot_candidate 掲載1号 最長ラン1
+W0d77bcac5b,エース!,duplicate_or_series_merge_candidate;end_issue_mismatch;start_issue_mismatch;title_mismatch,4,duplicate_or_series_merge_candidate: Wikipedia 1行に MADB 候補が複数: エース!-ACE- / キャプテン翼 | title_mismatch: 表記が異なる（作者一致・掲載期間が重なる） | end_issue_mismatch: wiki=JUMP-1991-26 madb=JUMP-1990-51 | title_mismatch: 表記が異なる（作者一致・掲載期間が重なる） | start_issue_mismatch: wiki=JUMP-1990-01 madb=JUMP-1981-18（連載候補の連載開始） | end_issue_mismatch: wiki=JUMP-1991-26 madb=JUMP-1983-29
+W4f34e7758f,キックス メガミックス,duplicate_or_series_merge_candidate;end_issue_mismatch;matches_provisional_exclusion;start_issue_mismatch,4,duplicate_or_series_merge_candidate: Wikipedia 1行に MADB 候補が複数: キックスメガミックス / キックスメガミックス!! | start_issue_mismatch: wiki=JUMP-2003-28 madb=JUMP-2001-29（初掲載） | end_issue_mismatch: wiki=JUMP-2003-41 madb=JUMP-2001-29 | matches_provisional_exclusion: MADB側の分類=one_shot_candidate 掲載1号 最長ラン1
+W525e2fc7c0,ドラゴンボール,duplicate_or_series_merge_candidate;end_issue_mismatch;start_issue_mismatch;title_mismatch,4,duplicate_or_series_merge_candidate: Wikipedia 1行に MADB 候補が複数: DRAGON　BALL / Dr.スランプ | title_mismatch: 表記が異なる（作者一致・掲載期間が重なる） | title_mismatch: 表記が異なる（作者一致・掲載期間が重なる） | start_issue_mismatch: wiki=JUMP-1984-51 madb=JUMP-1980-05（連載候補の連載開始） | end_issue_mismatch: wiki=JUMP-1995-25 madb=JUMP-1984-39
+W12953069be,ハロー! ジュリー,duplicate_or_series_merge_candidate;end_issue_mismatch;matches_provisional_exclusion;start_issue_mismatch,4,duplicate_or_series_merge_candidate: Wikipedia 1行に MADB 候補が複数: ハロ～!ジュリ～ / ハロー!ジュリー | start_issue_mismatch: wiki=JUMP-1969-15 madb=JUMP-1969-23（連載候補の連載開始） | end_issue_mismatch: wiki=JUMP-1970-07 madb=JUMP-1969-18 | matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン3
+W3b604e9e30,球速0.25秒!,duplicate_or_series_merge_candidate;end_issue_mismatch;matches_provisional_exclusion;start_issue_mismatch,4,duplicate_or_series_merge_candidate: Wikipedia 1行に MADB 候補が複数: 球速0.25秒! / 球速0．25秒!! | start_issue_mismatch: wiki=JUMP-1970-21 madb=JUMP-1970-22（初掲載） | end_issue_mismatch: wiki=JUMP-1970-30 madb=JUMP-1970-24 | matches_provisional_exclusion: MADB側の分類=unclassified 掲載2号 最長ラン2
+W866be7d276,赤塚ギャグ笑待席,creator_mismatch;end_issue_mismatch;flag_creator_mismatch;status_unresolved,4,"creator_mismatch: wiki=['赤塚不二夫他'] madb=['とりいかずよしとフジオプロ', 'プロ', '古谷三敏', '古谷三敏とフジオプロ', '赤塚不二夫とフジオプロ', '長谷邦夫とフジオ'] | end_issue_mismatch: wiki=JUMP-1970-06 madb=JUMP-1970-04"
+W8896ca7d17,電影少女,duplicate_or_series_merge_candidate;end_issue_mismatch;start_issue_mismatch;title_mismatch,4,duplicate_or_series_merge_candidate: Wikipedia 1行に MADB 候補が複数: 電影少女 VIDEO-GIRL / 電影少女 VIDEO-GIRL-AI / 電影少女 VIDEO-GIRL-LEN | title_mismatch: 表記ゆれ候補（作者一致） | end_issue_mismatch: wiki=JUMP-1992-31 madb=JUMP-1992-18 | title_mismatch: 表記ゆれ候補（作者一致） | start_issue_mismatch: wiki=JUMP-1989-51 madb=JUMP-1990-11（連載候補の連載開始） | end_issue_mismatch: wiki=JUMP-1992-31 madb=JUMP-1991-52 | title_mismatch: 表記ゆれ候補（作者一致） | start_issue_mismatch: wiki=JUMP-1989-51 madb=JUMP-1992-19（連載候補の連載開始）
+W1fc259c859,魔術師2,duplicate_or_series_merge_candidate;end_issue_mismatch;start_issue_mismatch;title_mismatch,4,duplicate_or_series_merge_candidate: Wikipedia 1行に MADB 候補が複数: 地獄先生ぬ～べ～ / 魔術師^2 マジシャン・スクエア | title_mismatch: 表記が異なる（作者一致・掲載期間が重なる） | start_issue_mismatch: wiki=JUMP-2001-35 madb=JUMP-1993-38（連載候補の連載開始） | end_issue_mismatch: wiki=JUMP-2001-51 madb=JUMP-1999-24 | title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+Wf689417fe8,NARUTO -ナルト- 外伝〜七代目火影と緋色の花つ月〜,end_issue_mismatch;start_issue_mismatch;title_mismatch,3,title_mismatch: 表記ゆれ候補（作者一致） | start_issue_mismatch: wiki=JUMP-2015-22 madb=JUMP-1999-43（連載候補の連載開始） | end_issue_mismatch: wiki=JUMP-2015-32 madb=JUMP-2014-50
+W69c4ce0429,ああ一郎,flag_creator_mismatch;same_title_different_work_candidate;wiki_only_in_madb_contents_range,3,same_title_different_work_candidate: 同名だが作者不一致かつ時期が離れている wiki=JUMP-1980-32 madb=JUMP-1979-05 | wiki_only_in_madb_contents_range: start=JUMP-1980-32 end=JUMP-1981-19
+Wf13ae991bc,キャッツ♥アイ,end_issue_mismatch;matches_provisional_exclusion;start_issue_mismatch,3,start_issue_mismatch: wiki=JUMP-1981-40 madb=JUMP-1981-29（初掲載） | end_issue_mismatch: wiki=JUMP-1984-44 madb=JUMP-1981-29 | matches_provisional_exclusion: MADB側の分類=one_shot_candidate 掲載1号 最長ラン1
+W1f37bfffe3,コブラ,end_issue_mismatch;matches_provisional_exclusion;start_issue_mismatch,3,start_issue_mismatch: wiki=JUMP-1978-45 madb=JUMP-1982-25（初掲載） | end_issue_mismatch: wiki=JUMP-1984-48 madb=JUMP-1982-52 | matches_provisional_exclusion: MADB側の分類=unclassified 掲載2号 最長ラン1
+W00d7e1697c,七〇式戦闘機,matches_provisional_exclusion;status_unresolved;title_mismatch,3,title_mismatch: 表記ゆれ候補（作者一致） | matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン3
+W2906887984,AT Lady!,flag_creator_mismatch;wiki_only_in_madb_contents_range,2,wiki_only_in_madb_contents_range: start=JUMP-1989-52 end=JUMP-1990-11
+W26e3cdb46d,BIG1,creator_mismatch;flag_creator_mismatch,2,creator_mismatch: wiki=['鈴木正俊'] madb=['鈴木雅俊']
+W92af9bfb8d,BOZEBEATS,matches_provisional_exclusion;title_mismatch,2,title_mismatch: 表記ゆれ候補（作者一致） | matches_provisional_exclusion: MADB側の分類=one_shot_candidate 掲載1号 最長ラン1
+Wfa561699a8,CHILDRAGON,creator_mismatch;flag_creator_mismatch,2,creator_mismatch: wiki=['東直輝'] madb=['あずまけいしん']
+Wfe515fc43e,CYBORGじいちゃんG,creator_mismatch;flag_creator_mismatch,2,creator_mismatch: wiki=['小畑健'] madb=['土方茂']
+W059814309e,DRAGON QUEST -ダイの大冒険-,start_issue_mismatch;status_unresolved,2,start_issue_mismatch: wiki=JUMP-1989-45 madb=JUMP-1989-46（連載候補の連載開始）
+M0daa5e66b2,HANG TIME マイケル・ジョーダン物語,flag_madb_only_candidate;status_unresolved,2,
+Wcb7e6167d6,NINKU -忍空-,end_issue_mismatch;title_mismatch,2,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる） | end_issue_mismatch: wiki=JUMP-1995-38 madb=JUMP-1994-30
+Wfef72f159a,THE EDGE ジ・エッジ,flag_creator_mismatch;wiki_only_in_madb_contents_range,2,wiki_only_in_madb_contents_range: start=JUMP-1989-14 end=JUMP-1989-29
+Webf5fca557,VICE -ヴァイス-,creator_mismatch;flag_creator_mismatch,2,creator_mismatch: wiki=['柳川ヨシヒロ'] madb=['柳川よしひろ']
+W9523fc9121,おはようミミちゃん,matches_provisional_exclusion;start_issue_mismatch,2,start_issue_mismatch: wiki=JUMP-1979-34 madb=JUMP-1979-16（初掲載） | matches_provisional_exclusion: MADB側の分類=unclassified 掲載4号 最長ラン3
+W43a106e990,わが輩はノラ公,creator_mismatch;flag_creator_mismatch,2,"creator_mismatch: wiki=['菊池規子'] madb=['菊地ノリコ', '菊地規子']"
+W6c82b76bee,アイ・アム・ドッシー,matches_provisional_exclusion;start_issue_mismatch,2,start_issue_mismatch: wiki=JUMP-1979-37 madb=JUMP-1979-16（初掲載） | matches_provisional_exclusion: MADB側の分類=unclassified 掲載5号 最長ラン3
+Wf6635c0de5,カメレオンジェイル,creator_mismatch;flag_creator_mismatch,2,"creator_mismatch: wiki=['STORYPLANNER', '井上雄彦', '渡辺和彦'] madb=['成合雄彦']"
+W86d2dbe384,キャプテン翼,duplicate_or_series_merge_candidate;end_issue_mismatch,2,end_issue_mismatch: wiki=JUMP-1988-22 madb=JUMP-1983-29 | duplicate_or_series_merge_candidate: MADB 候補1件に Wikipedia 行が複数: p211:キャプテン翼 / p340:エース! / p458:-蹴球伝-フィールドの狼 FW陣!
+Wc451d078f1,コスモスストライカー,creator_mismatch;flag_creator_mismatch,2,"creator_mismatch: wiki=['戸舘新吾', '田中誠一'] madb=['戸館新吾']"
+Wf4446767d8,コマンダー0,creator_mismatch;flag_creator_mismatch,2,creator_mismatch: wiki=['富沢順'] madb=['富沢ジュン']
+W47e7163a4f,スケ番あらし,creator_mismatch;flag_creator_mismatch,2,creator_mismatch: wiki=['車田正美'] madb=['車田正実']
+W72bea53a15,ストップ!! ひばりくん!,end_issue_mismatch;status_unresolved,2,end_issue_mismatch: wiki=JUMP-1983-51 madb=JUMP-1983-50
+Maf9ec15194,ハレハレ笑学校,flag_madb_only_candidate;status_unresolved,2,
+Mbb7ae289d0,プロジェクトSQ. -ジャンプSQ.を作る男女達-,flag_madb_only_candidate;status_unresolved,2,
+Wfd9b3ca660,マウンドの稲妻,creator_mismatch;flag_creator_mismatch,2,creator_mismatch: wiki=['ゴッセージ'] madb=['GOSSAGE']
+Wb8210f3677,マリオ,same_title_different_work_candidate;title_mismatch,2,same_title_different_work_candidate: 同名だが作者不一致かつ時期が離れている wiki=JUMP-1980-47 madb=JUMP-2013-22 | title_mismatch: 表記ゆれ候補（作者一致）
+M7c335da0dd,ミオとヒロシの週間パトロール,flag_madb_only_candidate;status_unresolved,2,
+Mdf2d1c908e,モグラのモグちゃん,flag_madb_only_candidate;status_unresolved,2,
+Wa385bc01c5,ライオンブックスシリーズ,matches_provisional_exclusion;title_mismatch,2,title_mismatch: 表記ゆれ候補（作者一致） | matches_provisional_exclusion: MADB側の分類=unclassified 掲載24号 最長ラン2
+M8c5bdcff19,ロク郎テレ助サウンド道中記,flag_madb_only_candidate;status_unresolved,2,
+Wfcc1e7a919,保安官ジョー,creator_mismatch;flag_creator_mismatch,2,"creator_mismatch: wiki=['まつしまとしあき', '沢本英二郎'] madb=['沢本栄二郎']"
+W4d1d2da384,地獄戦士魔王,creator_mismatch;flag_creator_mismatch,2,creator_mismatch: wiki=['刈部誠'] madb=['苅部誠']
+W502c18f243,天燃色男児BURAY,creator_mismatch;flag_creator_mismatch,2,creator_mismatch: wiki=['高橋和希'] madb=['高橋一雅']
+W3595979373,奇怪噺 花咲一休,creator_mismatch;flag_creator_mismatch,2,"creator_mismatch: wiki=['小宮山健太', '河田悠也'] madb=['河田悠治']"
+W52b4c0129a,奴の名はMARIA,creator_mismatch;flag_creator_mismatch,2,creator_mismatch: wiki=['道元宗紀'] madb=['道元むねのり']
+W13f792069e,新ジャングルの王者ターちゃん&#9825;,end_issue_mismatch;title_mismatch,2,title_mismatch: 表記ゆれ候補（作者一致） | end_issue_mismatch: wiki=JUMP-1995-18 madb=JUMP-1990-43
+W6c77b4e317,江戸っ子辰ちゃん,matches_provisional_exclusion;start_issue_mismatch,2,start_issue_mismatch: wiki=JUMP-1975-41 madb=JUMP-1975-21（初掲載） | matches_provisional_exclusion: MADB側の分類=unclassified 掲載4号 最長ラン3
+W4676afe14b,渡り教師,end_issue_mismatch;status_possible_serialization,2,end_issue_mismatch: wiki=JUMP-1979-02 madb=JUMP-1979-01
+W37cd60cd84,真説ボボボーボ・ボーボボ,start_issue_mismatch;status_unresolved,2,start_issue_mismatch: wiki=JUMP-2006-03 madb=JUMP-2006-19（連載候補の連載開始）
+M3e10554893,紅三四郎,flag_madb_only_candidate;status_unresolved,2,
+W8b1c5d5d53,虎のレーサー,creator_mismatch;flag_creator_mismatch,2,creator_mismatch: wiki=['村上もとか'] madb=['村上もとこ']
+W186da073d0,酒呑☆ドージ,creator_mismatch;flag_creator_mismatch,2,creator_mismatch: wiki=['梅澤春人'] madb=['梅沢勇人']
+M1600d5d673,風と真理子の物語,flag_madb_only_candidate;status_unresolved,2,
+Mc163836892,鹿兵のケラケラ日記,flag_madb_only_candidate;status_unresolved,2,
+M7ed60d72d0,麦っ子たち はだしのゲン＝終戦編,flag_madb_only_candidate;status_unresolved,2,
+W0bbe4030ab,A・O・N,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+We183aeb79d,BORUTO -ボルト- -NARUTO NEXT GENERATIONS-,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載15号 最長ラン3
+Wca41cee480,Base Boys,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-1998-51 madb=JUMP-1998-50
+W1dfbed5a32,BØY -ボーイ-,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+Wa70237fe3f,CAN☆キャンえぶりでい,wiki_only_in_madb_contents_range,1,wiki_only_in_madb_contents_range: start=JUMP-1983-15 end=JUMP-1983-26
+W8bc5106305,Dr.STONE,duplicate_or_series_merge_candidate,1,duplicate_or_series_merge_candidate: MADB 候補1件に Wikipedia 行が複数: p669:Dr.STONE / p699:Dr.STONE reboot:百夜
+W7305a72583,Dr.STONE reboot:百夜,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+W6d00cc7ab1,Dr.スランプ,duplicate_or_series_merge_candidate,1,duplicate_or_series_merge_candidate: MADB 候補1件に Wikipedia 行が複数: p191:Dr.スランプ / p269:ドラゴンボール
+W0bf19dc361,GP BOY,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+W5bfd02537c,HAND'S -ハンズ-,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+Wa2a421cc94,HARELUYA,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+W1fbcc430d5,HUNTER×HUNTER,flag_ongoing_not_confirmed_irregular,1,
+W3bdd386807,"I""s",start_issue_mismatch,1,start_issue_mismatch: wiki=JUMP-1997-19 madb=JUMP-1998-30（連載候補の連載開始）
+W963bab3e08,Jun,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+W923bbd5c6a,KID,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+Wa3ead7af19,METAL FINISH,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+W8fc6ace999,NARUTO -ナルト-,duplicate_or_series_merge_candidate,1,duplicate_or_series_merge_candidate: MADB 候補1件に Wikipedia 行が複数: p466:NARUTO -ナルト- / p646:NARUTO -ナルト- 外伝〜七代目火影と緋色の花つ月〜
+W67ef5726e8,ROOKIES,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-2003-39 madb=JUMP-2003-26
+Wd9a3fd80be,SWOT,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+Wd1554a1eba,THE MOMOTAROH,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+W13b91aaf6e,THE ファイター,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+W335d62dc5b,Vの口笛,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+Wf65d27a79f,ǝnígmǝ【エニグマ】,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+W6c23c18611,あすなろ旋風,status_unresolved,1,
+W769deded0a,あっぱれ一家,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン3
+W51e2f7f3d8,うわさのBOY,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+Wac2eb8a6d8,かわいいギャンブラー,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-1975-40 madb=JUMP-1975-10
+W820dfa11b9,こがねいろ,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン3
+W205863fa6a,ごめんください!! アリゲーター,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン3
+Wf1253edcfb,すもも,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+W0461bdbbaa,それいけ!融合くん,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン3
+W50936bd818,それいけジャンプでヤングおー!おー!,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+W16b0034417,とっても!ラッキーマン,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-1997-30 madb=JUMP-1995-16
+W1f294f18f2,ぼくは少年探偵ダン♪♪,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+Wfc4f3eadee,よろしくメカドック,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-1985-13 madb=JUMP-1984-31
+W3742f6d6b1,アイシールド21,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-2009-29 madb=JUMP-2006-04
+W42052efc41,アリスと太陽,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=one_shot_candidate 掲載1号 最長ラン1
+W90666b9694,ウイニング・ショット,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+W8a8859eba9,ウイングマン,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+We157500bff,カジコ,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン3
+W811a05adf3,キャプテン翼 ワールドユース編,start_issue_mismatch,1,start_issue_mismatch: wiki=JUMP-1994-18 madb=JUMP-1994-24（連載候補の連載開始）
+W859bfdceb1,クソ坊主ガン鉄,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+W9af5d7ce62,コスモス・エンド,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+W78577796b5,サスケ忍伝,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+Wf15d410a94,シェイプアップ乱,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+W827f155346,シティーハンター,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+Wd8a3b75cf8,ジャパッシュ,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+Wc1dc1bf813,ジャングルの王者ターちゃん&#9825;,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+W8b60f6084f,ジャンボ野郎,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン3
+We7bca12686,スクラム,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+Wd95921d2b1,スーパーポリス,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+Wb252cf7c05,タカヤ -閃武学園激闘伝-,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-2006-12 madb=JUMP-2006-13
+Wd6b1da0a3c,ダイヤモンド,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+W5a10ba87e3,トイレット博士,start_issue_mismatch,1,start_issue_mismatch: wiki=JUMP-1970-39 madb=JUMP-1970-31（連載候補の連載開始）
+W5149d1debe,トマトイプーのリコピン,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=one_shot_candidate 掲載1号 最長ラン1
+W12cafc9c42,ニューラル ネットワーク ミリンダ&#9825;ファイト,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+W515ae9e369,ネッけつ団,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン3
+Wa662da2841,ノーサイド,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+W071e4b8e06,ハレンチ学園,start_issue_mismatch,1,start_issue_mismatch: wiki=JUMP-1968-11 madb=JUMP-1968-07（連載候補の連載開始）
+W7b6882b5f5,ハードラック,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+W80b74a06c5,バクマン。,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-2012-21 madb=JUMP-2011-42
+W5601fbba56,ピューと吹く!ジャガー,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-2010-38 madb=JUMP-2004-14
+Wf90cec9d58,ピンク!パンチ!雅,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+W40a0a46ce2,ブンの青シュン!,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-1981-52 madb=JUMP-1981-18
+W4d3ce2921d,ヘタッピマンガ研究所R,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載18号 最長ラン3
+W80bb401560,ボボボーボ・ボーボボ,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-2005-50 madb=JUMP-2006-20
+Wf440282baf,マッドドッグ,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+W1e3ab7edf4,ミスターライオン,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+Waccdb67b6e,モロモノの事情,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン3
+W10f86c5123,モンモンモン,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-1993-50 madb=JUMP-1992-28
+Wba78198d14,ルリドラゴン,flag_ongoing_not_confirmed_irregular,1,
+W1c9aa1bb9c,レベルE,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載16号 最長ラン2
+W91e85fa393,ロードランナー ROAD RUNNER,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+We06bcff31a,ワークワーク,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+W779c5be3f8,不思議ハンター,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+W49f425124a,僕のヒーローアカデミア,flag_creator_mismatch,1,
+W803a37b9d8,光速エスパー,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-1970-30 madb=JUMP-1969-19
+W9509d7863a,剛秀人青春日記 GO☆シュート,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+W96c8a44381,友情学園,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン3
+Wbe10d09e78,吼えろレーサー,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=one_shot_candidate 掲載2号 最長ラン2
+W4dc65160b2,命 MIKOTO,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+W4840d03a85,命ぎりぎり,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=one_shot_candidate 掲載2号 最長ラン2
+W4e226d949b,地獄先生ぬ〜べ〜,duplicate_or_series_merge_candidate,1,duplicate_or_series_merge_candidate: MADB 候補1件に Wikipedia 行が複数: p385:地獄先生ぬ〜べ〜 / p486:魔術師2
+W4ebd47e86f,変幻戦忍アスカ&#9825;,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+W4c5041c82b,悪仮面,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン3
+W81a377aa56,悪魔の水,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン3
+W938c645080,暗殺教室,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-2016-21 madb=JUMP-2016-16
+Wddf8d87270,暗黒列島,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン3
+W33ed120374,河童レボリューション,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-1998-32 madb=JUMP-1998-29
+W682a7c2c19,涙の逆転ホーマー,matches_provisional_exclusion,1,matches_provisional_exclusion: MADB側の分類=unclassified 掲載3号 最長ラン3
+W5a34dd2a02,熊元拳,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+Wda4908cdd1,燃える!お兄さん,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-1991-34 madb=JUMP-1991-10
+Wb043e92314,爆発!宇宙クマさんタータ・ベア&菊千代くん,start_issue_mismatch,1,start_issue_mismatch: wiki=JUMP-1992-18 madb=JUMP-1992-25（連載候補の連載開始）
+W582fe19afc,猛き龍星,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-1995-48 madb=JUMP-1995-39
+W2a8b73e544,男の旅立ち,title_mismatch,1,title_mismatch: 表記ゆれ候補（作者一致）
+Weafc8444dc,破砕帯をぬけ,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+W39ead9bac6,突撃ラーメン,start_issue_mismatch,1,start_issue_mismatch: wiki=JUMP-1970-10 madb=JUMP-1970-09（連載候補の連載開始）
+Wac85ee4944,翔と大地,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-1983-13 madb=JUMP-1983-14
+Wd55fa0695c,翔の伝説,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-1989-13 madb=JUMP-1989-09
+W9f2547f30e,詭弁学派、四ッ谷先輩の怪談。,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+Wfd004ff4e9,野生のバイブル,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）
+W219e5d47a3,鏡の国の針栖川,end_issue_mismatch,1,end_issue_mismatch: wiki=JUMP-2012-11 madb=JUMP-2012-10
+W180b311248,魔古都の伍藤,status_possible_serialization,1,
+Wa92a014e61,魔神冒険譚 ランプ・ランプ,title_mismatch,1,title_mismatch: 表記が異なる（作者一致・掲載期間が重なる）

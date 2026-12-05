@@ -1,0 +1,19 @@
+{
+  "works_needing_review": 164,
+  "by_category_works": {
+    "creator_mismatch": 18,
+    "duplicate_or_series_merge_candidate": 17,
+    "end_issue_mismatch": 41,
+    "flag_creator_mismatch": 22,
+    "flag_madb_only_candidate": 10,
+    "flag_ongoing_not_confirmed_irregular": 2,
+    "matches_provisional_exclusion": 35,
+    "same_title_different_work_candidate": 2,
+    "start_issue_mismatch": 26,
+    "status_possible_serialization": 2,
+    "status_unresolved": 17,
+    "title_mismatch": 62,
+    "wiki_only_in_madb_contents_range": 4
+  },
+  "note": "カテゴリ別件数は作品単位。1作品が複数カテゴリに該当しうる"
+}

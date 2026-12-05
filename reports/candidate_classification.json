@@ -1,0 +1,33 @@
+{
+  "source_id": "MADB_DATASET_1_2_22",
+  "reference_date": "2026-12-05",
+  "work_candidates": 2297,
+  "by_class": {
+    "one_shot_candidate": 1498,
+    "serialization_candidate": 674,
+    "special_or_project": 7,
+    "unclassified": 118
+  },
+  "note": "候補分類はMADB目次のみからの機械判定（未検証）。serialization_candidate の件数を正式連載作品数として扱わない。",
+  "rules": {
+    "RUN_MIN": 4,
+    "MAX_GAP": 2
+  },
+  "manga_master_rows": 674,
+  "publication_records": 41891,
+  "serialization_periods": 848,
+  "by_determination_status": {
+    "possible_serialization": 674,
+    "unresolved": 1623
+  },
+  "review_queue": 1578,
+  "review_queue_reasons": {
+    "boundary_run_4": 13,
+    "boundary_run_5": 12,
+    "boundary_run_6": 11,
+    "short_appearance_no_one_shot_marker": 1424,
+    "unclassified": 118
+  },
+  "provisional_exclusions": 1505,
+  "excluded_candidates_confirmed": 0
+}
