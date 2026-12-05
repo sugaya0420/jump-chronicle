@@ -1,0 +1,8 @@
+source_id,name,layer,publisher,url,version,access_method,license,redistribution_of_raw,derived_from,independent_research,status,note
+JAJANKEN,ジャジャン研,3,,https://www.jajanken.net/,,,,,,,not_accessible_from_build_env,
+MADB_DATASET_1_2_22,メディア芸術データベース データセット Release 1.2.22（2026/11/20）,2,独立行政法人国立美術館 国立アートリサーチセンター,https://github.com/mediaarts-db/dataset/releases/tag/1.2.22,1.2.22 (published 2026-11-20T06:10:09Z),GitHub Releases asset（ユーザー端末経由で取得、SHA-256照合）,同上,not_committed_by_policy,MADB,True,pending_download,
+MADB_DATASET_V1_1,メディア芸術データベース データセット（GitHub リポジトリ同梱版）,2,文化庁 / 独立行政法人国立美術館 国立アートリサーチセンター,https://github.com/mediaarts-db/dataset,"ver1.1 (zip内ファイル日付 2022-02-12, repo commit 59f8731e2e4ad03fc3fbb7bbf4e19e560342cc95)",git clone（公式リポジトリ data/json-ld/）,自由な二次利用可（README 1.2。加工の明記・二次利用可能表記の保持等の配慮事項あり。法的契約ではない）,not_committed_by_policy,MADB,True,fetched,
+MADB_LOD_DOWNLOAD_PAGE,MADB Lab LODダウンロードページ,2,,https://mediag.bunka.go.jp/madb_lab/lod/download/,,,,,,,not_accessible_from_build_env,2026-12-05 実行環境のエグレス制限により接続不可（サイト側の問題ではない）。代替としてGitHub公式リポジトリを使用。
+MANGASEEK,まんがseek,3,,https://mangaseek.net/,,,,,,,not_accessible_from_build_env,
+NDL_SEARCH,国立国会図書館サーチ,2,,https://ndlsearch.ndl.go.jp/,,,,,,,not_accessible_from_build_env,
+SHUEISHA_OFFICIAL,集英社公式サイト・少年ジャンプ公式,1,,https://www.shonenjump.com/j/,,,,,,,not_yet_researched,

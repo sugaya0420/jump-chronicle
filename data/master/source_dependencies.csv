@@ -1,0 +1,3 @@
+source_id,depends_on,relation,note
+MADB_DATASET_V1_1,MADB,snapshot_of,MADB本体のスナップショット
+MADB_DATASET_1_2_22,MADB,snapshot_of,MADB本体のスナップショット。V1_1とは独立資料として数えない

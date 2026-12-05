@@ -1,0 +1,52 @@
+[
+  {
+    "@id": "https://mediaarts-db.bunka.go.jp/id/C119459",
+    "@type": "class:MangaMagazine",
+    "label": "週刊少年ジャンプ",
+    "identifier": "C119459",
+    "additionalType": "class:CM",
+    "genre": "マンガ雑誌",
+    "jpno": "00011531",
+    "note": "『少年ジャンプ』 - 『週刊少年ジャンプ』　／　・先行誌『少年ジャンプ』　／　新しい漫画新幹線",
+    "publicationPeriodicity": "週刊",
+    "datePublished": "1969-11-03",
+    "inLanguage": "日本語",
+    "location": "東京",
+    "name": [
+      "週刊少年ジャンプ",
+      {
+        "@language": "ja-hrkt",
+        "@value": "シュウカンショウネンジャンプ"
+      }
+    ],
+    "publisher": "集英社　∥　シュウエイシャ"
+  },
+  {
+    "@id": "https://mediaarts-db.bunka.go.jp/id/C119465",
+    "@type": "class:MangaMagazine",
+    "label": "少年ジャンプ",
+    "identifier": "C119465",
+    "additionalType": "class:CM",
+    "genre": "マンガ雑誌",
+    "dayPublishedFinal": "1969-10-13",
+    "issueNumberDisplayedFinal": "19",
+    "issueNumberPublished": "23",
+    "jpno": "00011531",
+    "note": "『少年ジャンプ』 - 『週刊少年ジャンプ』　／　・『週刊少年ジャンプ』に奥付を引き継ぐ　／　・1969年(19)号まで 第2第4木曜日刊　／　「新しい漫画新幹線」",
+    "publicationPeriodicity": "月2回刊",
+    "totalVolumeNumberFinal": "34",
+    "volumeNumberFinal": "2",
+    "datePublished": "1968-08-01",
+    "inLanguage": "日本語",
+    "issn": "2993",
+    "location": "東京",
+    "name": [
+      {
+        "@language": "ja-hrkt",
+        "@value": "ショウネンジャンプ"
+      },
+      "少年ジャンプ"
+    ],
+    "publisher": "集英社　∥　シュウエイシャ"
+  }
+]

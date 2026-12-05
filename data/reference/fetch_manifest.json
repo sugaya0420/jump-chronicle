@@ -1,0 +1,41 @@
+{
+  "files": [
+    {
+      "source_id": "MADB_DATASET_V1_1",
+      "file_name": "metadata_cm-col_cm105_json.zip",
+      "source_url": "https://github.com/mediaarts-db/dataset/blob/59f8731e2e4ad03fc3fbb7bbf4e19e560342cc95/data/json-ld/metadata_cm-col_cm105_json.zip",
+      "version": "ver1.1 / commit 59f8731e2e4ad03fc3fbb7bbf4e19e560342cc95",
+      "fetched_at": "2026-12-05T17:45:32+00:00",
+      "bytes": 428039,
+      "sha256": "e954a5845f28ac35d602c2e3e3c455ac0ad2ccd7c5bc60a6e34384dd88cf0cb8",
+      "expected_sha256": null,
+      "verified": null,
+      "license": "MADB dataset README 1.2 (自由な二次利用可)"
+    },
+    {
+      "source_id": "MADB_DATASET_V1_1",
+      "file_name": "metadata_cm-col_cm106_json.zip",
+      "source_url": "https://github.com/mediaarts-db/dataset/blob/59f8731e2e4ad03fc3fbb7bbf4e19e560342cc95/data/json-ld/metadata_cm-col_cm106_json.zip",
+      "version": "ver1.1 / commit 59f8731e2e4ad03fc3fbb7bbf4e19e560342cc95",
+      "fetched_at": "2026-12-05T17:45:32+00:00",
+      "bytes": 2163623,
+      "sha256": "62de87eae6abe3aac94d28f490c2b6d03ee53d0b842b4ae8ef9d4a6d2252e6d0",
+      "expected_sha256": null,
+      "verified": null,
+      "license": "MADB dataset README 1.2 (自由な二次利用可)"
+    },
+    {
+      "source_id": "MADB_DATASET_V1_1",
+      "file_name": "metadata_cm-item_cm102_json.zip",
+      "source_url": "https://github.com/mediaarts-db/dataset/blob/59f8731e2e4ad03fc3fbb7bbf4e19e560342cc95/data/json-ld/metadata_cm-item_cm102_json.zip",
+      "version": "ver1.1 / commit 59f8731e2e4ad03fc3fbb7bbf4e19e560342cc95",
+      "fetched_at": "2026-12-05T17:45:32+00:00",
+      "bytes": 48615749,
+      "sha256": "d3e0eb6f87d2bb592bce023949895107d755aeb90dbe185187fdd6a3377b8dda",
+      "expected_sha256": null,
+      "verified": null,
+      "license": "MADB dataset README 1.2 (自由な二次利用可)"
+    }
+  ],
+  "errors": []
+}

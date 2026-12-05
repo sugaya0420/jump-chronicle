@@ -1,0 +1,62 @@
+# 情報源マスターの元データ。source_master.csv はここから生成する。
+# layer: 1=一次資料 2=公的アーカイブ 3=専門DB 4=補助資料
+sources:
+  - source_id: MADB_DATASET_V1_1
+    name: メディア芸術データベース データセット（GitHub リポジトリ同梱版）
+    layer: 2
+    publisher: 文化庁 / 独立行政法人国立美術館 国立アートリサーチセンター
+    url: https://github.com/mediaarts-db/dataset
+    version: "ver1.1 (zip内ファイル日付 2022-02-12, repo commit 59f8731e2e4ad03fc3fbb7bbf4e19e560342cc95)"
+    access_method: git clone（公式リポジトリ data/json-ld/）
+    license: "自由な二次利用可（README 1.2。加工の明記・二次利用可能表記の保持等の配慮事項あり。法的契約ではない）"
+    redistribution_of_raw: not_committed_by_policy
+    derived_from: MADB
+    independent_research: true
+    status: fetched
+  - source_id: MADB_DATASET_1_2_22
+    name: メディア芸術データベース データセット Release 1.2.22（2026/11/20）
+    layer: 2
+    publisher: 独立行政法人国立美術館 国立アートリサーチセンター
+    url: https://github.com/mediaarts-db/dataset/releases/tag/1.2.22
+    version: "1.2.22 (published 2026-11-20T06:10:09Z)"
+    access_method: GitHub Releases asset（ユーザー端末経由で取得、SHA-256照合）
+    license: 同上
+    redistribution_of_raw: not_committed_by_policy
+    derived_from: MADB
+    independent_research: true
+    status: pending_download
+    # GitHub API が公開している asset digest（照合用）
+    assets:
+      metadata102_json.zip: {size: 7679689, sha256: e9d805a5e6bb8d3ba2e236ccfcd6a3fde6b981128cca325320986662e656177d}
+      metadata105_json.zip: {size: 457492, sha256: 535c1a62ebb93cc530809953b6b43acdffaf39a247447dfcf88e74503bccb5fb}
+      metadata106_json.zip: {size: 2250761, sha256: 0064f74ef38d24b82e465236716605239c5db4b4a9376db49715f9f938cefbe3}
+      metadata108_json.zip: {size: 28331100, sha256: aa24c492189d353cfb51a9f400dfef1db15bbb64dec92c372a346e4725c5e193}
+      metadata108-2_json.zip: {size: 1501512, sha256: 4b53b987b5983cc3e62b8f1f833e0f42782c0c3ce8a4edcea21b214a8f07bc1d}
+      metadata109_json.zip: {size: 17139575, sha256: 274978724c7b1b29e35ca7884918eca282beb81d6572909dc6b8859002bd7656}
+      metadata109-2_json.zip: {size: 6984432, sha256: 9685f4ebe934bf18ec9ee0fb5c04960227fd1f984395f16266c7f99acfee9a10}
+  - source_id: MADB_LOD_DOWNLOAD_PAGE
+    name: MADB Lab LODダウンロードページ
+    layer: 2
+    url: https://mediag.bunka.go.jp/madb_lab/lod/download/
+    status: not_accessible_from_build_env
+    note: 2026-12-05 実行環境のエグレス制限により接続不可（サイト側の問題ではない）。代替としてGitHub公式リポジトリを使用。
+  - source_id: SHUEISHA_OFFICIAL
+    name: 集英社公式サイト・少年ジャンプ公式
+    layer: 1
+    url: https://www.shonenjump.com/j/
+    status: not_yet_researched
+  - source_id: NDL_SEARCH
+    name: 国立国会図書館サーチ
+    layer: 2
+    url: https://ndlsearch.ndl.go.jp/
+    status: not_accessible_from_build_env
+  - source_id: JAJANKEN
+    name: ジャジャン研
+    layer: 3
+    url: https://www.jajanken.net/
+    status: not_accessible_from_build_env
+  - source_id: MANGASEEK
+    name: まんがseek
+    layer: 3
+    url: https://mangaseek.net/
+    status: not_accessible_from_build_env

@@ -1,0 +1,61 @@
+"""Render reports/progress.md and reports/verification.md from coverage.json + master tables."""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from scripts.lib.common import MASTER, REPORTS, read_csv  # noqa: E402
+
+
+def main() -> int:
+    cov = json.loads((REPORTS / "coverage.json").read_text(encoding="utf-8"))
+    disc = read_csv(REPORTS / "discrepancies.csv")
+    manga = read_csv(MASTER / "manga_master.csv")
+    sev = {}
+    for d in disc:
+        sev[d["severity"]] = sev.get(d["severity"], 0) + 1
+    L = []
+    L.append("# 進捗・品質レポート（自動生成: scripts/export/render_reports.py）\n")
+    L.append(f"- 集計基準日: {cov['reference_date']}")
+    L.append(f"- 使用データ: `{cov['source_id']}`")
+    L.append(f"- 発行号マスター: {cov['physical_issues_in_master']} 物理号（MADB 号レコード {cov['madb_issue_records']} 件を統合）")
+    L.append(f"- 収録範囲: {cov['first_issue']} 〜 {cov['last_issue']}（最終表示日付 {cov['last_publication_date_in_source']}）")
+    L.append(f"- 目次細目あり: {cov['issues_with_contents']} 号 / 細目 {cov['contents_items']} 件")
+    L.append(f"- 未解決の不一致: {len(disc)} 件 {sev}")
+    L.append(f"- 作品マスター: {len(manga)} 件（Phase 4 で生成予定）\n")
+    L.append("## 品質指標（指示書 §12）\n")
+    L.append("| 指標 | 実績 | 分母の根拠 |\n|---|---|---|")
+    L.append(f"| 発行号捕捉率 | 未算出 | 創刊〜基準日の全発行号数が未確定（MADB単独では確定不可）|")
+    L.append(f"| 目次確認率（MADB目次あり/マスター号数） | {cov['issues_with_contents']}/{cov['physical_issues_in_master']} | 分母はマスター収録号のみ。未収録期間を含まない |")
+    for k in ("候補作品処理率", "独立した複数資料による照合率", "一次資料確認率", "ジャンル分類率"):
+        L.append(f"| {k} | 0%（未着手） | — |")
+    L.append(f"| 事実データの出典記録率（issue_master） | 100% | 全行に source_id と madb_issue_ids |")
+    L.append(f"| 未解決の重大な不一致 | {sev.get('critical', 0) + sev.get('major', 0)} | discrepancies.csv |\n")
+    L.append("## 年代別の発行号捕捉状況\n")
+    L.append("| 年代 | 収録号数 | 目次あり | データなしの年 | 欠落検出の年 | 年末連続性を評価できない年 | 号数欠落 | 日付間隔の要確認 | 通巻欠番(参考) |")
+    L.append("|---|---:|---:|---|---|---|---:|---:|---:|")
+    for d in cov["per_decade"]:
+        f = lambda xs: ", ".join(map(str, xs)) or "—"  # noqa: E731
+        L.append(f"| {d['decade']} | {d['observed_physical_issues']} | {d['observed_with_contents']} | {f(d['years_no_data'])} | "
+                 f"{f(d['years_gaps_detected'])} | {f(d['years_year_end_not_evaluable'])} | {d['missing_issue_numbers']} | "
+                 f"{d['publication_date_gaps']} | {d['total_volume_gaps_informational']} |")
+    L.append("\n判定方法は docs/research_policy.md「発行号の網羅性の測り方」。「欠落検出」は日付間隔の要確認を含み、実際の欠号とは限らない。")
+    (REPORTS / "progress.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+
+    V = ["# 検証状況（自動生成）\n",
+         "## 一次資料（第1層）による確認\n", "未実施（0件）。集英社公式・本誌現物の調査は Phase 5。\n",
+         "## 独立資料との照合\n", "未実施（0件）。MADB の複数スナップショットは独立資料として数えない。\n",
+         "## 公的アーカイブ（第2層）書誌\n",
+         f"- issue_master の全 {cov['physical_issues_in_master']} 行が MADB 書誌（verification_status = secondary_archive_bibliographic）。\n",
+         "## 未解決の不一致（上位）\n", "| ID | 対象 | 項目 | 値A | 値B | 重要度 | 注記 |", "|---|---|---|---|---|---|---|"]
+    for d in disc:
+        V.append(f"| {d['discrepancy_id']} | {d['entity_id']} | {d['field']} | {d['value_a']} | {d['value_b']} | {d['severity']} | {d['note']} |")
+    (REPORTS / "verification.md").write_text("\n".join(V) + "\n", encoding="utf-8")
+    print("reports rendered")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

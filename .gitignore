@@ -1,0 +1,11 @@
+# Raw third-party data is never committed (size + provenance policy). Hashes live in data/reference/fetch_manifest.json
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*.jsonl
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+*.secret
+.DS_Store
