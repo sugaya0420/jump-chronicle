@@ -18,8 +18,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from scripts.lib.common import INTERIM, MASTER, REPORTS, read_csv, write_csv  # noqa: E402
 
-FIELDS = ["candidate_key", "raw_titles", "creators", "first_issue_id", "last_issue_id", "first_publication_date",
-          "last_publication_date", "issues_with_item", "items", "issues_marked_yomikiri", "issues_marked_shinrensai",
+FIELDS = ["candidate_key", "raw_titles", "creators", "first_issue_id", "last_issue_id", "first_cover_date",
+          "last_cover_date", "issues_with_item", "items", "issues_marked_yomikiri", "issues_marked_shinrensai",
           "source_id"]
 KEY_WORKS = ["こちら葛飾区亀有公園前派出所", "ONE PIECE", "HUNTER×HUNTER", "男一匹ガキ大将", "ブラッククローバー", "ルリドラゴン"]
 
@@ -53,7 +53,7 @@ def main() -> int:
             "candidate_key": key, "raw_titles": " | ".join(sorted({c["title"] for c in cs})),
             "creators": " | ".join(sorted({c["creator"] for c in cs if c["creator"]})),
             "first_issue_id": iss[0], "last_issue_id": iss[-1],
-            "first_publication_date": first["publication_date"], "last_publication_date": last["publication_date"],
+            "first_cover_date": first["cover_date"], "last_cover_date": last["cover_date"],
             "issues_with_item": len(iss), "items": len(cs),
             "issues_marked_yomikiri": len({c["madb_issue_id"] for c in cs if "読切" in (c["note"] or "")}),
             "issues_marked_shinrensai": len({c["madb_issue_id"] for c in cs if "新連載" in (c["note"] or "")}),
@@ -80,8 +80,8 @@ def main() -> int:
         absent = [r["issue_id"] for r in span if r["issue_id"] not in present and r["issue_id"] in with_contents]
         unknown = [r["issue_id"] for r in span if r["issue_id"] not in present and r["issue_id"] not in with_contents]
         multi = [i for i, n in collections.Counter(by_madb[c["madb_issue_id"]]["issue_id"] for c in cs).items() if n > 1]
-        L.append(f"- MADB上の初出: {iss[0]}（{by_madb_lookup(issues, iss[0])['publication_date']}）")
-        L.append(f"- MADB上の最終: {iss[-1]}（{by_madb_lookup(issues, iss[-1])['publication_date']}）"
+        L.append(f"- MADB上の初出: {iss[0]}（{by_madb_lookup(issues, iss[0])['cover_date']}）")
+        L.append(f"- MADB上の最終: {iss[-1]}（{by_madb_lookup(issues, iss[-1])['cover_date']}）"
                  + ("　※目次細目がある最終号と一致（以降はMADB目次未収録のため終了とは判断できない）" if iss[-1] == last_with_contents else ""))
         L.append(f"- 区間内の号数: {len(span)} / 掲載あり: {len(present)} / 非掲載(MADB目次上): {len(absent)} / 不明(目次なし): {len(unknown)}")
         L.append(f"- 同一号に複数項目: {len(multi)} 号 {multi[:10]}")

@@ -5,10 +5,10 @@
 - 発行号マスター: 2821 物理号（MADB 号レコード 2429 件を統合）
 - 収録範囲: JUMP-1968-01 〜 JUMP-2026-53（最終表示日付 2022-12-12）
 - 目次細目あり: 2371 号 / 細目 74854 件
-- 未解決の不一致: 27 件 {'minor': 1, 'major': 13, 'review': 13}
+- 未解決の不一致: 27 件 {'minor': 1, 'major': 10, 'review': 13}
 - manga_master（連載候補・未検証）: 674 件。正式連載作品数ではない
 - 発行号の検証状態: {'secondary_archive_bibliographic': 2221, 'primary_official_listing': 600}
-- 号単位の項目照合（verification_records）: {('existence', 'match'): 206, ('release_date', 'match'): 203, ('release_date', 'mismatch'): 3, ('combined_issue_number', 'match'): 16, ('existence', 'source_only'): 394}
+- 号単位の項目照合（verification_records）: {('existence', 'match'): 206, ('release_date', 'match'): 203, ('release_date', 'mismatch'): 1, ('combined_issue_number', 'match'): 16, ('release_date', 'different_date_kind'): 2, ('existence', 'source_only'): 394}
 
 ## 品質指標（指示書 §12）
 
@@ -19,11 +19,13 @@
 | 目次完全性確認率 | 0/2821 | complete は一次資料で全項目を確認した号のみ |
 | 発行号の一次資料（公式一覧）照合 | 600/2821 | 集英社公式一覧は2014年27号以降のみ |
 | 作品候補の処理率（分類済み/候補） | 2179/2297 | MADB目次のマンガ作品項目から作った候補（機械判定・未検証） |
+| 判定状態（作品候補） | possible_serialization 674 / unresolved 1623 | confirmed_* は一次資料、probable_* は独立資料との一致が必要 |
+| 分類レビュー待ち / 暫定除外 / 確定除外 | 1578 / 1505 / 0 | 掲載回数だけで確定除外しない |
 | 独立した複数資料による照合率（作品） | 0%（未着手） | — |
 | 一次資料確認率（作品） | 0%（未着手） | — |
 | ジャンル分類率 | 0%（未着手） | — |
 | 事実データの出典記録率（issue_master） | 100% | 全行に source_id と MADB ID または公式一覧ID |
-| 未解決の重大な不一致 | 13 | discrepancies.csv |
+| 未解決の重大な不一致 | 10 | discrepancies.csv |
 
 ## 年代別の発行号捕捉状況
 

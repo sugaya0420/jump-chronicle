@@ -42,11 +42,11 @@ def check_all() -> list[str]:
         if not r["source_id"] or not (r["madb_issue_ids"] or r["official_listing_id"]):
             errs.append(f"{iid}: missing provenance")
         # future dates
-        for f in ("publication_date", "release_date", "publication_date_combined_end"):
+        for f in ("cover_date", "release_date", "cover_date_combined_end"):
             if r[f] and r[f] > ref_date:
                 errs.append(f"{iid}: {f} {r[f]} after reference date {ref_date}")
         # precision consistent with value
-        p, d = r["date_precision"], r["publication_date"]
+        p, d = r["date_precision"], r["cover_date"]
         if (p == "day" and len(d) != 10) or (p == "month" and len(d) != 7) or (p == "year" and len(d) != 4) or (p == "unknown" and d):
             errs.append(f"{iid}: date_precision {p} inconsistent with {d!r}")
         # combined issue integrity
@@ -58,7 +58,7 @@ def check_all() -> list[str]:
                 errs.append(f"{iid}: malformed combined_issue_number {r['combined_issue_number']}")
             if (r["issue_year"], b) in present:
                 errs.append(f"{iid}: combined partner {b} also exists as separate issue")
-        if r["publication_date_combined_end"] and r["publication_date"] and r["publication_date_combined_end"] < r["publication_date"]:
+        if r["cover_date_combined_end"] and r["cover_date"] and r["cover_date_combined_end"] < r["cover_date"]:
             errs.append(f"{iid}: combined end date before start")
         # unverified data must not be marked as primary-confirmed
         if r["verification_status"] not in ALLOWED_VERIFICATION:
@@ -126,6 +126,21 @@ def check_all() -> list[str]:
             errs.append(f"{p['period_id']}: unknown manga_id")
         if p["period_type"] in ("confirmed_hiatus", "confirmed_non_publication") and p["verification_status"] == "candidate_unverified":
             errs.append(f"{p['period_id']}: hiatus/non-publication confirmed from unverified contents")
+    ALLOWED_STATUS = {"confirmed_serialization", "probable_serialization", "possible_serialization",
+                      "confirmed_one_shot", "confirmed_special", "unresolved"}
+    if (MASTER / "all_candidates.csv").exists():
+        for c in read_csv(MASTER / "all_candidates.csv"):
+            if c["determination_status"] not in ALLOWED_STATUS:
+                errs.append(f"{c['candidate_id']}: bad determination_status")
+            if c["determination_status"].startswith("confirmed") and c["evidence_sources"].startswith("MADB") and ";" not in c["evidence_sources"]:
+                errs.append(f"{c['candidate_id']}: confirmed from MADB pattern only")
+            if c["determination_status"] == "probable_serialization" and ";" not in c["evidence_sources"]:
+                errs.append(f"{c['candidate_id']}: probable without independent source")
+    for r in issues:
+        if r.get("timeline_date_basis") not in (None, "", "release_date", "cover_date_substitute", "unknown"):
+            errs.append(f"{r['issue_id']}: bad timeline_date_basis")
+        if r.get("timeline_date_basis") == "release_date" and r["timeline_date"] != r["release_date"]:
+            errs.append(f"{r['issue_id']}: timeline_date != release_date")
     pub_ids = set()
     for p in read_csv(MASTER / "publication_records.csv"):
         if p["manga_id"] not in mids or p["issue_id"] not in iids:

@@ -9,10 +9,10 @@
 | issue_number | 表示号数 |
 | combined_issue_number | 合併号の範囲 `N-M`（資料に相手号数がある場合のみ）|
 | is_combined | MADB の合併フラグ |
-| publication_date | 表紙表示日付（MADB yearDisplayed/monthDisplayed/dayDisplayed）|
-| publication_date_combined_end | 合併号の表示日付の後端（MADB monthCombined/dayCombined）|
+| cover_date | 表紙表示日付（MADB yearDisplayed/monthDisplayed/dayDisplayed）|
+| cover_date_combined_end | 合併号の表示日付の後端（MADB monthCombined/dayCombined）|
 | release_date | 発売日。MADB `dateReleased` がある場合のみ。推定しない |
-| date_precision | publication_date の精度 day/month/year/unknown |
+| date_precision | cover_date の精度 day/month/year/unknown |
 | edition_type | print（電子版の区別は将来）|
 | total_volume_number / volume_number | 通巻 / 巻 |
 | page_count / price | ページ数 / 価格（原文）|
@@ -60,3 +60,20 @@ first_issue_id・last_issue_id は first/last_serialization_issue_id と同値�
 
 ## publication_records.publication_type
 regular_candidate（通常回の候補）/ one_shot（目次に読切表記）/ special（番外編・特別編・出張掲載・外伝・4コマ企画）。
+
+## Gate 2 追加（2026-12-05）
+### issue_master
+| 列 | 意味 |
+|---|---|
+| cover_date / cover_date_combined_end | 表紙表示日付（旧 publication_date）|
+| publication_date | 発行日。明示的な発行日フィールドを持つ資料が無いため現在は null |
+| madb_date_released | MADB dateReleased 原値 |
+| release_date_status | match / mismatch（同種比較で公式採用）/ different_date_kind / official_only / madb_only_unverified |
+| timeline_date / timeline_date_basis / timeline_date_precision | タイムライン用日付。release_date 優先、無ければ cover_date_substitute |
+### manga_master 追加列
+determination_status, start_cover_date, end_cover_date, start_release_date, end_release_date, timeline_date_basis（両端が異なれば mixed:…）。
+### 候補ファイル（data/master）
+all_candidates.csv / serialization_candidates.csv / classification_review_queue.csv / provisional_exclusions.csv / excluded_candidates.csv。
+列: candidate_id, candidate_key, raw_titles, creators, first/last_appearance_issue_id, issues_with_item, items, longest_run, run_count,
+record_types, has_new_serial_marker, has_final_marker, candidate_class, determination_status, rule_applied, reason, evidence,
+evidence_sources, confirmation_state, review_queue_reason, source_id。

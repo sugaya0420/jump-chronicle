@@ -32,7 +32,11 @@ def test_kochikame_one_shot_then_serialization(manga):
 def test_kochikame_end(manga):
     m = manga["こちら葛飾区亀有公園前派出所"]
     assert m["last_serialization_issue_id"] == "JUMP-2016-42"
-    assert m["end_date"] == "2016-10-03"
+    # 表示日付・発売日を分離（Gate 2）。最終回掲載号 2016年42号の発売日は集英社公式一覧で 2016-09-17（土）
+    assert m["end_release_date"] == "2016-09-17"
+    assert m["end_cover_date"] == "2016-10-03"
+    assert m["end_date"] == m["end_release_date"]
+    assert m["timeline_date_basis"].startswith("mixed") or m["timeline_date_basis"] == "release_date"
 
 
 def test_gaki_daisho_1983_is_not_serialization_end(manga, pubs):
@@ -69,3 +73,27 @@ def test_candidate_count_is_not_reported_as_serial_count():
     from scripts.lib.common import REPORTS
     c = json.loads((REPORTS / "candidate_classification.json").read_text(encoding="utf-8"))
     assert "正式連載作品数として扱わない" in c["note"]
+
+
+def test_release_date_mismatches_resolved():
+    import csv
+    rows = {r["issue_id"]: r for r in csv.DictReader(open(MASTER / "issue_master.csv", encoding="utf-8"))}
+    # 同種の発売日として比較し公式値を採用
+    assert rows["JUMP-2014-34"]["release_date"] == "2014-07-19"
+    assert rows["JUMP-2014-34"]["madb_date_released"] == "2014-07-21"
+    # MADB dateReleased が表示日付と同値 → 別種の日付として別項目に保持
+    for iid, off in (("JUMP-2016-41", "2016-09-12"), ("JUMP-2017-34", "2017-07-24")):
+        assert rows[iid]["release_date"] == off
+        assert rows[iid]["release_date_status"] == "different_date_kind"
+        assert rows[iid]["madb_date_released"] == rows[iid]["cover_date"]
+
+
+def test_candidate_files_keep_everything():
+    import csv
+    all_c = list(csv.DictReader(open(MASTER / "all_candidates.csv", encoding="utf-8")))
+    prov = list(csv.DictReader(open(MASTER / "provisional_exclusions.csv", encoding="utf-8")))
+    exc = list(csv.DictReader(open(MASTER / "excluded_candidates.csv", encoding="utf-8")))
+    assert len(all_c) == 2297
+    assert not exc, "確定除外は根拠がある場合のみ（現時点 0件）"
+    assert all(r["determination_status"] == "unresolved" for r in prov)
+    assert not any(r["determination_status"].startswith("confirmed") for r in all_c)

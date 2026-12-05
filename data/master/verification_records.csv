@@ -229,7 +229,7 @@ V-000227,issue,JUMP-2016-39,release_date,2016-08-29,SHUEISHA_WSJ_BACKNUMBER,1,20
 V-000228,issue,JUMP-2016-40,existence,listed,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,match
 V-000229,issue,JUMP-2016-40,release_date,2016-09-05,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,match
 V-000230,issue,JUMP-2016-41,existence,listed,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,match
-V-000231,issue,JUMP-2016-41,release_date,2016-09-12,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,mismatch
+V-000231,issue,JUMP-2016-41,release_date,2016-09-12,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,different_date_kind
 V-000232,issue,JUMP-2016-42,existence,listed,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,match
 V-000233,issue,JUMP-2016-42,release_date,2016-09-17,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,match
 V-000234,issue,JUMP-2016-43,existence,listed,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,match
@@ -316,7 +316,7 @@ V-000314,issue,JUMP-2017-32,release_date,2017-07-10,SHUEISHA_WSJ_BACKNUMBER,1,20
 V-000315,issue,JUMP-2017-33,existence,listed,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,match
 V-000316,issue,JUMP-2017-33,release_date,2017-07-15,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,match
 V-000317,issue,JUMP-2017-34,existence,listed,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,match
-V-000318,issue,JUMP-2017-34,release_date,2017-07-24,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,mismatch
+V-000318,issue,JUMP-2017-34,release_date,2017-07-24,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,different_date_kind
 V-000319,issue,JUMP-2017-35,existence,listed,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,match
 V-000320,issue,JUMP-2017-35,release_date,2017-07-31,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,match
 V-000321,issue,JUMP-2017-36,existence,listed,SHUEISHA_WSJ_BACKNUMBER,1,2026-12-05,official_backnumber_listing,match

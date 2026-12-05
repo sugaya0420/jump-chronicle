@@ -29,3 +29,17 @@ contents_status を導入。2,371/2,821 は「目次データ保有率」であ�
 
 ## D-010 公開リポジトリでの中間データ
 目次細目などの中間 CSV はコミットしない（スクリプトとハッシュで再現）。集英社サイト由来は号数・合併表記・発売日の事実のみを派生データとして保持し、原 JSON・画像は保存しない。
+
+## D-011 作品の判定状態と候補ファイル構成（Gate 2, 2026-12-05）
+- 判定状態: confirmed_serialization / probable_serialization / possible_serialization / confirmed_one_shot / confirmed_special / unresolved。
+- 証拠の優先順位は 一次資料 → 独立した専門資料 → 掲載パターン。confirmed_* は一次資料、probable_* は独立資料との一致が必要。MADB 目次の掲載パターンだけでは possible_serialization 止まり。
+- RUN_MIN=4・MAX_GAP=2・新連載表記は「候補抽出ルール」であり、正式連載の確定ルールではない。
+- 掲載回数だけで確定除外しない。ファイルは all_candidates / serialization_candidates / classification_review_queue / provisional_exclusions / excluded_candidates（根拠による確定除外のみ）。
+- 1〜3号掲載で読切表記のない作品、ラン長4〜6号の境界例、新連載表記はあるが連続ランのない作品はレビュー待ちに入れ、独立資料と突合する。
+
+## D-012 日付項目の分離（Gate 2, 2026-12-05）
+- cover_date（表紙表示日付、MADB yearDisplayed 等）/ publication_date（発行日。明示的な資料が無い間は null）/ release_date（発売日）/ timeline_date・timeline_date_basis・timeline_date_precision。
+- 旧 publication_date 列は内容が表示日付だったため cover_date に改名した。
+- 発売日: 集英社公式一覧がある号は公式値を採用。MADB dateReleased は madb_date_released に原値保持。MADB 値が表示日付と同値の場合は別種の日付（different_date_kind）として扱い、単純不一致にしない。
+- timeline_date は発売日を原則とし、無い号のみ表示日付で代替（basis=cover_date_substitute）。作品の start_date/end_date は timeline_date。両端の basis が異なる場合は経過日数を算出しない。
+- こち亀の最終回掲載号 2016年42号: 表示日付 2016-10-03、発売日 2016-09-17（集英社公式一覧）。旧テストの 2016-10-03 は表示日付だった。

@@ -30,7 +30,7 @@ def test_magazine_lineage_boundary():
 def test_no_issue_after_reference_date():
     ref = load_yaml("project.yaml")["reference_date"]
     for r in read_csv(MASTER / "issue_master.csv"):
-        for f in ("publication_date", "release_date"):
+        for f in ("cover_date", "release_date"):
             assert not r[f] or r[f] <= ref, (r["issue_id"], f, r[f])
 
 
