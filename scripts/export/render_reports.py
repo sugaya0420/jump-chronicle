@@ -57,6 +57,16 @@ def main() -> int:
                  f"{f(d['years_gaps_detected'])} | {f(d['years_year_end_not_evaluable'])} | {d['missing_issue_numbers']} | "
                  f"{d['cover_date_gaps']} | {d['total_volume_gaps_informational']} |")
     L.append("\n判定方法は docs/research_policy.md「発行号の網羅性の測り方」。「欠落検出」は日付間隔の要確認を含み、実際の欠号とは限らない。")
+    rp = REPORTS / "source_reconciliation.json"
+    if rp.exists():
+        rc = json.loads(rp.read_text(encoding="utf-8"))
+        L.append("\n## 独立資料（Wikipedia 連載作品一覧）との突合\n")
+        L.append(f"- Wikipedia 一覧 {rc['wikipedia_rows']} 行 / MADB 候補 {rc['madb_candidates']} 件 → 和集合 {rc['union_rows']} 行（data/master/work_union.csv）")
+        L.append(f"- 一致: Wikipedia {rc['wiki_rows_matched']} 行 / MADB 候補 {rc['madb_candidates_matched']} 件（うち連載候補 {rc['madb_serialization_candidates_matched']} 件）")
+        L.append("- Wikipedia は第4層。一致しても判定状態（possible → probable）は上げない。出典: " + "https://ja.wikipedia.org/w/index.php?oldid=111958090 （CC BY-SA 4.0）\n")
+        L.append("| 区分 | 件数 |\n|---|---:|")
+        for k, v in rc["categories"].items():
+            L.append(f"| {k} | {v} |")
     (REPORTS / "progress.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 
     V = ["# 検証状況（自動生成）\n",

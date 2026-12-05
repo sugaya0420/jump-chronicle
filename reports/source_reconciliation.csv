@@ -1,0 +1,1962 @@
+category,wiki_no,wiki_title,candidate_id,madb_titles,detail
+start_issue_mismatch,p004,ハレンチ学園,M90c08d0366,ハレンチ学園,wiki=JUMP-1968-11 madb=JUMP-1968-07（連載候補の連載開始）
+end_issue_mismatch,p011,光速エスパー,M30654379b8,光速エスパー,wiki=JUMP-1970-30 madb=JUMP-1969-19
+duplicate_or_series_merge_candidate,p014,ハロー! ジュリー,,,Wikipedia 1行に MADB 候補が複数: ハロ～!ジュリ～ / ハロー!ジュリー
+start_issue_mismatch,p014,ハロー! ジュリー,Me84c09706c,ハロ～!ジュリ～,wiki=JUMP-1969-15 madb=JUMP-1969-23（連載候補の連載開始）
+end_issue_mismatch,p014,ハロー! ジュリー,M12592abc3f,ハロー!ジュリー,wiki=JUMP-1970-07 madb=JUMP-1969-18
+matches_provisional_exclusion,p014,ハロー! ジュリー,M12592abc3f,ハロー!ジュリー,MADB側の分類=unclassified 掲載3号 最長ラン3
+creator_mismatch,p022,赤塚ギャグ笑待席,M897a303c23,赤塚ギャグ笑待席,"wiki=['赤塚不二夫他'] madb=['とりいかずよしとフジオプロ', 'プロ', '古谷三敏', '古谷三敏とフジオプロ', '赤塚不二夫とフジオプロ', '長谷邦夫とフジオ']"
+end_issue_mismatch,p022,赤塚ギャグ笑待席,M897a303c23,赤塚ギャグ笑待席,wiki=JUMP-1970-06 madb=JUMP-1970-04
+title_mismatch,p029,七〇式戦闘機,M554f996451,七○式戦闘機,表記ゆれ候補（作者一致）
+matches_provisional_exclusion,p029,七〇式戦闘機,M554f996451,七○式戦闘機,MADB側の分類=unclassified 掲載3号 最長ラン3
+start_issue_mismatch,p033,突撃ラーメン,M13b931b9dc,突撃ラーメン,wiki=JUMP-1970-10 madb=JUMP-1970-09（連載候補の連載開始）
+matches_provisional_exclusion,p035,暗黒列島,M872459f83d,暗黒列島,MADB側の分類=unclassified 掲載3号 最長ラン3
+matches_provisional_exclusion,p038,涙の逆転ホーマー,Me9c77884eb,涙の逆転ホーマー,MADB側の分類=unclassified 掲載3号 最長ラン3
+duplicate_or_series_merge_candidate,p042,球速0.25秒!,,,Wikipedia 1行に MADB 候補が複数: 球速0.25秒! / 球速0．25秒!!
+start_issue_mismatch,p042,球速0.25秒!,M67d14d1731,球速0．25秒!!,wiki=JUMP-1970-21 madb=JUMP-1970-22（初掲載）
+end_issue_mismatch,p042,球速0.25秒!,M67d14d1731,球速0．25秒!!,wiki=JUMP-1970-30 madb=JUMP-1970-24
+matches_provisional_exclusion,p042,球速0.25秒!,M67d14d1731,球速0．25秒!!,MADB側の分類=unclassified 掲載2号 最長ラン2
+matches_provisional_exclusion,p044,命ぎりぎり,M1ea765c406,命ぎりぎり,MADB側の分類=one_shot_candidate 掲載2号 最長ラン2
+matches_provisional_exclusion,p046,カジコ,M2d8531a40f,カジコ,MADB側の分類=unclassified 掲載3号 最長ラン3
+matches_provisional_exclusion,p051,悪魔の水,M6dd54265a9,悪魔の水,MADB側の分類=unclassified 掲載3号 最長ラン3
+start_issue_mismatch,p052,トイレット博士,M51e2095029,トイレット博士,wiki=JUMP-1970-39 madb=JUMP-1970-31（連載候補の連載開始）
+matches_provisional_exclusion,p055,ジャンボ野郎,Ma8d71e8846,ジャンボ野郎,MADB側の分類=unclassified 掲載3号 最長ラン3
+matches_provisional_exclusion,p059,吼えろレーサー,M2b939babf5,吼えろレーサー,MADB側の分類=one_shot_candidate 掲載2号 最長ラン2
+title_mismatch,p064,ライオンブックスシリーズ,M0f37ab6cf2,ライオンブックス,表記ゆれ候補（作者一致）
+matches_provisional_exclusion,p064,ライオンブックスシリーズ,M0f37ab6cf2,ライオンブックス,MADB側の分類=unclassified 掲載24号 最長ラン2
+title_mismatch,p068,ジャパッシュ,M694433244b,征服者ジャパッシュ,表記が異なる（作者一致・掲載期間が重なる）
+matches_provisional_exclusion,p070,ネッけつ団,M065b058af8,ネッけつ団,MADB側の分類=unclassified 掲載3号 最長ラン3
+title_mismatch,p073,Vの口笛,Mbe5d6e3e73,V【勝利】の口笛,表記が異なる（作者一致・掲載期間が重なる）
+title_mismatch,p084,それいけジャンプでヤングおー!おー!,M12938491ff,ヤングおー!おー!,表記が異なる（作者一致・掲載期間が重なる）
+title_mismatch,p087,クソ坊主ガン鉄,M91b92fd8a4,くそ坊主ガン鉄,表記が異なる（作者一致・掲載期間が重なる）
+matches_provisional_exclusion,p088,悪仮面,Md10a3d3a02,悪仮面,MADB側の分類=unclassified 掲載3号 最長ラン3
+creator_mismatch,p097,わが輩はノラ公,M643be9eb3c,わが輩はノラ公,"wiki=['菊池規子'] madb=['菊地ノリコ', '菊地規子']"
+title_mismatch,p110,ピンク!パンチ!雅,Macf6d7599b,クライムスイパー第2部ピンク!パンチ!雅,表記が異なる（作者一致・掲載期間が重なる）
+creator_mismatch,p114,スケ番あらし,M4e8d63e742,スケ番あらし,wiki=['車田正美'] madb=['車田正実']
+end_issue_mismatch,p119,かわいいギャンブラー,Mf6ad7596ee,かわいいギャンブラ～,wiki=JUMP-1975-40 madb=JUMP-1975-10
+creator_mismatch,p121,虎のレーサー,Me2c0c3ee18,虎のレーサー,wiki=['村上もとか'] madb=['村上もとこ']
+matches_provisional_exclusion,p122,友情学園,M543d2a01d9,友情学園,MADB側の分類=unclassified 掲載3号 最長ラン3
+start_issue_mismatch,p125,江戸っ子辰ちゃん,M934ec59c76,江戸っ子辰ちゃん,wiki=JUMP-1975-41 madb=JUMP-1975-21（初掲載）
+matches_provisional_exclusion,p125,江戸っ子辰ちゃん,M934ec59c76,江戸っ子辰ちゃん,MADB側の分類=unclassified 掲載4号 最長ラン3
+creator_mismatch,p134,保安官ジョー,Mf031cc5dfe,保安官ジョー,"wiki=['まつしまとしあき', '沢本英二郎'] madb=['沢本栄二郎']"
+creator_mismatch,p154,BIG1,Me213f40599,BIG1,wiki=['鈴木正俊'] madb=['鈴木雅俊']
+title_mismatch,p165,命 MIKOTO,M1b5782ecf0,命,表記が異なる（作者一致・掲載期間が重なる）
+end_issue_mismatch,p168,渡り教師,M033d93802e,渡り教師,wiki=JUMP-1979-02 madb=JUMP-1979-01
+start_issue_mismatch,p170,コブラ,M4d37390072,コブラ,wiki=JUMP-1978-45 madb=JUMP-1982-25（初掲載）
+end_issue_mismatch,p170,コブラ,M4d37390072,コブラ,wiki=JUMP-1984-48 madb=JUMP-1982-52
+matches_provisional_exclusion,p170,コブラ,M4d37390072,コブラ,MADB側の分類=unclassified 掲載2号 最長ラン1
+title_mismatch,p172,野生のバイブル,Mdc83d76e9c,野性のバイブル,表記が異なる（作者一致・掲載期間が重なる）
+title_mismatch,p173,剛秀人青春日記 GO☆シュート,Mea013d5067,GO・シュート,表記が異なる（作者一致・掲載期間が重なる）
+start_issue_mismatch,p180,おはようミミちゃん,M6388874026,おはようミミちゃん,wiki=JUMP-1979-34 madb=JUMP-1979-16（初掲載）
+matches_provisional_exclusion,p180,おはようミミちゃん,M6388874026,おはようミミちゃん,MADB側の分類=unclassified 掲載4号 最長ラン3
+start_issue_mismatch,p181,アイ・アム・ドッシー,Md26f2aa479,アイ・アム・ドッシー,wiki=JUMP-1979-37 madb=JUMP-1979-16（初掲載）
+matches_provisional_exclusion,p181,アイ・アム・ドッシー,Md26f2aa479,アイ・アム・ドッシー,MADB側の分類=unclassified 掲載5号 最長ラン3
+matches_provisional_exclusion,p182,あっぱれ一家,M3b9e9fb66a,あっぱれ一家,MADB側の分類=unclassified 掲載3号 最長ラン3
+title_mismatch,p192,男の旅立ち,M03e612eab8,男の旅立ち WILD ADVENTURE,表記ゆれ候補（作者一致）
+same_title_different_work_candidate,p199,ああ一郎,M93a9edd6f1,ああ一郎,同名だが作者不一致かつ時期が離れている wiki=JUMP-1980-32 madb=JUMP-1979-05
+wiki_only_in_madb_contents_range,p199,ああ一郎,,,start=JUMP-1980-32 end=JUMP-1981-19
+creator_mismatch,p200,マウンドの稲妻,Meded517cc5,マウンドの稲妻,wiki=['ゴッセージ'] madb=['GOSSAGE']
+end_issue_mismatch,p206,ブンの青シュン!,Md57ac274b1,ブンの青シュン!,wiki=JUMP-1981-52 madb=JUMP-1981-18
+same_title_different_work_candidate,p207,マリオ,M241357f716,マリオ,同名だが作者不一致かつ時期が離れている wiki=JUMP-1980-47 madb=JUMP-2013-22
+title_mismatch,p207,マリオ,M9501a275f1,マリオ THE STRIKER,表記ゆれ候補（作者一致）
+title_mismatch,p208,熊元拳,M9a2e1da420,あしがら山スーパー伝説熊元拳,表記が異なる（作者一致・掲載期間が重なる）
+end_issue_mismatch,p211,キャプテン翼,Mc76bcc8da5,キャプテン翼,wiki=JUMP-1988-22 madb=JUMP-1983-29
+title_mismatch,p216,スーパーポリス,M603057c532,SUPER POLICE スーパーポリス,表記が異なる（作者一致・掲載期間が重なる）
+start_issue_mismatch,p222,キャッツ♥アイ,M946a066ed5,キャッツアイ,wiki=JUMP-1981-40 madb=JUMP-1981-29（初掲載）
+end_issue_mismatch,p222,キャッツ♥アイ,M946a066ed5,キャッツアイ,wiki=JUMP-1984-44 madb=JUMP-1981-29
+matches_provisional_exclusion,p222,キャッツ♥アイ,M946a066ed5,キャッツアイ,MADB側の分類=one_shot_candidate 掲載1号 最長ラン1
+end_issue_mismatch,p223,ストップ!! ひばりくん!,M013f4b8b85,ストップ!!ひばりくん!,wiki=JUMP-1983-51 madb=JUMP-1983-50
+creator_mismatch,p226,コマンダー0,Mcc6796beaa,コマンダー0,wiki=['富沢順'] madb=['富沢ジュン']
+title_mismatch,p227,スクラム,M307c120c8e,スクラム SCRUM,表記ゆれ候補（作者一致）
+matches_provisional_exclusion,p228,ごめんください!! アリゲーター,M889011206d,ごめんください!!アリゲーター,MADB側の分類=unclassified 掲載3号 最長ラン3
+title_mismatch,p232,THE ファイター,Mc9644869d0,THEファイター FIGHTER JAPAN X STORY,表記ゆれ候補（作者一致）
+title_mismatch,p234,コスモス・エンド,Mde665605c6,コスモ・エンド,表記ゆれ候補（作者一致）
+title_mismatch,p235,ウイニング・ショット,M2198ba81a9,ウィニング・ショット WINNING・SHOT,表記が異なる（作者一致・掲載期間が重なる）
+title_mismatch,p239,Jun,M43c1f99eba,ジュン JUN,表記が異なる（作者一致・掲載期間が重なる）
+end_issue_mismatch,p240,翔と大地,M3d1bcc17b4,翔と大地,wiki=JUMP-1983-13 madb=JUMP-1983-14
+end_issue_mismatch,p242,よろしくメカドック,M0f4ebbd839,よろしくメカドック,wiki=JUMP-1985-13 madb=JUMP-1984-31
+title_mismatch,p245,破砕帯をぬけ,Mf48ad5dae7,黒部秘境物語破砕帯をぬけ,表記が異なる（作者一致・掲載期間が重なる）
+title_mismatch,p248,ウイングマン,M9c8ea3a33c,WING-MAN ウィングマン,表記が異なる（作者一致・掲載期間が重なる）
+wiki_only_in_madb_contents_range,p249,CAN☆キャンえぶりでい,,,start=JUMP-1983-15 end=JUMP-1983-26
+title_mismatch,p250,マッドドッグ,Md7ce4c1085,MADDOG マッドドッグ,表記が異なる（作者一致・掲載期間が重なる）
+title_mismatch,p251,シェイプアップ乱,Mc046557737,シェイプアップ乱 SHAPE UP RAN,表記ゆれ候補（作者一致）
+title_mismatch,p263,KID,Mde3adb19e2,KIDきっど,表記ゆれ候補（作者一致）
+duplicate_or_series_merge_candidate,p269,ドラゴンボール,,,Wikipedia 1行に MADB 候補が複数: DRAGON　BALL / Dr.スランプ
+title_mismatch,p269,ドラゴンボール,M09cb682c23,DRAGON　BALL,表記が異なる（作者一致・掲載期間が重なる）
+title_mismatch,p269,ドラゴンボール,M3cf7646e99,Dr.スランプ,表記が異なる（作者一致・掲載期間が重なる）
+start_issue_mismatch,p269,ドラゴンボール,M3cf7646e99,Dr.スランプ,wiki=JUMP-1984-51 madb=JUMP-1980-05（連載候補の連載開始）
+end_issue_mismatch,p269,ドラゴンボール,M3cf7646e99,Dr.スランプ,wiki=JUMP-1995-25 madb=JUMP-1984-39
+title_mismatch,p271,ミスターライオン,Mee9a5288b6,ミスター❤ライオン,表記ゆれ候補（作者一致）
+title_mismatch,p272,シティーハンター,Me5513e4491,CITY HUNTER シティ・ハンター,表記が異なる（作者一致・掲載期間が重なる）
+title_mismatch,p275,すもも,M3eb8bb8e27,すもも SUMOMO,表記ゆれ候補（作者一致）
+title_mismatch,p281,ロードランナー ROAD RUNNER,M4a739a7b35,ROADRUNNER ロードランナー,表記が異なる（作者一致・掲載期間が重なる）
+title_mismatch,p285,うわさのBOY,M231b19de9a,うわさのBOY【あいつ】,表記ゆれ候補（作者一致）
+title_mismatch,p291,サスケ忍伝,M0665f07a5e,サスケ忍伝 SASUKENINDEN,表記ゆれ候補（作者一致）
+end_issue_mismatch,p302,燃える!お兄さん,M32fc99dbf7,燃える!お兄さん,wiki=JUMP-1991-34 madb=JUMP-1991-10
+title_mismatch,p307,THE MOMOTAROH,Ma56397d192,THE MoMoTARoH ザ・モモタロウ,表記ゆれ候補（作者一致）
+title_mismatch,p308,ノーサイド,Mb3e7aa4ac0,ノーサイドNO SIDE,表記ゆれ候補（作者一致）
+title_mismatch,p310,ハードラック,M1e67c0fee1,ハードラック HARD LUCK,表記ゆれ候補（作者一致）
+creator_mismatch,p311,コスモスストライカー,M1546413b51,コスモスストライカー,"wiki=['戸舘新吾', '田中誠一'] madb=['戸館新吾']"
+duplicate_or_series_merge_candidate,p313,BASTARD!! -暗黒の破壊神-,,,Wikipedia 1行に MADB 候補が複数: BASTARD!! -暗黒の破壊神- / BASTARD!! 暗黒の破壊神
+start_issue_mismatch,p313,BASTARD!! -暗黒の破壊神-,M018daca040,BASTARD!! 暗黒の破壊神,wiki=JUMP-1988-14 madb=JUMP-1998-30（初掲載）
+end_issue_mismatch,p313,BASTARD!! -暗黒の破壊神-,M018daca040,BASTARD!! 暗黒の破壊神,wiki=JUMP-1989-36 madb=JUMP-2000-36
+matches_provisional_exclusion,p313,BASTARD!! -暗黒の破壊神-,M018daca040,BASTARD!! 暗黒の破壊神,MADB側の分類=unclassified 掲載12号 最長ラン1
+title_mismatch,p314,ジャングルの王者ターちゃん&#9825;,Mf4c41ea49b,ジャングルの王者ターちゃん,表記ゆれ候補（作者一致）
+title_mismatch,p317,変幻戦忍アスカ&#9825;,M5e770d4bb1,変幻戦忍アスカ ASUKA,表記が異なる（作者一致・掲載期間が重なる）
+end_issue_mismatch,p322,翔の伝説,M2a5f2d27b3,翔の伝説,wiki=JUMP-1989-13 madb=JUMP-1989-09
+wiki_only_in_madb_contents_range,p328,THE EDGE ジ・エッジ,,,start=JUMP-1989-14 end=JUMP-1989-29
+creator_mismatch,p329,CYBORGじいちゃんG,M4a628807eb,CYBORGじいちゃんG,wiki=['小畑健'] madb=['土方茂']
+creator_mismatch,p333,カメレオンジェイル,Md8b8be4574,カメレオンジェイル,"wiki=['STORYPLANNER', '井上雄彦', '渡辺和彦'] madb=['成合雄彦']"
+start_issue_mismatch,p337,DRAGON QUEST -ダイの大冒険-,M2cf3fe6a5c,DRAGON QUEST ダイの大冒険,wiki=JUMP-1989-45 madb=JUMP-1989-46（連載候補の連載開始）
+duplicate_or_series_merge_candidate,p338,電影少女,,,Wikipedia 1行に MADB 候補が複数: 電影少女 VIDEO-GIRL / 電影少女 VIDEO-GIRL-AI / 電影少女 VIDEO-GIRL-LEN
+title_mismatch,p338,電影少女,Mef6dbfedcb,電影少女 VIDEO-GIRL,表記ゆれ候補（作者一致）
+end_issue_mismatch,p338,電影少女,Mef6dbfedcb,電影少女 VIDEO-GIRL,wiki=JUMP-1992-31 madb=JUMP-1992-18
+title_mismatch,p338,電影少女,M590000aa85,電影少女 VIDEO-GIRL-AI,表記ゆれ候補（作者一致）
+start_issue_mismatch,p338,電影少女,M590000aa85,電影少女 VIDEO-GIRL-AI,wiki=JUMP-1989-51 madb=JUMP-1990-11（連載候補の連載開始）
+end_issue_mismatch,p338,電影少女,M590000aa85,電影少女 VIDEO-GIRL-AI,wiki=JUMP-1992-31 madb=JUMP-1991-52
+title_mismatch,p338,電影少女,Ma90891bb14,電影少女 VIDEO-GIRL-LEN,表記ゆれ候補（作者一致）
+start_issue_mismatch,p338,電影少女,Ma90891bb14,電影少女 VIDEO-GIRL-LEN,wiki=JUMP-1989-51 madb=JUMP-1992-19（連載候補の連載開始）
+wiki_only_in_madb_contents_range,p339,AT Lady!,,,start=JUMP-1989-52 end=JUMP-1990-11
+duplicate_or_series_merge_candidate,p340,エース!,,,Wikipedia 1行に MADB 候補が複数: エース!-ACE- / キャプテン翼
+title_mismatch,p340,エース!,M8cb13fa967,エース!-ACE-,表記が異なる（作者一致・掲載期間が重なる）
+end_issue_mismatch,p340,エース!,M8cb13fa967,エース!-ACE-,wiki=JUMP-1991-26 madb=JUMP-1990-51
+title_mismatch,p340,エース!,Mc76bcc8da5,キャプテン翼,表記が異なる（作者一致・掲載期間が重なる）
+start_issue_mismatch,p340,エース!,Mc76bcc8da5,キャプテン翼,wiki=JUMP-1990-01 madb=JUMP-1981-18（連載候補の連載開始）
+end_issue_mismatch,p340,エース!,Mc76bcc8da5,キャプテン翼,wiki=JUMP-1991-26 madb=JUMP-1983-29
+creator_mismatch,p343,酒呑☆ドージ,M3ff49dd173,酒呑・ドージ,wiki=['梅澤春人'] madb=['梅沢勇人']
+title_mismatch,p345,新ジャングルの王者ターちゃん&#9825;,M8ee502f03d,新 ジャングルの王者ターちゃん,表記ゆれ候補（作者一致）
+end_issue_mismatch,p345,新ジャングルの王者ターちゃん&#9825;,M8ee502f03d,新 ジャングルの王者ターちゃん,wiki=JUMP-1995-18 madb=JUMP-1990-43
+title_mismatch,p346,GP BOY,M44f5531407,GP BOY【グランプリボーイ】,表記ゆれ候補（作者一致）
+title_mismatch,p347,不思議ハンター,M28cd8bff63,不思議ハンター FUSHIGI HUNTER,表記ゆれ候補（作者一致）
+title_mismatch,p349,METAL FINISH,M96e67e81bf,METAL FINISH メタル・フィニッシュ,表記ゆれ候補（作者一致）
+creator_mismatch,p362,天燃色男児BURAY,Me9c7dea727,天燃色男児BURAY,wiki=['高橋和希'] madb=['高橋一雅']
+title_mismatch,p363,魔神冒険譚 ランプ・ランプ,M14ad26d3e7,魔神冒険譚-アラビアン-ランプ・ランプ,表記が異なる（作者一致・掲載期間が重なる）
+end_issue_mismatch,p365,モンモンモン,M1b0bd3e1ef,モンモンモン,wiki=JUMP-1993-50 madb=JUMP-1992-28
+start_issue_mismatch,p367,爆発!宇宙クマさんタータ・ベア&菊千代くん,Meb486112e9,爆発!宇宙クマさん タータ・ベア ＆菊千代くん | 爆発!宇宙クマさん タータ・ベア＆菊千代くん,wiki=JUMP-1992-18 madb=JUMP-1992-25（連載候補の連載開始）
+title_mismatch,p369,HARELUYA,Mf360c30d57,HARELUYA-ハレルヤ-,表記ゆれ候補（作者一致）
+title_mismatch,p375,BØY -ボーイ-,Me6d9386d5e,BOY-ボーイ-HARELUYAⅡ,表記が異なる（作者一致・掲載期間が重なる）
+creator_mismatch,p380,VICE -ヴァイス-,M073dd0e314,VICE -ヴァイス-,wiki=['柳川ヨシヒロ'] madb=['柳川よしひろ']
+title_mismatch,p381,NINKU -忍空-,M1643ebda6d,NINK〔U_ 〕-忍空-,表記が異なる（作者一致・掲載期間が重なる）
+end_issue_mismatch,p381,NINKU -忍空-,M1643ebda6d,NINK〔U_ 〕-忍空-,wiki=JUMP-1995-38 madb=JUMP-1994-30
+end_issue_mismatch,p383,とっても!ラッキーマン,M1cd401b030,とってもラッキーマン,wiki=JUMP-1997-30 madb=JUMP-1995-16
+title_mismatch,p386,ニューラル ネットワーク ミリンダ&#9825;ファイト,M0880fbd2da,ニューラルネットワーク ミリンダ❤ファイト,表記が異なる（作者一致・掲載期間が重なる）
+creator_mismatch,p391,地獄戦士魔王,Ma105ff84b7,地獄戦士 魔王,wiki=['刈部誠'] madb=['苅部誠']
+start_issue_mismatch,p394,キャプテン翼 ワールドユース編,M60690e632e,キャプテン翼 ワールドユース編,wiki=JUMP-1994-18 madb=JUMP-1994-24（連載候補の連載開始）
+creator_mismatch,p399,奴の名はMARIA,Ma2faa93d55,奴の名はMARIA,wiki=['道元宗紀'] madb=['道元むねのり']
+end_issue_mismatch,p408,猛き龍星,M3a1215b604,猛き龍星,wiki=JUMP-1995-48 madb=JUMP-1995-39
+matches_provisional_exclusion,p414,レベルE,M9606aca937,レベルE,MADB側の分類=unclassified 掲載16号 最長ラン2
+title_mismatch,p422,ダイヤモンド,Maabd2c2e25,ダイヤモンド DIAMOND,表記ゆれ候補（作者一致）
+duplicate_or_series_merge_candidate,p430,BASTARD!! -暗黒の破壊神-（背徳の掟編）,,,Wikipedia 1行に MADB 候補が複数: BASTARD!! -暗黒の破壊神- / BASTARD!! 暗黒の破壊神
+title_mismatch,p430,BASTARD!! -暗黒の破壊神-（背徳の掟編）,Mb12d9ff5ea,BASTARD!! -暗黒の破壊神-,表記ゆれ候補（作者一致）
+start_issue_mismatch,p430,BASTARD!! -暗黒の破壊神-（背徳の掟編）,Mb12d9ff5ea,BASTARD!! -暗黒の破壊神-,wiki=JUMP-1997-05 madb=JUMP-1988-14（連載候補の連載開始）
+end_issue_mismatch,p430,BASTARD!! -暗黒の破壊神-（背徳の掟編）,Mb12d9ff5ea,BASTARD!! -暗黒の破壊神-,wiki=JUMP-2000-36 madb=JUMP-1989-36
+title_mismatch,p430,BASTARD!! -暗黒の破壊神-（背徳の掟編）,M018daca040,BASTARD!! 暗黒の破壊神,表記ゆれ候補（作者一致）
+start_issue_mismatch,p430,BASTARD!! -暗黒の破壊神-（背徳の掟編）,M018daca040,BASTARD!! 暗黒の破壊神,wiki=JUMP-1997-05 madb=JUMP-1998-30（初掲載）
+matches_provisional_exclusion,p430,BASTARD!! -暗黒の破壊神-（背徳の掟編）,M018daca040,BASTARD!! 暗黒の破壊神,MADB側の分類=unclassified 掲載12号 最長ラン1
+start_issue_mismatch,p434,"I""s",Meb71ef0826,I''s,wiki=JUMP-1997-19 madb=JUMP-1998-30（連載候補の連載開始）
+end_issue_mismatch,p445,ROOKIES,Ma92b44c4bd,ROOKIES,wiki=JUMP-2003-39 madb=JUMP-2003-26
+end_issue_mismatch,p447,河童レボリューション,M00c83ddf2f,河童レボリューション,wiki=JUMP-1998-32 madb=JUMP-1998-29
+end_issue_mismatch,p452,Base Boys,M225c3af703,Base Boys,wiki=JUMP-1998-51 madb=JUMP-1998-50
+title_mismatch,p453,ぼくは少年探偵ダン♪♪,M85ebcff68f,ぼくは少年探偵ダン!!,表記ゆれ候補（作者一致）
+duplicate_or_series_merge_candidate,p458,-蹴球伝-フィールドの狼 FW陣!,,,Wikipedia 1行に MADB 候補が複数: FW陣! ー蹴球伝ーフィールドの狼 / キャプテン翼
+title_mismatch,p458,-蹴球伝-フィールドの狼 FW陣!,M5351760f39,FW陣! ー蹴球伝ーフィールドの狼,表記が異なる（作者一致・掲載期間が重なる）
+title_mismatch,p458,-蹴球伝-フィールドの狼 FW陣!,Mc76bcc8da5,キャプテン翼,表記が異なる（作者一致・掲載期間が重なる）
+start_issue_mismatch,p458,-蹴球伝-フィールドの狼 FW陣!,Mc76bcc8da5,キャプテン翼,wiki=JUMP-1999-13 madb=JUMP-1981-18（連載候補の連載開始）
+end_issue_mismatch,p458,-蹴球伝-フィールドの狼 FW陣!,Mc76bcc8da5,キャプテン翼,wiki=JUMP-1999-30 madb=JUMP-1983-29
+creator_mismatch,p464,CHILDRAGON,M9b855c9570,CHILDRAGON,wiki=['東直輝'] madb=['あずまけいしん']
+end_issue_mismatch,p477,ピューと吹く!ジャガー,M8cf8fbe00e,ピューと吹く!ジャガー,wiki=JUMP-2010-38 madb=JUMP-2004-14
+end_issue_mismatch,p483,ボボボーボ・ボーボボ,M535e0cac5a,ボボボーボ・ボーボボ,wiki=JUMP-2005-50 madb=JUMP-2006-20
+duplicate_or_series_merge_candidate,p486,魔術師2,,,Wikipedia 1行に MADB 候補が複数: 地獄先生ぬ～べ～ / 魔術師^2 マジシャン・スクエア
+title_mismatch,p486,魔術師2,Mb20cca002e,地獄先生ぬ～べ～,表記が異なる（作者一致・掲載期間が重なる）
+start_issue_mismatch,p486,魔術師2,Mb20cca002e,地獄先生ぬ～べ～,wiki=JUMP-2001-35 madb=JUMP-1993-38（連載候補の連載開始）
+end_issue_mismatch,p486,魔術師2,Mb20cca002e,地獄先生ぬ～べ～,wiki=JUMP-2001-51 madb=JUMP-1999-24
+title_mismatch,p486,魔術師2,Mb9c340951d,魔術師^2 マジシャン・スクエア,表記が異なる（作者一致・掲載期間が重なる）
+end_issue_mismatch,p498,アイシールド21,M162083b969,アイシールド21,wiki=JUMP-2009-29 madb=JUMP-2006-04
+title_mismatch,p500,A・O・N,M96b1ce9134,A・O・M,表記が異なる（作者一致・掲載期間が重なる）
+duplicate_or_series_merge_candidate,p506,キックス メガミックス,,,Wikipedia 1行に MADB 候補が複数: キックスメガミックス / キックスメガミックス!!
+start_issue_mismatch,p506,キックス メガミックス,M1880936982,キックスメガミックス!!,wiki=JUMP-2003-28 madb=JUMP-2001-29（初掲載）
+end_issue_mismatch,p506,キックス メガミックス,M1880936982,キックスメガミックス!!,wiki=JUMP-2003-41 madb=JUMP-2001-29
+matches_provisional_exclusion,p506,キックス メガミックス,M1880936982,キックスメガミックス!!,MADB側の分類=one_shot_candidate 掲載1号 最長ラン1
+duplicate_or_series_merge_candidate,p516,スティール・ボール・ラン,,,Wikipedia 1行に MADB 候補が複数: STEEL BALL RUN / 岸辺露伴は動かない
+title_mismatch,p516,スティール・ボール・ラン,M3664b4c628,STEEL BALL RUN,表記が異なる（作者一致・掲載期間が重なる）
+end_issue_mismatch,p516,スティール・ボール・ラン,M3664b4c628,STEEL BALL RUN,wiki=JUMP-2004-47 madb=JUMP-2004-39
+title_mismatch,p516,スティール・ボール・ラン,M80b453d81c,岸辺露伴は動かない,表記が異なる（作者一致・掲載期間が重なる）
+start_issue_mismatch,p516,スティール・ボール・ラン,M80b453d81c,岸辺露伴は動かない,wiki=JUMP-2004-08 madb=JUMP-1997-30（初掲載）
+end_issue_mismatch,p516,スティール・ボール・ラン,M80b453d81c,岸辺露伴は動かない,wiki=JUMP-2004-47 madb=JUMP-2013-46
+matches_provisional_exclusion,p516,スティール・ボール・ラン,M80b453d81c,岸辺露伴は動かない,MADB側の分類=unclassified 掲載3号 最長ラン1
+title_mismatch,p523,ワークワーク,M3780469aa5,Waqwaq ワークワーク,表記が異なる（作者一致・掲載期間が重なる）
+end_issue_mismatch,p528,タカヤ -閃武学園激闘伝-,M8501378254,タカヤ -閃武学園激闘伝-,wiki=JUMP-2006-12 madb=JUMP-2006-13
+start_issue_mismatch,p534,真説ボボボーボ・ボーボボ,Md616d4ce57,真説ボボボーボ・ボーボボ,wiki=JUMP-2006-03 madb=JUMP-2006-19（連載候補の連載開始）
+title_mismatch,p544,HAND'S -ハンズ-,M52512ccfd5,HAND’S -ハンズ-,表記ゆれ候補（作者一致）
+matches_provisional_exclusion,p562,ヘタッピマンガ研究所R,M752a410fb5,ヘタッピマンガ研究所R,MADB側の分類=unclassified 掲載18号 最長ラン3
+end_issue_mismatch,p565,バクマン。,M708ed04745,バクマン。,wiki=JUMP-2012-21 madb=JUMP-2011-42
+title_mismatch,p584,詭弁学派、四ッ谷先輩の怪談。,M864ea03631,詭弁学派、四ツ谷先生の怪談。,表記が異なる（作者一致・掲載期間が重なる）
+title_mismatch,p587,SWOT,M5acba62803,SWOT スウォット,表記ゆれ候補（作者一致）
+title_mismatch,p589,ǝnígmǝ【エニグマ】,M870a99eb3a,エニグマ,表記が異なる（作者一致・掲載期間が重なる）
+creator_mismatch,p595,奇怪噺 花咲一休,M249c6f239b,奇怪噺 花咲一休,"wiki=['小宮山健太', '河田悠也'] madb=['河田悠治']"
+end_issue_mismatch,p597,鏡の国の針栖川,M6df7f603a7,鏡の国の針栖川,wiki=JUMP-2012-11 madb=JUMP-2012-10
+matches_provisional_exclusion,p606,こがねいろ,M7ecfb8578d,こがねいろ,MADB側の分類=unclassified 掲載3号 最長ラン3
+end_issue_mismatch,p607,暗殺教室,M93a58f76eb,暗殺教室,wiki=JUMP-2016-21 madb=JUMP-2016-16
+matches_provisional_exclusion,p631,それいけ!融合くん,Mab27b567b9,それいけ!融合くん,MADB側の分類=unclassified 掲載3号 最長ラン3
+matches_provisional_exclusion,p638,モロモノの事情,M5c6269ecf9,モロモノの事情,MADB側の分類=unclassified 掲載3号 最長ラン3
+duplicate_or_series_merge_candidate,p640,E-ROBOT,,,Wikipedia 1行に MADB 候補が複数: E-ROBOT / E-Robot
+start_issue_mismatch,p640,E-ROBOT,Mc2e1ee4258,E-Robot,wiki=JUMP-2014-52 madb=JUMP-2014-09（初掲載）
+end_issue_mismatch,p640,E-ROBOT,Mc2e1ee4258,E-Robot,wiki=JUMP-2015-12 madb=JUMP-2014-09
+matches_provisional_exclusion,p640,E-ROBOT,Mc2e1ee4258,E-Robot,MADB側の分類=one_shot_candidate 掲載1号 最長ラン1
+title_mismatch,p646,NARUTO -ナルト- 外伝〜七代目火影と緋色の花つ月〜,Mcb19b0d0f3,NARUTO-ナルト-,表記ゆれ候補（作者一致）
+start_issue_mismatch,p646,NARUTO -ナルト- 外伝〜七代目火影と緋色の花つ月〜,Mcb19b0d0f3,NARUTO-ナルト-,wiki=JUMP-2015-22 madb=JUMP-1999-43（連載候補の連載開始）
+end_issue_mismatch,p646,NARUTO -ナルト- 外伝〜七代目火影と緋色の花つ月〜,Mcb19b0d0f3,NARUTO-ナルト-,wiki=JUMP-2015-32 madb=JUMP-2014-50
+matches_provisional_exclusion,p656,BORUTO -ボルト- -NARUTO NEXT GENERATIONS-,M2da8977b81,BORUTO-ボルト- -NARUTO NEXT GENERATIONS-,MADB側の分類=unclassified 掲載15号 最長ラン3
+matches_provisional_exclusion,p673,トマトイプーのリコピン,M9829edb68c,トマトイプーのリコピン,MADB側の分類=one_shot_candidate 掲載1号 最長ラン1
+wiki_only_outside_madb_contents_range,p674,フルドライブ,,,start=JUMP-2017-47 end=JUMP-2018-12
+wiki_only_outside_madb_contents_range,p675,ゴーレムハーツ,,,start=JUMP-2017-48 end=JUMP-2018-12
+title_mismatch,p676,BOZEBEATS,Mcadae292b2,BOZE,表記ゆれ候補（作者一致）
+matches_provisional_exclusion,p676,BOZEBEATS,Mcadae292b2,BOZE,MADB側の分類=one_shot_candidate 掲載1号 最長ラン1
+wiki_only_outside_madb_contents_range,p677,アクタージュ act-age,,,start=JUMP-2018-08 end=JUMP-2020-36
+wiki_only_outside_madb_contents_range,p678,呪術廻戦,,,start=JUMP-2018-14 end=JUMP-2024-44
+wiki_only_outside_madb_contents_range,p679,ノアズノーツ,,,start=JUMP-2018-15 end=JUMP-2018-38
+wiki_only_outside_madb_contents_range,p680,ジガ -ZIGA-,,,start=JUMP-2018-16 end=JUMP-2018-30
+wiki_only_outside_madb_contents_range,p681,紅葉の棋節,,,start=JUMP-2018-24 end=JUMP-2018-40
+wiki_only_outside_madb_contents_range,p682,キミを侵略せよ!,,,start=JUMP-2018-25 end=JUMP-2018-41
+wiki_only_outside_madb_contents_range,p683,総合時間事業会社 代表取締役社長専属秘書 田中誠司,,,start=JUMP-2018-30 end=JUMP-2018-50
+matches_provisional_exclusion,p684,アリスと太陽,M45ea5d9378,アリスと太陽,MADB側の分類=one_shot_candidate 掲載1号 最長ラン1
+wiki_only_outside_madb_contents_range,p685,思春期ルネサンス!ダビデ君,,,start=JUMP-2018-42 end=JUMP-2019-26
+wiki_only_outside_madb_contents_range,p686,ジモトがジャパン,,,start=JUMP-2018-42 end=JUMP-2019-26
+wiki_only_outside_madb_contents_range,p687,THE COMIQ,,,start=JUMP-2018-46 end=JUMP-2018-52
+wiki_only_outside_madb_contents_range,p688,チェンソーマン,,,start=JUMP-2019-01 end=JUMP-2021-02
+wiki_only_outside_madb_contents_range,p689,ne0;lation,,,start=JUMP-2019-02 end=JUMP-2019-22
+wiki_only_outside_madb_contents_range,p690,獄丁ヒグマ,,,start=JUMP-2019-03 end=JUMP-2019-24
+wiki_only_outside_madb_contents_range,p691,最後の西遊記,,,start=JUMP-2019-14 end=JUMP-2019-38
+wiki_only_outside_madb_contents_range,p692,神緒ゆいは髪を結い,,,start=JUMP-2019-15 end=JUMP-2019-52
+wiki_only_outside_madb_contents_range,p693,サムライ8 八丸伝,,,start=JUMP-2019-24 end=JUMP-2020-17
+wiki_only_outside_madb_contents_range,p694,ふたりの太星,,,start=JUMP-2019-25 end=JUMP-2019-52
+wiki_only_outside_madb_contents_range,p695,ビーストチルドレン,,,start=JUMP-2019-26 end=JUMP-2020-01
+wiki_only_outside_madb_contents_range,p696,トーキョー忍スクワッド,,,start=JUMP-2019-27 end=JUMP-2020-02
+wiki_only_outside_madb_contents_range,p697,夜桜さんちの大作戦,,,start=JUMP-2019-39 end=JUMP-2025-08
+wiki_only_outside_madb_contents_range,p698,ミタマセキュ霊ティ,,,start=JUMP-2019-40 end=JUMP-2020-36
+title_mismatch,p699,Dr.STONE reboot:百夜,M653324a60c,Dr.STONE,表記ゆれ候補（作者一致）
+wiki_only_outside_madb_contents_range,p700,ZIPMAN!!,,,start=JUMP-2020-01 end=JUMP-2020-19
+wiki_only_outside_madb_contents_range,p701,AGRAVITY BOYS,,,start=JUMP-2020-02 end=JUMP-2021-05
+wiki_only_outside_madb_contents_range,p702,アンデッドアンラック,,,start=JUMP-2020-08 end=JUMP-2025-09
+wiki_only_outside_madb_contents_range,p703,マッシュル-MASHLE-,,,start=JUMP-2020-09 end=JUMP-2023-31
+wiki_only_outside_madb_contents_range,p704,魔女の守人,,,start=JUMP-2020-10 end=JUMP-2020-29
+wiki_only_outside_madb_contents_range,p705,森林王者モリキング,,,start=JUMP-2020-20 end=JUMP-2021-07
+wiki_only_outside_madb_contents_range,p706,ボーンコレクション,,,start=JUMP-2020-21 end=JUMP-2020-38
+wiki_only_outside_madb_contents_range,p707,タイムパラドクスゴーストライター,,,start=JUMP-2020-24 end=JUMP-2020-39
+wiki_only_outside_madb_contents_range,p708,あやかしトライアングル,,,start=JUMP-2020-28 end=JUMP-2022-20
+wiki_only_outside_madb_contents_range,p709,破壊神マグちゃん,,,start=JUMP-2020-29 end=JUMP-2022-10
+wiki_only_outside_madb_contents_range,p710,灼熱のニライカナイ,,,start=JUMP-2020-30 end=JUMP-2021-29
+wiki_only_outside_madb_contents_range,p711,僕とロボコ,,,start=JUMP-2020-31 end=ongoing
+wiki_only_outside_madb_contents_range,p712,BURN THE WITCH,,,start=JUMP-2020-38 end=JUMP-2020-41
+wiki_only_outside_madb_contents_range,p713,仄見える少年,,,start=JUMP-2020-39 end=JUMP-2021-18
+wiki_only_outside_madb_contents_range,p714,高校生家族,,,start=JUMP-2020-40 end=JUMP-2023-12
+wiki_only_outside_madb_contents_range,p715,ぼくらの血盟,,,start=JUMP-2020-41 end=JUMP-2021-08
+wiki_only_outside_madb_contents_range,p716,BUILD KING,,,start=JUMP-2020-50 end=JUMP-2021-19
+wiki_only_outside_madb_contents_range,p717,SAKAMOTO DAYS,,,start=JUMP-2020-51 end=JUMP-2026-52
+wiki_only_outside_madb_contents_range,p718,逃げ上手の若君,,,start=JUMP-2021-08 end=JUMP-2026-12
+wiki_only_outside_madb_contents_range,p719,アイテルシー,,,start=JUMP-2021-09 end=JUMP-2021-30
+wiki_only_outside_madb_contents_range,p720,ウィッチウォッチ,,,start=JUMP-2021-10 end=JUMP-2026-51
+wiki_only_outside_madb_contents_range,p721,クーロンズ・ボール・パレード,,,start=JUMP-2021-11 end=JUMP-2021-31
+wiki_only_outside_madb_contents_range,p722,アオのハコ,,,start=JUMP-2021-19 end=JUMP-2026-33
+wiki_only_outside_madb_contents_range,p723,アメノフル,,,start=JUMP-2021-20 end=JUMP-2021-41
+wiki_only_outside_madb_contents_range,p724,レッドフード,,,start=JUMP-2021-30 end=JUMP-2021-49
+wiki_only_outside_madb_contents_range,p725,NERU -武芸道行-,,,start=JUMP-2021-31 end=JUMP-2021-50
+wiki_only_outside_madb_contents_range,p726,PPPPPP,,,start=JUMP-2021-42 end=JUMP-2023-13
+wiki_only_outside_madb_contents_range,p727,アヤシモン,,,start=JUMP-2021-50 end=JUMP-2022-26
+wiki_only_outside_madb_contents_range,p728,守れ!しゅごまる,,,start=JUMP-2021-51 end=JUMP-2022-27
+wiki_only_outside_madb_contents_range,p729,ドロンドロロン,,,start=JUMP-2021-52 end=JUMP-2022-39
+wiki_only_outside_madb_contents_range,p730,あかね噺,,,start=JUMP-2022-11 end=ongoing
+wiki_only_outside_madb_contents_range,p731,地球の子,,,start=JUMP-2022-12 end=JUMP-2022-40
+wiki_only_outside_madb_contents_range,p732,すごいスマホ,,,start=JUMP-2022-23 end=JUMP-2022-46
+wiki_only_outside_madb_contents_range,p733,ALIENS AREA,,,start=JUMP-2022-27 end=JUMP-2022-47
+wiki_only_outside_madb_contents_range,p734,ルリドラゴン,,,start=JUMP-2022-28 end=JUMP-2024-18
+wiki_only_outside_madb_contents_range,p735,大東京鬼嫁伝,,,start=JUMP-2022-40 end=JUMP-2023-18
+wiki_only_outside_madb_contents_range,p736,ギンカとリューナ,,,start=JUMP-2022-41 end=JUMP-2023-19
+wiki_only_outside_madb_contents_range,p737,一ノ瀬家の大罪,,,start=JUMP-2022-50 end=JUMP-2023-49
+wiki_only_outside_madb_contents_range,p738,暗号学園のいろは,,,start=JUMP-2022-51 end=JUMP-2024-10
+wiki_only_outside_madb_contents_range,p739,イチゴーキ！操縦中,,,start=JUMP-2022-52 end=JUMP-2023-20
+wiki_only_outside_madb_contents_range,p740,人造人間100,,,start=JUMP-2023-01 end=JUMP-2023-40
+wiki_only_outside_madb_contents_range,p741,テンマクキネマ,,,start=JUMP-2023-19 end=JUMP-2023-41
+wiki_only_outside_madb_contents_range,p742,キルアオ,,,start=JUMP-2023-20 end=JUMP-2025-40
+wiki_only_outside_madb_contents_range,p743,ドリトライ,,,start=JUMP-2023-23 end=JUMP-2023-42
+wiki_only_outside_madb_contents_range,p744,鵺の陰陽師,,,start=JUMP-2023-24 end=ongoing
+wiki_only_outside_madb_contents_range,p745,アスミカケル,,,start=JUMP-2023-29 end=JUMP-2024-11
+wiki_only_outside_madb_contents_range,p746,アイスヘッドギル,,,start=JUMP-2023-30 end=JUMP-2023-50
+wiki_only_outside_madb_contents_range,p747,魔々勇々,,,start=JUMP-2023-41 end=JUMP-2024-19
+wiki_only_outside_madb_contents_range,p748,カグラバチ,,,start=JUMP-2023-42 end=ongoing
+wiki_only_outside_madb_contents_range,p749,ツーオンアイス,,,start=JUMP-2023-43 end=JUMP-2024-20
+wiki_only_outside_madb_contents_range,p750,グリーングリーングリーンズ,,,start=JUMP-2023-52 end=JUMP-2024-28
+wiki_only_outside_madb_contents_range,p751,累々戦記,,,start=JUMP-2024-01 end=JUMP-2024-21
+wiki_only_outside_madb_contents_range,p752,超巡!超条先輩,,,start=JUMP-2024-11 end=JUMP-2025-28
+wiki_only_outside_madb_contents_range,p753,Dear Anemone,,,start=JUMP-2024-12 end=JUMP-2024-29
+wiki_only_outside_madb_contents_range,p754,願いのアストロ,,,start=JUMP-2024-20 end=JUMP-2025-21
+wiki_only_outside_madb_contents_range,p755,極東ネクロマンス,,,start=JUMP-2024-21 end=JUMP-2024-40
+wiki_only_outside_madb_contents_range,p756,さいくるびより,,,start=JUMP-2024-24 end=JUMP-2024-41
+wiki_only_outside_madb_contents_range,p757,妖怪バスター村上,,,start=JUMP-2024-29 end=JUMP-2024-50
+wiki_only_outside_madb_contents_range,p758,悪祓士のキヨシくん,,,start=JUMP-2024-30 end=ongoing
+wiki_only_outside_madb_contents_range,p759,ひまてん!,,,start=JUMP-2024-32 end=JUMP-2026-31
+wiki_only_outside_madb_contents_range,p760,魔男のイチ,,,start=JUMP-2024-41 end=ongoing
+wiki_only_outside_madb_contents_range,p761,しのびごと,,,start=JUMP-2024-42 end=ongoing
+wiki_only_outside_madb_contents_range,p762,白卓 HAKUTAKU,,,start=JUMP-2024-43 end=JUMP-2025-10
+wiki_only_outside_madb_contents_range,p763,シド・クラフトの最終推理,,,start=JUMP-2024-51 end=JUMP-2025-29
+wiki_only_outside_madb_contents_range,p764,エンバーズ,,,start=JUMP-2025-10 end=JUMP-2025-30
+wiki_only_outside_madb_contents_range,p765,Bの星線,,,start=JUMP-2025-11 end=JUMP-2025-31
+wiki_only_outside_madb_contents_range,p766,NICE PRISON,,,start=JUMP-2025-21 end=JUMP-2025-41
+wiki_only_outside_madb_contents_range,p767,灯火のオテル,,,start=JUMP-2025-24 end=JUMP-2026-08
+wiki_only_outside_madb_contents_range,p768,ハルカゼマウンド,,,start=JUMP-2025-29 end=JUMP-2026-09
+wiki_only_outside_madb_contents_range,p769,カエデガミ,,,start=JUMP-2025-30 end=JUMP-2025-47
+wiki_only_outside_madb_contents_range,p770,エキデンブロス,,,start=JUMP-2025-31 end=JUMP-2025-48
+wiki_only_outside_madb_contents_range,p771,ピングポング,,,start=JUMP-2025-32 end=JUMP-2025-49
+wiki_only_outside_madb_contents_range,p772,呪術廻戦≡,,,start=JUMP-2025-41 end=JUMP-2026-15
+wiki_only_outside_madb_contents_range,p773,さむわんへるつ,,,start=JUMP-2025-42 end=ongoing
+wiki_only_outside_madb_contents_range,p774,ゴンロン・エッグ,,,start=JUMP-2025-48 end=JUMP-2026-18
+wiki_only_outside_madb_contents_range,p775,隣の小副川,,,start=JUMP-2025-49 end=JUMP-2026-19
+wiki_only_outside_madb_contents_range,p776,JK勇者と隠居魔王,,,start=JUMP-2025-50 end=JUMP-2026-20
+wiki_only_outside_madb_contents_range,p777,UNDER DOCTOR,,,start=JUMP-2026-09 end=ongoing
+wiki_only_outside_madb_contents_range,p778,回撃のキナト,,,start=JUMP-2026-10 end=JUMP-2026-39
+wiki_only_outside_madb_contents_range,p779,エイリアンヘッドバット,,,start=JUMP-2026-11 end=JUMP-2026-27
+wiki_only_outside_madb_contents_range,p780,ロクのおかしな家,,,start=JUMP-2026-19 end=ongoing
+wiki_only_outside_madb_contents_range,p781,夏と蛍籠,,,start=JUMP-2026-20 end=JUMP-2026-40
+wiki_only_outside_madb_contents_range,p782,2年B組 勇者デストロイヤーず,,,start=JUMP-2026-21 end=ongoing
+wiki_only_outside_madb_contents_range,p783,アニマルシグナル,,,start=JUMP-2026-28 end=ongoing
+wiki_only_outside_madb_contents_range,p784,HAL FORMULA,,,start=JUMP-2026-29 end=ongoing
+wiki_only_outside_madb_contents_range,p785,カノンマスター,,,start=JUMP-2026-30 end=ongoing
+wiki_only_outside_madb_contents_range,p786,ウラのレポート,,,start=JUMP-2026-40 end=ongoing
+wiki_only_outside_madb_contents_range,p787,グレイキースの魔界語訳録,,,start=JUMP-2026-41 end=ongoing
+wiki_only_outside_madb_contents_range,p788,ジャンがあぶない！,,,start=JUMP-2026-51 end=ongoing
+wiki_only_outside_madb_contents_range,p789,銀座裏通り交番の日月さん,,,start=JUMP-2026-52 end=ongoing
+wiki_only_outside_madb_contents_range,p790,となりのテニス部のキミと。,,,start=JUMP-2026-53 end=ongoing
+wiki_only_outside_madb_contents_range,d001,レイブン無頼,,,start=JUMP-2020-11 end=JUMP-2020-14
+wiki_only_outside_madb_contents_range,d002,ハラキリゴメン,,,start=JUMP-2020-12 end=JUMP-2020-15
+wiki_only_outside_madb_contents_range,d003,ブンキテン,,,start=JUMP-2020-32 end=JUMP-2020-40
+wiki_only_outside_madb_contents_range,d004,武芸道行 NERU,,,start=JUMP-2020-42 end=JUMP-2020-45
+wiki_only_outside_madb_contents_range,d005,魔古都の伍藤,,,start=JUMP-2021-23 end=not_stated
+wiki_only_outside_madb_contents_range,d006,超能力者いのうさん。,,,start=JUMP-2022-01 end=JUMP-2022-05
+wiki_only_outside_madb_contents_range,d007,ルリドラゴン,,,start=JUMP-2024-21 end=ongoing
+madb_only_other_candidate,,,M3968b8b5c6,-SINS-,one_shot_candidate 掲載1号 JUMP-2011-33〜JUMP-2011-33
+madb_only_other_candidate,,,Mbaca77dd1d,-幕末人斬り伝-壬生の狼,one_shot_candidate 掲載1号 JUMP-1991-36〜JUMP-1991-36
+madb_only_other_candidate,,,M9224226561,-豆次郎くん-MAMEJIRO,one_shot_candidate 掲載1号 JUMP-1988-38〜JUMP-1988-38
+madb_only_other_candidate,,,M20dd129da1,006,one_shot_candidate 掲載1号 JUMP-2011-01〜JUMP-2011-01
+madb_only_other_candidate,,,M5b5c9c61c9,0からの甲子園,one_shot_candidate 掲載1号 JUMP-1980-17〜JUMP-1980-17
+madb_only_other_candidate,,,M59750ade80,0の宇宙  ブラックホールの誕生を予言した男,one_shot_candidate 掲載1号 JUMP-1992-31〜JUMP-1992-31
+madb_only_other_candidate,,,Mb0afd96825,0点魔神,one_shot_candidate 掲載1号 JUMP-1980-31〜JUMP-1980-31
+madb_only_other_candidate,,,M021c5b1d5b,100Mジャンパー,one_shot_candidate 掲載1号 JUMP-1982-13〜JUMP-1982-13
+madb_only_other_candidate,,,Mb365a3cd31,110秒の戦士たち,one_shot_candidate 掲載1号 JUMP-1981-14〜JUMP-1981-14
+madb_only_other_candidate,,,Md9a4c22431,1990年学童大革命,one_shot_candidate 掲載1号 JUMP-1973-29〜JUMP-1973-29
+madb_only_other_candidate,,,M389646d67e,20周年パーティーの悲劇,one_shot_candidate 掲載1号 JUMP-2016-05〜JUMP-2016-05
+madb_only_other_candidate,,,Mda8b6feac9,2130へ翔べ!,one_shot_candidate 掲載1号 JUMP-1980-49〜JUMP-1980-49
+madb_only_other_candidate,,,Ma937dc300f,21世紀の天才たちへ,unclassified 掲載3号 JUMP-1992-35〜JUMP-1992-47
+madb_only_other_candidate,,,Mb8ae4f9063,２３年後,one_shot_candidate 掲載1号 JUMP-1976-26〜JUMP-1976-26
+madb_only_other_candidate,,,Mabe5da3f4a,25M,one_shot_candidate 掲載1号 JUMP-1998-07〜JUMP-1998-07
+madb_only_other_candidate,,,M57afe7e98f,31HEROES,one_shot_candidate 掲載1号 JUMP-2013-45〜JUMP-2013-45
+madb_only_other_candidate,,,M410263c041,3億円事件捜査本部,one_shot_candidate 掲載1号 JUMP-1975-51〜JUMP-1975-51
+madb_only_other_candidate,,,M2b1b1b36ee,3年B組ゴキブリ軍団VS自殺志願少女,one_shot_candidate 掲載1号 JUMP-1981-27〜JUMP-1981-27
+madb_only_other_candidate,,,M3141a55a41,40の顔を持つ男,one_shot_candidate 掲載1号 JUMP-1983-07〜JUMP-1983-07
+madb_only_other_candidate,,,M4c5bf35d3d,4コママンガ,one_shot_candidate 掲載1号 JUMP-2014-13〜JUMP-2014-13
+madb_only_other_candidate,,,Mb9e04df1b0,80億円強奪作戦,one_shot_candidate 掲載2号 JUMP-1971-41〜JUMP-1971-42
+madb_only_other_candidate,,,Mc1ac648ca6,8ミリロック,one_shot_candidate 掲載1号 JUMP-1979-03〜JUMP-1979-03
+madb_only_other_candidate,,,M4d6eff4abe,８時半の決闘,one_shot_candidate 掲載1号 JUMP-1977-28〜JUMP-1977-28
+madb_only_other_candidate,,,Md0bbb03ab3,ALIEN X PEKE,one_shot_candidate 掲載1号 JUMP-1996-37〜JUMP-1996-37
+madb_only_other_candidate,,,M30b1c46b35,ALIEN X PEKE 宇宙人ペケ,one_shot_candidate 掲載1号 JUMP-1996-39〜JUMP-1996-39
+madb_only_other_candidate,,,M622579fda7,ALL-STAR GAG SPECIAL【オールスターギャグスペシャル】,one_shot_candidate 掲載1号 JUMP-1989-03〜JUMP-1989-03
+madb_only_other_candidate,,,M44868664e7,ANAAKI'S,one_shot_candidate 掲載1号 JUMP-2007-39〜JUMP-2007-39
+madb_only_other_candidate,,,M569bea285d,APPLE,one_shot_candidate 掲載1号 JUMP-2009-04〜JUMP-2009-04
+madb_only_serialization_candidate,,,M9643b9e1c9,ATLady オートマチック レイディー,serialization_candidate 掲載11号 JUMP-1988-33〜JUMP-1990-11
+madb_only_other_candidate,,,Me092d065ff,AX 戦斧王伝説,one_shot_candidate 掲載1号 JUMP-2003-44〜JUMP-2003-44
+madb_only_other_candidate,,,M74e2d128a9,American Dream,one_shot_candidate 掲載1号 JUMP-1995-36〜JUMP-1995-36
+madb_only_other_candidate,,,M17ea417371,BABY DEVIL エピルくん,one_shot_candidate 掲載1号 JUMP-2006-47〜JUMP-2006-47
+madb_only_other_candidate,,,M87fcb170d0,BABY FACE,one_shot_candidate 掲載1号 JUMP-1992-03〜JUMP-1992-03
+madb_only_other_candidate,,,M274c19bfb7,BACHI- ATARI ROCK バチあたりロック,one_shot_candidate 掲載1号 JUMP-1987-50〜JUMP-1987-50
+madb_only_other_candidate,,,M885697e805,BAD SHIELD UNITED,one_shot_candidate 掲載1号 JUMP-1997-51〜JUMP-1997-51
+duplicate_or_series_merge_candidate,,,Mb12d9ff5ea,BASTARD!! -暗黒の破壊神-,MADB 候補1件に Wikipedia 行が複数: p313:BASTARD!! -暗黒の破壊神- / p430:BASTARD!! -暗黒の破壊神-（背徳の掟編）
+duplicate_or_series_merge_candidate,,,M018daca040,BASTARD!! 暗黒の破壊神,MADB 候補1件に Wikipedia 行が複数: p313:BASTARD!! -暗黒の破壊神- / p430:BASTARD!! -暗黒の破壊神-（背徳の掟編）
+madb_only_other_candidate,,,Mbdab47875e,BASUKE,one_shot_candidate 掲載2号 JUMP-1987-05〜JUMP-1987-06
+madb_only_other_candidate,,,M965fc5b76b,BE A HERO!!,one_shot_candidate 掲載1号 JUMP-2005-21〜JUMP-2005-21
+madb_only_other_candidate,,,Mdd7197299f,BEAT SWEET,one_shot_candidate 掲載1号 JUMP-1989-30〜JUMP-1989-30
+madb_only_other_candidate,,,M3dffb15095,BIG GUN ビッグガン,one_shot_candidate 掲載1号 JUMP-1976-12〜JUMP-1976-12
+madb_only_other_candidate,,,M199528751a,BLEACH×カラブリ!,one_shot_candidate 掲載1号 JUMP-2009-02〜JUMP-2009-02
+madb_only_other_candidate,,,Me3e8f93752,BLUST!,one_shot_candidate 掲載1号 JUMP-2009-22〜JUMP-2009-22
+madb_only_other_candidate,,,M02cf42761e,BORUTO-RODE TO “B”-,one_shot_candidate 掲載1号 JUMP-2015-36〜JUMP-2015-36
+madb_only_other_candidate,,,M7d92c877e8,BOY THE GOLD,one_shot_candidate 掲載1号 JUMP-2016-41〜JUMP-2016-41
+madb_only_other_candidate,,,M8c5400563b,BRAIN BREAKER -ブレイン・ブレイカー-,one_shot_candidate 掲載1号 JUMP-2014-40〜JUMP-2014-40
+madb_only_other_candidate,,,M4868186187,BREAK FREE,one_shot_candidate 掲載1号 JUMP-1997-46〜JUMP-1997-46
+madb_only_other_candidate,,,Macd9fcce74,BULLET CATCHERS,one_shot_candidate 掲載1号 JUMP-2004-14〜JUMP-2004-14
+madb_only_other_candidate,,,M4bcefc6606,BULLET TIME!!,one_shot_candidate 掲載1号 JUMP-2004-36〜JUMP-2004-36
+madb_only_other_candidate,,,M88b524507d,Be Happy 夏とバレーと男と女,one_shot_candidate 掲載1号 JUMP-1998-30〜JUMP-1998-30
+madb_only_other_candidate,,,M8a8d081c19,Beyooooond! 200％,one_shot_candidate 掲載1号 JUMP-2009-20〜JUMP-2009-20
+madb_only_serialization_candidate,,,Me94cf853f4,CAN・えぶりでい,serialization_candidate 掲載12号 JUMP-1983-15〜JUMP-1983-26
+madb_only_other_candidate,,,Ma00d2afd35,CHOBIT,one_shot_candidate 掲載1号 JUMP-1983-10〜JUMP-1983-10
+madb_only_other_candidate,,,M7615f09698,CHOPPERMAN,one_shot_candidate 掲載1号 JUMP-2010-51〜JUMP-2010-51
+madb_only_other_candidate,,,M846d7cb92d,CHOPPERS!!,one_shot_candidate 掲載1号 JUMP-1998-19〜JUMP-1998-19
+madb_only_other_candidate,,,Mfb1f11c017,CLAYMORE,unclassified 掲載4号 JUMP-2007-31〜JUMP-2007-45
+madb_only_other_candidate,,,Ma106b6f682,CLUTCH,one_shot_candidate 掲載1号 JUMP-2007-41〜JUMP-2007-41
+madb_only_other_candidate,,,Mf0b2b98f0d,COM COP,one_shot_candidate 掲載1号 JUMP-1991-39〜JUMP-1991-39
+madb_only_other_candidate,,,M3b1bfb8d9a,COM COP2,one_shot_candidate 掲載1号 JUMP-1992-10〜JUMP-1992-10
+madb_only_other_candidate,,,Mf26b343877,COM COP～夢みる佳人～,one_shot_candidate 掲載1号 JUMP-1993-52〜JUMP-1993-52
+madb_only_other_candidate,,,M0c0b65690e,COSMOS,unclassified 掲載2号 JUMP-1997-30〜JUMP-1999-20
+madb_only_other_candidate,,,M3367053311,COUNT DOWNヒーロー 21世紀マン,one_shot_candidate 掲載1号 JUMP-1998-04〜JUMP-1998-04
+madb_only_other_candidate,,,M40ed0191e3,CRIMSON KING,one_shot_candidate 掲載1号 JUMP-2009-12〜JUMP-2009-12
+madb_only_other_candidate,,,M22b829a75b,CROSS BEAT,one_shot_candidate 掲載1号 JUMP-2002-35〜JUMP-2002-35
+madb_only_other_candidate,,,M4613ef9f7a,CROSS EPOCH  DRAGON BALL×ONE PIECE,one_shot_candidate 掲載1号 JUMP-2007-04〜JUMP-2007-04
+madb_only_other_candidate,,,M827e66853a,CROWN!,one_shot_candidate 掲載1号 JUMP-2009-36〜JUMP-2009-36
+madb_only_other_candidate,,,Ma3f80b87a4,Canvas,one_shot_candidate 掲載1号 JUMP-2017-04〜JUMP-2017-04
+madb_only_other_candidate,,,M960f683ed8,Cave Of Shine,one_shot_candidate 掲載1号 JUMP-2014-32〜JUMP-2014-32
+madb_only_other_candidate,,,M2e02623966,Continue,one_shot_candidate 掲載1号 JUMP-2003-34〜JUMP-2003-34
+madb_only_other_candidate,,,Mc47922cc8b,DAI-TEN-GU,one_shot_candidate 掲載1号 JUMP-2002-40〜JUMP-2002-40
+madb_only_other_candidate,,,Mf798477d6d,DANDY JONES,one_shot_candidate 掲載1号 JUMP-1994-35〜JUMP-1994-35
+madb_only_other_candidate,,,Mb58e931f90,DARK PAWN -闇の質屋-,one_shot_candidate 掲載1号 JUMP-2013-21〜JUMP-2013-21
+madb_only_other_candidate,,,Meeb1d48628,DEADMAN KILLER,one_shot_candidate 掲載1号 JUMP-2015-35〜JUMP-2015-35
+madb_only_other_candidate,,,M39d93672a1,DEVILYMAN,one_shot_candidate 掲載1号 JUMP-2014-36〜JUMP-2014-36
+madb_only_other_candidate,,,M08e44adacb,DOORCONBOURO -ドア、こん棒、炉-,one_shot_candidate 掲載1号 JUMP-2012-16〜JUMP-2012-16
+madb_only_other_candidate,,,Mc16be0bfc3,DOPPELER,one_shot_candidate 掲載1号 JUMP-2012-08〜JUMP-2012-08
+madb_only_other_candidate,,,M3805d9729d,DOUBLE BULLET,one_shot_candidate 掲載1号 JUMP-2012-19〜JUMP-2012-19
+madb_only_other_candidate,,,M9cd8a6f789,DRAGON BALL 外伝,one_shot_candidate 掲載1号 JUMP-1990-28〜JUMP-1990-28
+madb_only_other_candidate,,,M78ef7735e5,DRAGON QUEST 蒼天のソウラ,one_shot_candidate 掲載1号 JUMP-2016-25〜JUMP-2016-25
+madb_only_other_candidate,,,M4f9cc7115f,DREAM MASTER,one_shot_candidate 掲載1号 JUMP-1999-48〜JUMP-1999-48
+madb_only_other_candidate,,,M70f0841b10,DRUMP,one_shot_candidate 掲載1号 JUMP-2013-49〜JUMP-2013-49
+madb_only_other_candidate,,,Ma5349c0bbb,Dies Irae,one_shot_candidate 掲載1号 JUMP-1994-38〜JUMP-1994-38
+madb_only_other_candidate,,,M62eabc9b11,Dodge The Ball,one_shot_candidate 掲載1号 JUMP-2007-09〜JUMP-2007-09
+duplicate_or_series_merge_candidate,,,M653324a60c,Dr.STONE,MADB 候補1件に Wikipedia 行が複数: p669:Dr.STONE / p699:Dr.STONE reboot:百夜
+duplicate_or_series_merge_candidate,,,M3cf7646e99,Dr.スランプ,MADB 候補1件に Wikipedia 行が複数: p191:Dr.スランプ / p269:ドラゴンボール
+madb_only_other_candidate,,,Mac6b3b4199,Dr.チャンバリー,one_shot_candidate 掲載1号 JUMP-2001-03〜JUMP-2001-03
+madb_only_other_candidate,,,M5852528151,ENMA GAVEL,one_shot_candidate 掲載1号 JUMP-2011-09〜JUMP-2011-09
+madb_only_other_candidate,,,M0df31fa5b2,ESQUISSE ～エスキース～,one_shot_candidate 掲載1号 JUMP-2006-16〜JUMP-2006-16
+madb_only_other_candidate,,,M3ebd155c70,Elephant Youth!,one_shot_candidate 掲載1号 JUMP-2002-31〜JUMP-2002-31
+madb_only_other_candidate,,,Md81b050cef,FALLEN,one_shot_candidate 掲載1号 JUMP-2006-02〜JUMP-2006-02
+madb_only_other_candidate,,,M0af844091d,FCバルセロナ物語,one_shot_candidate 掲載1号 JUMP-2008-35〜JUMP-2008-35
+madb_only_other_candidate,,,M96da9f05fe,FIGHTPRINCE REVOLUTION 格闘王子,one_shot_candidate 掲載1号 JUMP-2008-40〜JUMP-2008-40
+madb_only_other_candidate,,,M29c7af3348,FOREST,one_shot_candidate 掲載1号 JUMP-2006-06〜JUMP-2006-06
+madb_only_other_candidate,,,Md9a5f6d498,FORZA!! ～ロベルト・バッジョ物語～,one_shot_candidate 掲載2号 JUMP-1995-30〜JUMP-1995-31
+madb_only_other_candidate,,,M2fe84886a0,FULL COAT,one_shot_candidate 掲載1号 JUMP-2005-10〜JUMP-2005-10
+madb_only_other_candidate,,,Mc6bffac642,GAGフェスティバル,one_shot_candidate 掲載1号 JUMP-1995-15〜JUMP-1995-15
+madb_only_other_candidate,,,Me8eda70c44,GAG競演!!,one_shot_candidate 掲載1号 JUMP-1992-05〜JUMP-1992-05
+madb_only_other_candidate,,,Mb549f0ac0e,GALAXY,one_shot_candidate 掲載1号 JUMP-2006-19〜JUMP-2006-19
+madb_only_other_candidate,,,M3286ae1eba,GALAXY GANGS,one_shot_candidate 掲載1号 JUMP-2015-36〜JUMP-2015-36
+madb_only_other_candidate,,,Ma5d53f8435,GANJIN,one_shot_candidate 掲載1号 JUMP-1996-31〜JUMP-1996-31
+madb_only_other_candidate,,,Mfd970925b1,GANRYU,one_shot_candidate 掲載1号 JUMP-1997-01〜JUMP-1997-01
+madb_only_other_candidate,,,M7e7134e6f6,GARDEN,one_shot_candidate 掲載1号 JUMP-2014-50〜JUMP-2014-50
+madb_only_other_candidate,,,Mccf95883f5,GAZER,one_shot_candidate 掲載1号 JUMP-2014-06〜JUMP-2014-06
+madb_only_other_candidate,,,Ma7fd57af65,GENIUS 零男,one_shot_candidate 掲載1号 JUMP-1985-37〜JUMP-1985-37
+madb_only_other_candidate,,,M8e1bc44f73,GLASS FEET,one_shot_candidate 掲載1号 JUMP-2013-13〜JUMP-2013-13
+madb_only_other_candidate,,,M4cc7dcf476,GO AHEAD!!,one_shot_candidate 掲載1号 JUMP-1980-17〜JUMP-1980-17
+madb_only_other_candidate,,,M82d364ffb7,GOGOポムチョキン,one_shot_candidate 掲載1号 JUMP-1991-16〜JUMP-1991-16
+madb_only_other_candidate,,,Md04927a6f0,GOLEM HEARTS,one_shot_candidate 掲載1号 JUMP-2017-08〜JUMP-2017-08
+madb_only_other_candidate,,,Mc7205973d0,GRANDSLAM,one_shot_candidate 掲載1号 JUMP-2003-24〜JUMP-2003-24
+madb_only_other_candidate,,,Mb8fff80bce,ＧｏＧｏ!合成マン,one_shot_candidate 掲載1号 JUMP-1976-25〜JUMP-1976-25
+madb_only_other_candidate,,,M7c1fed6161,G人道!!,one_shot_candidate 掲載1号 JUMP-2012-50〜JUMP-2012-50
+madb_only_other_candidate,,,M1bcfbbb050,G人道!!SPお年玉プレゼント道場破り!!,one_shot_candidate 掲載1号 JUMP-2012-05〜JUMP-2012-05
+madb_only_other_candidate,,,Mf190b5216e,HACO -ハコ-,one_shot_candidate 掲載1号 JUMP-2010-10〜JUMP-2010-10
+madb_only_other_candidate,,,M0fd179ea12,HALLOO SUNSHINE,one_shot_candidate 掲載1号 JUMP-2004-52〜JUMP-2004-52
+madb_only_serialization_candidate,,,M0daa5e66b2,HANG TIME マイケル・ジョーダン物語,serialization_candidate 掲載4号 JUMP-1993-45〜JUMP-1993-48
+madb_only_other_candidate,,,M11fb264e36,HAT HAT HAT,one_shot_candidate 掲載1号 JUMP-2002-21〜JUMP-2002-21
+madb_only_other_candidate,,,Ma3692b6b8a,HEY!HEY!LIFE!!,one_shot_candidate 掲載1号 JUMP-1997-05〜JUMP-1997-05
+madb_only_other_candidate,,,M82d0ca36aa,HIP☆HOP☆POP,one_shot_candidate 掲載1号 JUMP-2004-26〜JUMP-2004-26
+madb_only_other_candidate,,,M25ab913519,Hi-Fi CLUSTER -六攻特課事件実例-,one_shot_candidate 掲載1号 JUMP-2014-25〜JUMP-2014-25
+madb_only_other_candidate,,,Mb319fc46fb,ICON,one_shot_candidate 掲載1号 JUMP-1997-28〜JUMP-1997-28
+madb_only_other_candidate,,,M0eb64e4694,IEAのブンくん!,one_shot_candidate 掲載1号 JUMP-1985-07〜JUMP-1985-07
+madb_only_other_candidate,,,M6a48e3732a,INPWEAR CODE,one_shot_candidate 掲載1号 JUMP-2012-40〜JUMP-2012-40
+madb_only_other_candidate,,,Me4c41b5c96,IN THE TRAIN,one_shot_candidate 掲載1号 JUMP-1997-08〜JUMP-1997-08
+madb_only_other_candidate,,,Mbc1232eb73,IPPONバンビ,one_shot_candidate 掲載1号 JUMP-2011-07〜JUMP-2011-07
+madb_only_other_candidate,,,M935c40dd9e,Into the Blue,one_shot_candidate 掲載1号 JUMP-1994-35〜JUMP-1994-35
+madb_only_serialization_candidate,,,M04c32c223a,I”s,serialization_candidate 掲載57号 JUMP-1997-19〜JUMP-1998-29
+madb_only_other_candidate,,,Mea5bc450c8,J'sサークル,unclassified 掲載2号 JUMP-1995-34〜JUMP-1995-42
+madb_only_other_candidate,,,M49824a7ccf,ＪＳＧ杯 4コマ発表,one_shot_candidate 掲載1号 JUMP-1987-29〜JUMP-1987-29
+madb_only_other_candidate,,,Ma2e81bd49d,JUMPトレジャー新人漫画賞,one_shot_candidate 掲載1号 JUMP-2012-05〜JUMP-2012-05
+madb_only_other_candidate,,,M3ae2237657,JUMP英雄G+!,unclassified 掲載3号 JUMP-2007-48〜JUMP-2012-33
+madb_only_other_candidate,,,M9657c4e4cc,Jump Comics Letter,unclassified 掲載3号 JUMP-1997-11〜JUMP-1997-22
+madb_only_other_candidate,,,M6941e10575,Juto -ジュウト-,one_shot_candidate 掲載1号 JUMP-2000-21〜JUMP-2000-21
+madb_only_serialization_candidate,,,M888c9dcd39,J連作 1コマギャグ,serialization_candidate 掲載47号 JUMP-2014-01〜JUMP-2014-52
+madb_only_other_candidate,,,Mfee9a81fdf,KAMAKURAヒート刑事,one_shot_candidate 掲載1号 JUMP-1989-19〜JUMP-1989-19
+madb_only_other_candidate,,,M9db11e56f1,KANA -かな-,one_shot_candidate 掲載1号 JUMP-1986-48〜JUMP-1986-48
+madb_only_other_candidate,,,M4eb58e3f50,KESHIPIN弾,one_shot_candidate 掲載1号 JUMP-2004-43〜JUMP-2004-43
+madb_only_other_candidate,,,Ma4d6b5c991,KIBA ＆ KIBA,one_shot_candidate 掲載1号 JUMP-2010-30〜JUMP-2010-30
+madb_only_other_candidate,,,M9aabf848a6,KICKBOXERマモル,one_shot_candidate 掲載1号 JUMP-1990-12〜JUMP-1990-12
+madb_only_other_candidate,,,M50b8a339f8,KING,one_shot_candidate 掲載1号 JUMP-1992-49〜JUMP-1992-49
+madb_only_other_candidate,,,M403275cae2,KING CRIMSON,one_shot_candidate 掲載1号 JUMP-2003-50〜JUMP-2003-50
+madb_only_other_candidate,,,Mf2c72e68c3,KING OF CURSE,one_shot_candidate 掲載1号 JUMP-2003-29〜JUMP-2003-29
+madb_only_other_candidate,,,Mea29b3f22d,KINTOKI 金目族のトキ,one_shot_candidate 掲載1号 JUMP-2010-50〜JUMP-2010-50
+madb_only_other_candidate,,,Mb46a3fa3ff,KUNG-FU MASTER,one_shot_candidate 掲載1号 JUMP-2015-49〜JUMP-2015-49
+madb_only_other_candidate,,,M2c2cb24e27,K・V・K最凶バトル,one_shot_candidate 掲載1号 JUMP-2007-17〜JUMP-2007-17
+madb_only_other_candidate,,,Mb604aecef4,LAST ACTION HERO,one_shot_candidate 掲載1号 JUMP-1993-34〜JUMP-1993-34
+madb_only_other_candidate,,,Me26d0635a5,LEGEND TOWER,one_shot_candidate 掲載1号 JUMP-2006-49〜JUMP-2006-49
+madb_only_other_candidate,,,Ma80722690b,LET'S DRIVE RAV4,unclassified 掲載2号 JUMP-1994-24〜JUMP-1994-51
+madb_only_other_candidate,,,Mecdf572623,LIKE A CHILD NO MERCYⅢ,one_shot_candidate 掲載1号 JUMP-1989-38〜JUMP-1989-38
+madb_only_other_candidate,,,Mbdccf27804,LIKE A TAKKYU!!,one_shot_candidate 掲載1号 JUMP-2003-39〜JUMP-2003-39
+madb_only_other_candidate,,,Ma775317fa2,LIVEALIVE ～はじまりの歌～,one_shot_candidate 掲載1号 JUMP-2003-21〜JUMP-2003-21
+madb_only_other_candidate,,,M6cd7bca8a2,LIZARD TAIL! マルボロ=キャシディと仲間たち,one_shot_candidate 掲載1号 JUMP-2006-46〜JUMP-2006-46
+madb_only_other_candidate,,,Mfb74bcaf76,Legacy,one_shot_candidate 掲載1号 JUMP-2016-40〜JUMP-2016-40
+madb_only_other_candidate,,,M8213f63587,MADE IN JAPAN,one_shot_candidate 掲載1号 JUMP-1987-39〜JUMP-1987-39
+madb_only_other_candidate,,,M83666e08a2,MADMATIC,one_shot_candidate 掲載1号 JUMP-1982-12〜JUMP-1982-12
+madb_only_other_candidate,,,M80af4e8f35,MAX～マック鈴木の挑戦!～,one_shot_candidate 掲載1号 JUMP-1994-25〜JUMP-1994-25
+madb_only_other_candidate,,,Mfdbbf62fe1,MIDNIGHT☆MAGIC,one_shot_candidate 掲載1号 JUMP-1994-49〜JUMP-1994-49
+madb_only_other_candidate,,,Maa1d8556f9,MISTERIA -怪奇コレクション-,one_shot_candidate 掲載1号 JUMP-2017-30〜JUMP-2017-30
+madb_only_other_candidate,,,Md7684e4c52,MISTERY DIALマジックゼロ,one_shot_candidate 掲載1号 JUMP-1969-26〜JUMP-1969-26
+madb_only_other_candidate,,,M8658e9e547,MP0(MPゼロ),one_shot_candidate 掲載1号 JUMP-2005-03〜JUMP-2005-03
+madb_only_other_candidate,,,M67fc794fbe,Moon Walker,one_shot_candidate 掲載1号 JUMP-2010-47〜JUMP-2010-47
+madb_only_other_candidate,,,M61104ebab1,Moon Walker LTD.,one_shot_candidate 掲載1号 JUMP-2013-22〜JUMP-2013-22
+madb_only_other_candidate,,,M0c3e59021c,Mosquito Panic!,one_shot_candidate 掲載1号 JUMP-2004-21〜JUMP-2004-21
+madb_only_other_candidate,,,M11979b2d97,Mr.愛・N・G,one_shot_candidate 掲載1号 JUMP-1983-13〜JUMP-1983-13
+madb_only_other_candidate,,,M509ef69f6c,Muscle BOMBER,one_shot_candidate 掲載2号 JUMP-1994-15〜JUMP-1994-16
+madb_only_other_candidate,,,Mc1e0592c95,NANPOUDEN -南方遊伝-,one_shot_candidate 掲載1号 JUMP-1995-03〜JUMP-1995-03
+duplicate_or_series_merge_candidate,,,Mcb19b0d0f3,NARUTO-ナルト-,MADB 候補1件に Wikipedia 行が複数: p466:NARUTO -ナルト- / p646:NARUTO -ナルト- 外伝〜七代目火影と緋色の花つ月〜
+madb_only_serialization_candidate,,,M4d7f132d9d,NINK〔U_ 〕-忍空- SECOND STAGE,serialization_candidate 掲載27号 JUMP-1994-51〜JUMP-1995-38
+madb_only_other_candidate,,,M0439fa8800,NOE AND ZEN!,one_shot_candidate 掲載1号 JUMP-2003-47〜JUMP-2003-47
+madb_only_other_candidate,,,M223138e787,NO FUTURE!! ママ子ちゃん,one_shot_candidate 掲載1号 JUMP-1995-05〜JUMP-1995-05
+madb_only_other_candidate,,,M80127cfd80,No.9,one_shot_candidate 掲載1号 JUMP-2015-46〜JUMP-2015-46
+madb_only_other_candidate,,,Me519736b9c,O'clock,one_shot_candidate 掲載1号 JUMP-2005-42〜JUMP-2005-42
+madb_only_other_candidate,,,M81e26e1f4d,OBAKE LIFE,one_shot_candidate 掲載1号 JUMP-2008-08〜JUMP-2008-08
+madb_only_other_candidate,,,Mda14b8dcbd,OH!GAL,one_shot_candidate 掲載1号 JUMP-1980-12〜JUMP-1980-12
+madb_only_other_candidate,,,Meaa34639ea,OH!玉砕,one_shot_candidate 掲載1号 JUMP-1970-09〜JUMP-1970-09
+madb_only_other_candidate,,,M82f474d011,ONE PIECE PARTY,one_shot_candidate 掲載1号 JUMP-2017-33〜JUMP-2017-33
+madb_only_other_candidate,,,M34a7623d04,Oh!ゲバゲバ,unclassified 掲載2号 JUMP-1970-02〜JUMP-1970-06
+madb_only_other_candidate,,,Mf96a1ac45f,Ohじゅけん!,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,M16b9fc1d64,PEACH PLUCK,one_shot_candidate 掲載1号 JUMP-2014-17〜JUMP-2014-17
+madb_only_other_candidate,,,M588c35d726,PMG-0,one_shot_candidate 掲載1号 JUMP-2004-24〜JUMP-2004-24
+madb_only_other_candidate,,,M4006e86d29,PM ビグラント,one_shot_candidate 掲載1号 JUMP-1998-27〜JUMP-1998-27
+madb_only_other_candidate,,,M9835609238,POCKY ポッキー,one_shot_candidate 掲載1号 JUMP-1983-16〜JUMP-1983-16
+madb_only_other_candidate,,,M5436f6bbbe,POOL SHOOTER,one_shot_candidate 掲載1号 JUMP-2000-14〜JUMP-2000-14
+madb_only_other_candidate,,,M64e6feb4ce,Q.E.D!!,one_shot_candidate 掲載1号 JUMP-2015-47〜JUMP-2015-47
+madb_only_other_candidate,,,M2136047003,QUARTER POUNDER MAGIC!,one_shot_candidate 掲載1号 JUMP-2009-09〜JUMP-2009-09
+madb_only_other_candidate,,,M9e210acd9c,Q部,one_shot_candidate 掲載1号 JUMP-2008-13〜JUMP-2008-13
+madb_only_other_candidate,,,M4b7fafdf3b,R.P.G.,one_shot_candidate 掲載1号 JUMP-1997-27〜JUMP-1997-27
+madb_only_other_candidate,,,Mab32b08cfa,RARE GENE 4,one_shot_candidate 掲載1号 JUMP-2005-16〜JUMP-2005-16
+madb_only_other_candidate,,,M509472a69c,REALIZER リアライザー,one_shot_candidate 掲載1号 JUMP-2000-49〜JUMP-2000-49
+madb_only_other_candidate,,,M44951b23b6,ROMANCE DAWN,one_shot_candidate 掲載1号 JUMP-1996-41〜JUMP-1996-41
+madb_only_other_candidate,,,M09cef3d2ca,ROOM303,one_shot_candidate 掲載1号 JUMP-2008-33〜JUMP-2008-33
+madb_only_other_candidate,,,M18dfded6fc,RUSH BALL・REMIX ラッシュボール・リミックス,one_shot_candidate 掲載1号 JUMP-1990-07〜JUMP-1990-07
+madb_only_other_candidate,,,Ma72e74afd3,SAVAGE,one_shot_candidate 掲載1号 JUMP-1996-46〜JUMP-1996-46
+madb_only_other_candidate,,,Mfc65aaf908,SAVE THE WORLD,one_shot_candidate 掲載1号 JUMP-2002-02〜JUMP-2002-02
+madb_only_other_candidate,,,M2ad69503a4,SELF HEAD,one_shot_candidate 掲載1号 JUMP-2003-20〜JUMP-2003-20
+madb_only_other_candidate,,,M9cb0fc41b6,SHADOW DISEASE,one_shot_candidate 掲載1号 JUMP-1991-45〜JUMP-1991-45
+madb_only_other_candidate,,,Mc0e1df99c3,SHAKA,one_shot_candidate 掲載1号 JUMP-1987-13〜JUMP-1987-13
+madb_only_other_candidate,,,M57d8d5bd9f,SHIN-NO-SHIN 愛と憎しみのタイムスリップ,one_shot_candidate 掲載1号 JUMP-1989-31〜JUMP-1989-31
+madb_only_other_candidate,,,Mb21b73dbf0,SNAKE HUNTER,one_shot_candidate 掲載1号 JUMP-2006-18〜JUMP-2006-18
+madb_only_other_candidate,,,M49219fe81d,SONCHOH,one_shot_candidate 掲載1号 JUMP-1988-05〜JUMP-1988-05
+madb_only_other_candidate,,,Mf60d73c2af,SOUL,one_shot_candidate 掲載1号 JUMP-2001-19〜JUMP-2001-19
+madb_only_serialization_candidate,,,M959375ef28,SPACE ADVENTURE コブラ,serialization_candidate 掲載149号 JUMP-1978-45〜JUMP-1984-48
+madb_only_serialization_candidate,,,M01a17b8c5e,SPACE HARD ROMAN コブラ,serialization_candidate 掲載4号 JUMP-1981-42〜JUMP-1981-45
+madb_only_other_candidate,,,Mbbbe468667,SPACEPIRATES<スペース・パイレーツ>,one_shot_candidate 掲載1号 JUMP-1982-17〜JUMP-1982-17
+madb_only_other_candidate,,,M9bba1f9c8f,STARTING OVER,one_shot_candidate 掲載1号 JUMP-2004-22〜JUMP-2004-22
+madb_only_other_candidate,,,M8552668a61,STARTING POINT,one_shot_candidate 掲載1号 JUMP-2001-31〜JUMP-2001-31
+madb_only_other_candidate,,,M0475078555,STRAY CAT,one_shot_candidate 掲載1号 JUMP-1999-46〜JUMP-1999-46
+madb_only_other_candidate,,,M22eedfe451,STRIPE,one_shot_candidate 掲載1号 JUMP-2001-28〜JUMP-2001-28
+madb_only_other_candidate,,,Mc5cf5396b4,SUCCEED,one_shot_candidate 掲載1号 JUMP-2010-49〜JUMP-2010-49
+madb_only_other_candidate,,,M787ec910aa,SUPERSONIC魂【スピリッツ】-死線上の勇者たち-,one_shot_candidate 掲載2号 JUMP-1990-37〜JUMP-1990-38
+madb_only_other_candidate,,,M0355c54abe,SWEET HOME,one_shot_candidate 掲載1号 JUMP-1999-52〜JUMP-1999-52
+madb_only_other_candidate,,,M156f96785a,Shonen Jump Manga Competition,one_shot_candidate 掲載1号 JUMP-2013-34〜JUMP-2013-34
+madb_only_other_candidate,,,Mde87a57636,Sporting Salt -塩谷の解剖学-,one_shot_candidate 掲載1号 JUMP-2013-17〜JUMP-2013-17
+madb_only_other_candidate,,,Meb02ccedee,TAKUDO!!!!,one_shot_candidate 掲載1号 JUMP-2013-41〜JUMP-2013-41
+madb_only_other_candidate,,,M42ebdc6569,TAXI DRIVER タクシードライバー,one_shot_candidate 掲載1号 JUMP-1990-06〜JUMP-1990-06
+madb_only_other_candidate,,,M74cccf45fd,TEAM,one_shot_candidate 掲載1号 JUMP-2005-18〜JUMP-2005-18
+madb_only_other_candidate,,,M24f7a3cc1f,TEAM MADE,one_shot_candidate 掲載1号 JUMP-2006-41〜JUMP-2006-41
+madb_only_serialization_candidate,,,M05d122a4da,THE EDGE,serialization_candidate 掲載16号 JUMP-1989-14〜JUMP-1989-29
+madb_only_other_candidate,,,Mfc9056aa43,THE合衆国日本州,one_shot_candidate 掲載1号 JUMP-1983-01〜JUMP-1983-01
+madb_only_other_candidate,,,M4d8f7c9722,TOKIMECHA,unclassified 掲載3号 JUMP-1997-03〜JUMP-1997-07
+madb_only_other_candidate,,,M5c11362608,TOTEM,one_shot_candidate 掲載1号 JUMP-2013-50〜JUMP-2013-50
+madb_only_other_candidate,,,Mdd9bc8a9c6,TRANS BOY,one_shot_candidate 掲載1号 JUMP-2004-37〜JUMP-2004-37
+madb_only_other_candidate,,,M2d6ca0876a,TRANSCEND・GAME 遊☆戯☆王,one_shot_candidate 掲載1号 JUMP-2016-19〜JUMP-2016-19
+madb_only_other_candidate,,,M1e674c4a82,TRUNKS THE STORY -たったひとりの戦士-,one_shot_candidate 掲載1号 JUMP-1992-36〜JUMP-1992-36
+madb_only_other_candidate,,,M7133e21dad,To LOVEる -とらぶる- ダークネス,unclassified 掲載2号 JUMP-2015-32〜JUMP-2016-03
+madb_only_other_candidate,,,M5bf1958f11,ULTIMATE CHASER,one_shot_candidate 掲載1号 JUMP-2009-30〜JUMP-2009-30
+madb_only_other_candidate,,,M5b1df95108,URA BEAT,one_shot_candidate 掲載1号 JUMP-2003-45〜JUMP-2003-45
+madb_only_other_candidate,,,Mfac4c64185,VENUS症候群,one_shot_candidate 掲載1号 JUMP-1982-28〜JUMP-1982-28
+madb_only_other_candidate,,,M38a5e46696,VNETペーパーROMマガジン,unclassified 掲載4号 JUMP-1994-26〜JUMP-1998-02
+madb_only_other_candidate,,,M2348762086,W.C.フレンズ,one_shot_candidate 掲載1号 JUMP-2013-20〜JUMP-2013-20
+madb_only_other_candidate,,,Medadc67e41,W.P.P 世界混乱計画,one_shot_candidate 掲載1号 JUMP-2001-19〜JUMP-2001-19
+madb_only_other_candidate,,,Mee7723beba,WHAT'sおニャン子,one_shot_candidate 掲載1号 JUMP-1986-18〜JUMP-1986-18
+madb_only_other_candidate,,,Md5833fd152,WITCH CRAZE,one_shot_candidate 掲載1号 JUMP-2001-21〜JUMP-2001-21
+madb_only_other_candidate,,,M664fd5ffdf,WIZARD!! -爆炎の征服者-,one_shot_candidate 掲載1号 JUMP-1987-47〜JUMP-1987-47
+madb_only_other_candidate,,,M8ceb43cd9e,WOLF×RED,one_shot_candidate 掲載1号 JUMP-2011-38〜JUMP-2011-38
+madb_only_other_candidate,,,Mc54b5b218d,WOMAN IN THE MAN,one_shot_candidate 掲載1号 JUMP-1993-05〜JUMP-1993-05
+madb_only_other_candidate,,,M5eeeb7eb50,WONDERFUL WONDER WORLD,one_shot_candidate 掲載1号 JUMP-2014-10〜JUMP-2014-10
+madb_only_other_candidate,,,Md36ad30c07,Whim,one_shot_candidate 掲載1号 JUMP-2017-08〜JUMP-2017-08
+madb_only_other_candidate,,,M2ad8bfbf5a,World 4u_,unclassified 掲載3号 JUMP-2003-25〜JUMP-2006-03
+madb_only_other_candidate,,,M0220adb9fe,Xコネクション,one_shot_candidate 掲載1号 JUMP-1995-20〜JUMP-1995-20
+madb_only_other_candidate,,,M2cb4b2d830,Yo!SAY!JUMP FESTA!2011～妖精と学ぶジャンフェス講座～,one_shot_candidate 掲載1号 JUMP-2011-02〜JUMP-2011-02
+madb_only_other_candidate,,,Mce021402a9,[イラスト],one_shot_candidate 掲載1号 JUMP-2012-36〜JUMP-2012-36
+madb_only_other_candidate,,,M7a02aaed07,[懸賞],unclassified 掲載2号 JUMP-2010-18〜JUMP-2011-19
+madb_only_other_candidate,,,M99a1584a5b,[掲載に関するお知らせ],one_shot_candidate 掲載1号 JUMP-2013-11〜JUMP-2013-11
+madb_only_other_candidate,,,M155065bbd8,[編集後記],one_shot_candidate 掲載1号 JUMP-2001-49〜JUMP-2001-49
+madb_only_other_candidate,,,Mb7af1fb93d,dZi:s,one_shot_candidate 掲載1号 JUMP-2003-22〜JUMP-2003-22
+madb_only_other_candidate,,,Mf0600add4e,enma エンマ,one_shot_candidate 掲載1号 JUMP-2000-25〜JUMP-2000-25
+madb_only_other_candidate,,,M4e17721f97,ff【フォルテッシモ】,one_shot_candidate 掲載1号 JUMP-1987-31〜JUMP-1987-31
+madb_only_other_candidate,,,M8077365cc7,north island,one_shot_candidate 掲載1号 JUMP-2009-37〜JUMP-2009-37
+madb_only_other_candidate,,,Mdd580929d3,～華麗なる晩餐会～,one_shot_candidate 掲載1号 JUMP-2015-22〜JUMP-2015-22
+madb_only_other_candidate,,,Me963d72d1e,’69年シリーズ総決算プロ野球漫画,one_shot_candidate 掲載1号 JUMP-1969-23〜JUMP-1969-23
+madb_only_other_candidate,,,Mb84b34096e,’80オリンピックに燃える日本のホープ!!,one_shot_candidate 掲載1号 JUMP-1980-07〜JUMP-1980-07
+madb_only_other_candidate,,,M85e94c5bad,’95初笑いスペシャル!J新春GAGパレード,one_shot_candidate 掲載1号 JUMP-1995-05〜JUMP-1995-05
+madb_only_other_candidate,,,Mad6982eef0,「ONE PIECE」公式スピンオフコメディ!!「ワンピースパーティー」JC2巻発売記念SP漫画劇場!!,one_shot_candidate 掲載1号 JUMP-2016-30〜JUMP-2016-30
+madb_only_other_candidate,,,Ma71c9eb7c4,「ボンゴレGP来る!」超よこくマンガ,one_shot_candidate 掲載1号 JUMP-2010-49〜JUMP-2010-49
+madb_only_other_candidate,,,M57effc161a,「若ーカードバトルで勝負です!!」,one_shot_candidate 掲載1号 JUMP-2010-33〜JUMP-2010-33
+madb_only_other_candidate,,,M25ca077c54,「食戟のソーマ」原作附田祐斗先生 in ミラノ万博,one_shot_candidate 掲載1号 JUMP-2015-34〜JUMP-2015-34
+madb_only_other_candidate,,,M43364c1f6c,『お兄さん』のできるまで,one_shot_candidate 掲載1号 JUMP-1990-29〜JUMP-1990-29
+madb_only_other_candidate,,,M89faf2e016,『劇場版NARUTO-ナルト-疾風伝』試写に突撃だってばよ!!,one_shot_candidate 掲載1号 JUMP-2009-35〜JUMP-2009-35
+madb_only_other_candidate,,,M832f56ccc7,ああチャンピオン,one_shot_candidate 掲載1号 JUMP-1977-05〜JUMP-1977-05
+madb_only_serialization_candidate,,,M93a9edd6f1,ああ一郎,serialization_candidate 掲載39号 JUMP-1979-05〜JUMP-1981-19
+madb_only_other_candidate,,,M404d056726,ああ勉強一直線,one_shot_candidate 掲載1号 JUMP-1975-51〜JUMP-1975-51
+madb_only_other_candidate,,,M671f185502,ああ家庭教師,one_shot_candidate 掲載1号 JUMP-1972-13〜JUMP-1972-13
+madb_only_other_candidate,,,Mcd0122626c,ああ東大一直線,one_shot_candidate 掲載1号 JUMP-1976-22〜JUMP-1976-22
+madb_only_other_candidate,,,Md5a28222b4,あいつの風,one_shot_candidate 掲載1号 JUMP-1970-35〜JUMP-1970-35
+madb_only_other_candidate,,,M936c72b362,あさやけの散歩,one_shot_candidate 掲載1号 JUMP-1971-24〜JUMP-1971-24
+madb_only_other_candidate,,,Mfaf9e75f30,あすに向かってつっ走れ,one_shot_candidate 掲載1号 JUMP-1970-04〜JUMP-1970-04
+madb_only_other_candidate,,,M1c876ec17b,あすを呼ぶ剣,one_shot_candidate 掲載1号 JUMP-1969-27〜JUMP-1969-27
+madb_only_other_candidate,,,M2db5f40281,あつがり,one_shot_candidate 掲載1号 JUMP-2002-29〜JUMP-2002-29
+madb_only_other_candidate,,,Mfff807df1b,あとつぎ反対!!,one_shot_candidate 掲載1号 JUMP-1978-33〜JUMP-1978-33
+madb_only_other_candidate,,,Mbf1753d57f,あなたがおとしたもの,one_shot_candidate 掲載1号 JUMP-1972-27〜JUMP-1972-27
+madb_only_other_candidate,,,M446b323881,あのコはとっても・・・!!!,one_shot_candidate 掲載1号 JUMP-1980-49〜JUMP-1980-49
+madb_only_other_candidate,,,M4306933dfe,あの夏、僕とハカセと発明と,one_shot_candidate 掲載1号 JUMP-2006-01〜JUMP-2006-01
+madb_only_other_candidate,,,Mb1e8b87c75,あの娘はヤリマン,one_shot_candidate 掲載1号 JUMP-2016-08〜JUMP-2016-08
+madb_only_other_candidate,,,M628e5fd050,あの娘は氷点下,one_shot_candidate 掲載1号 JUMP-1982-17〜JUMP-1982-17
+madb_only_other_candidate,,,M37aa7f9923,あばれ猿,one_shot_candidate 掲載1号 JUMP-2014-21〜JUMP-2014-21
+madb_only_other_candidate,,,M12bbd6e173,あやかしポリスメンひよこっぷ,one_shot_candidate 掲載1号 JUMP-2012-26〜JUMP-2012-26
+madb_only_other_candidate,,,Mf3679a50ed,ある日の日記,one_shot_candidate 掲載1号 JUMP-1973-15〜JUMP-1973-15
+madb_only_other_candidate,,,M4d1d22ba04,ある日突然に!,one_shot_candidate 掲載1号 JUMP-1970-17〜JUMP-1970-17
+madb_only_other_candidate,,,M8a9a798686,ある朝起きたら,one_shot_candidate 掲載1号 JUMP-2014-37〜JUMP-2014-37
+madb_only_other_candidate,,,M0a2a44fafd,ある漫画家の日記より,one_shot_candidate 掲載1号 JUMP-1970-49〜JUMP-1970-49
+madb_only_other_candidate,,,M6ed4b3065a,あんたが大将,one_shot_candidate 掲載1号 JUMP-1977-30〜JUMP-1977-30
+madb_only_other_candidate,,,Ma8f10a9bce,あ・ぶ・な・い☆エンジェル,one_shot_candidate 掲載1号 JUMP-1987-51〜JUMP-1987-51
+madb_only_other_candidate,,,Me928df4ed3,いいかげんにしろ!!,one_shot_candidate 掲載1号 JUMP-1971-46〜JUMP-1971-46
+madb_only_other_candidate,,,M3ad423af00,いいよね!米澤先生,one_shot_candidate 掲載1号 JUMP-2014-22〜JUMP-2014-22
+madb_only_other_candidate,,,M0f7dc694f4,いいタマ一本!,one_shot_candidate 掲載1号 JUMP-1972-25〜JUMP-1972-25
+madb_only_other_candidate,,,Me3b1afe9b0,いじわるくん,unclassified 掲載3号 JUMP-1968-07〜JUMP-1968-11
+madb_only_other_candidate,,,M08030f66e0,いずみちゃんSOS,one_shot_candidate 掲載1号 JUMP-1979-17〜JUMP-1979-17
+madb_only_other_candidate,,,M23a636d747,いちごちゃん・ストロベリー,one_shot_candidate 掲載1号 JUMP-1996-40〜JUMP-1996-40
+madb_only_other_candidate,,,Mfa866fac95,いつき,one_shot_candidate 掲載1号 JUMP-2000-09〜JUMP-2000-09
+madb_only_other_candidate,,,Mbe97f5aea6,いのちの契約,one_shot_candidate 掲載1号 JUMP-1972-37〜JUMP-1972-37
+madb_only_other_candidate,,,M5b6f25487f,うそつき,one_shot_candidate 掲載1号 JUMP-1970-48〜JUMP-1970-48
+madb_only_other_candidate,,,Madda8c989a,うちの関取,unclassified 掲載3号 JUMP-1980-20〜JUMP-1980-42
+madb_only_other_candidate,,,Mce98fe1c5d,うちはサスケの写輪眼伝,special_or_project 掲載9号 JUMP-2014-43〜JUMP-2017-31
+madb_only_other_candidate,,,Ma4165c86d7,うるし,one_shot_candidate 掲載1号 JUMP-2014-02〜JUMP-2014-02
+madb_only_other_candidate,,,M482b13d7a0,うろおぼえウロボロス!,one_shot_candidate 掲載1号 JUMP-2008-06〜JUMP-2008-06
+madb_only_other_candidate,,,Med65966fee,えつ子と三郎,one_shot_candidate 掲載1号 JUMP-1978-19〜JUMP-1978-19
+madb_only_other_candidate,,,M10c36b6c82,おお!!JET,one_shot_candidate 掲載1号 JUMP-1970-33〜JUMP-1970-33
+madb_only_other_candidate,,,M094824911d,おお!!レーケツ君,one_shot_candidate 掲載1号 JUMP-1969-24〜JUMP-1969-24
+madb_only_other_candidate,,,M1d29350ea5,おおい雲!,one_shot_candidate 掲載1号 JUMP-1981-21〜JUMP-1981-21
+madb_only_other_candidate,,,M256cbaf84f,おしえて!ジャンプフェスタ2005!!,one_shot_candidate 掲載1号 JUMP-2005-02〜JUMP-2005-02
+madb_only_other_candidate,,,M3334f2af19,おしゃぶり右門捕物控,one_shot_candidate 掲載1号 JUMP-1979-26〜JUMP-1979-26
+madb_only_other_candidate,,,M33166bdbeb,おたまじゃくしのうた,one_shot_candidate 掲載1号 JUMP-1969-12〜JUMP-1969-12
+madb_only_other_candidate,,,Mf6ac138d06,おちこぼれクン,one_shot_candidate 掲載1号 JUMP-1978-17〜JUMP-1978-17
+madb_only_other_candidate,,,Md36aaca849,おったまげ村,one_shot_candidate 掲載1号 JUMP-1970-40〜JUMP-1970-40
+madb_only_other_candidate,,,M4567df1473,おっ母,one_shot_candidate 掲載1号 JUMP-1974-12〜JUMP-1974-12
+madb_only_other_candidate,,,M1d8ab45afb,おまえの敵はおまえだ!,one_shot_candidate 掲載1号 JUMP-1969-28〜JUMP-1969-28
+madb_only_other_candidate,,,M393e7777f8,おまけまんがマンガ家先ちゃん,one_shot_candidate 掲載1号 JUMP-1983-43〜JUMP-1983-43
+madb_only_other_candidate,,,M3669dfe25d,おやおや親父,one_shot_candidate 掲載1号 JUMP-1988-18〜JUMP-1988-18
+madb_only_other_candidate,,,M55654f7d94,おやじのゲンコツ,one_shot_candidate 掲載1号 JUMP-1996-16〜JUMP-1996-16
+madb_only_other_candidate,,,M72c3ac51ee,おらアスターだ!,one_shot_candidate 掲載1号 JUMP-1976-29〜JUMP-1976-29
+madb_only_other_candidate,,,M917617aebb,おれたちゃファミリー,one_shot_candidate 掲載1号 JUMP-1979-23〜JUMP-1979-23
+madb_only_other_candidate,,,M99439b32fe,おれとおれ,one_shot_candidate 掲載1号 JUMP-1968-11〜JUMP-1968-11
+madb_only_other_candidate,,,M8c59e4ce3a,おれとかあちゃん,one_shot_candidate 掲載1号 JUMP-1970-21〜JUMP-1970-21
+madb_only_other_candidate,,,Mbe19c92d99,おれのアルプス,one_shot_candidate 掲載1号 JUMP-1973-35〜JUMP-1973-35
+madb_only_other_candidate,,,M8933934253,おれはサエテル!,one_shot_candidate 掲載1号 JUMP-1981-15〜JUMP-1981-15
+madb_only_other_candidate,,,Mc8b3abfd74,おれはボタっ子,one_shot_candidate 掲載1号 JUMP-1971-41〜JUMP-1971-41
+madb_only_other_candidate,,,Ma6889ee26f,おれも男だ!,one_shot_candidate 掲載1号 JUMP-1975-47〜JUMP-1975-47
+madb_only_other_candidate,,,Mba2a6cb31f,おんぼろナイトくん,one_shot_candidate 掲載1号 JUMP-1975-52〜JUMP-1975-52
+madb_only_other_candidate,,,Me8ef09c3b5,おーい!一組,one_shot_candidate 掲載1号 JUMP-1968-02〜JUMP-1968-02
+madb_only_other_candidate,,,M9e623a23d3,お前んち、お化け屋敷,one_shot_candidate 掲載1号 JUMP-2011-05〜JUMP-2011-05
+madb_only_other_candidate,,,Mdf8f78730d,お城はどこへ!?,one_shot_candidate 掲載1号 JUMP-1977-33〜JUMP-1977-33
+madb_only_other_candidate,,,Meaa5195a8d,お母さんはスパイ,one_shot_candidate 掲載1号 JUMP-2012-36〜JUMP-2012-36
+madb_only_other_candidate,,,M8d8f227b70,お笑いまんが道,one_shot_candidate 掲載1号 JUMP-2005-07〜JUMP-2005-07
+madb_only_other_candidate,,,M4cd8b733ef,お題でカモ～ン,one_shot_candidate 掲載1号 JUMP-1994-47〜JUMP-1994-47
+madb_only_other_candidate,,,M652ba6ad34,かあちゃん,one_shot_candidate 掲載1号 JUMP-1973-41〜JUMP-1973-41
+madb_only_other_candidate,,,M230500c7b1,かぐや姫戦争,one_shot_candidate 掲載1号 JUMP-1976-32〜JUMP-1976-32
+madb_only_other_candidate,,,M6187922c09,かっこいいやつ,one_shot_candidate 掲載2号 JUMP-1969-01〜JUMP-1969-06
+madb_only_other_candidate,,,Mf4227e1be0,かっぺれ!ハナ風船,one_shot_candidate 掲載1号 JUMP-1981-10〜JUMP-1981-10
+madb_only_other_candidate,,,M4647144993,からじしぼたん,one_shot_candidate 掲載1号 JUMP-1971-09〜JUMP-1971-09
+madb_only_other_candidate,,,Mfe5b4b502a,かんとりいぼうい,one_shot_candidate 掲載1号 JUMP-1989-21〜JUMP-1989-21
+madb_only_other_candidate,,,M5e814bef1c,がんばれ!!1234郎,one_shot_candidate 掲載1号 JUMP-1970-21〜JUMP-1970-21
+madb_only_other_candidate,,,Md99eb369eb,きまってないのにキメマルくん,unclassified 掲載3号 JUMP-1979-20〜JUMP-1979-52
+madb_only_other_candidate,,,M69033df6da,きもだめし,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,M837ffdf1ee,きゃつら,one_shot_candidate 掲載1号 JUMP-1971-45〜JUMP-1971-45
+madb_only_other_candidate,,,Md95ed4786c,くらげ中二,unclassified 掲載6号 JUMP-2000-23〜JUMP-2001-16
+madb_only_other_candidate,,,M4bad967c5b,ぐれいとパンプキン,one_shot_candidate 掲載1号 JUMP-1980-52〜JUMP-1980-52
+madb_only_other_candidate,,,Mf1f2d4200a,けんか村の茂,one_shot_candidate 掲載1号 JUMP-1971-43〜JUMP-1971-43
+madb_only_other_candidate,,,M514c5d7653,こじろう,one_shot_candidate 掲載1号 JUMP-1971-10〜JUMP-1971-10
+madb_only_other_candidate,,,M1990309ae0,こたんころかむい,one_shot_candidate 掲載1号 JUMP-1998-08〜JUMP-1998-08
+madb_only_other_candidate,,,Mbfcac266d2,こちら葛飾区亀有公園前派出所 みんなのこち亀,one_shot_candidate 掲載1号 JUMP-2016-52〜JUMP-2016-52
+madb_only_other_candidate,,,M9474c720a8,こちら葛飾区亀有公園前派出所 みんなのこと亀×ぬらりひょんの孫,one_shot_candidate 掲載1号 JUMP-2016-51〜JUMP-2016-51
+madb_only_other_candidate,,,M418f03b920,こちら開盟学園生活支援部部室,one_shot_candidate 掲載1号 JUMP-2016-50〜JUMP-2016-50
+madb_only_other_candidate,,,Mb07186f79a,こっくり屋ぁい!,one_shot_candidate 掲載1号 JUMP-2013-12〜JUMP-2013-12
+madb_only_other_candidate,,,M5010749d49,こんな奴出てもいいじゃん!,one_shot_candidate 掲載1号 JUMP-1990-29〜JUMP-1990-29
+madb_only_other_candidate,,,M413c6d3668,こんにゃローラーゲーム,one_shot_candidate 掲載1号 JUMP-1968-09〜JUMP-1968-09
+madb_only_other_candidate,,,M1ad53fcd29,さくらの詩,one_shot_candidate 掲載1号 JUMP-1995-12〜JUMP-1995-12
+madb_only_other_candidate,,,Mfb9dca08cc,さくらん(仮),one_shot_candidate 掲載1号 JUMP-2013-18〜JUMP-2013-18
+madb_only_other_candidate,,,M4dfeafe67a,さすらいの一匹狼,one_shot_candidate 掲載1号 JUMP-1972-47〜JUMP-1972-47
+madb_only_other_candidate,,,Md39a37ae21,さすらいの山んば,one_shot_candidate 掲載1号 JUMP-1974-33〜JUMP-1974-33
+madb_only_other_candidate,,,Md448cd0345,さすらい剣士,one_shot_candidate 掲載1号 JUMP-2008-51〜JUMP-2008-51
+madb_only_other_candidate,,,Mea408f35a6,さとふ,unclassified 掲載4号 JUMP-1999-33〜JUMP-2000-17
+madb_only_other_candidate,,,M49a8266aa0,さとふ2001,unclassified 掲載4号 JUMP-2001-05〜JUMP-2001-44
+madb_only_other_candidate,,,Md12cf74ed7,さとふ2002,one_shot_candidate 掲載1号 JUMP-2002-24〜JUMP-2002-24
+madb_only_other_candidate,,,M82141ea458,さむいはなし,one_shot_candidate 掲載1号 JUMP-1998-29〜JUMP-1998-29
+madb_only_other_candidate,,,M800001ba24,さようなら,one_shot_candidate 掲載1号 JUMP-1975-17〜JUMP-1975-17
+madb_only_other_candidate,,,Mf141e7d58e,さよなら初恋さん,one_shot_candidate 掲載1号 JUMP-1972-48〜JUMP-1972-48
+madb_only_other_candidate,,,M477231d9c1,さよなら銀次郎,one_shot_candidate 掲載1号 JUMP-1981-19〜JUMP-1981-19
+madb_only_other_candidate,,,Me26913b89e,しゅるるるシュールマン,unclassified 掲載5号 JUMP-2002-17〜JUMP-2002-30
+madb_only_other_candidate,,,M8a544c93ef,しりこだま!,unclassified 掲載5号 JUMP-2015-04〜JUMP-2017-31
+madb_only_other_candidate,,,M7d6103d281,しろくろ,one_shot_candidate 掲載1号 JUMP-2003-17〜JUMP-2003-17
+madb_only_other_candidate,,,Mf7b65f5ced,じゃじゃ馬ミッチー,unclassified 掲載3号 JUMP-1975-23〜JUMP-1975-49
+madb_only_other_candidate,,,Me21bf34c4b,すいか割り日記,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,M07f99fd136,すきやき,one_shot_candidate 掲載1号 JUMP-1973-06〜JUMP-1973-06
+madb_only_other_candidate,,,M664e2fb64b,すっとび石松,one_shot_candidate 掲載1号 JUMP-1977-05〜JUMP-1977-05
+madb_only_other_candidate,,,Mbb12df42e3,すてきなサムライ,one_shot_candidate 掲載1号 JUMP-1968-02〜JUMP-1968-02
+madb_only_other_candidate,,,M2632ae920d,すでに真剣!,one_shot_candidate 掲載1号 JUMP-1998-49〜JUMP-1998-49
+madb_only_other_candidate,,,M4ca0d0546b,せんせい,one_shot_candidate 掲載1号 JUMP-1973-20〜JUMP-1973-20
+madb_only_other_candidate,,,M2416b18974,そこに泣いてるぼくがいいた,one_shot_candidate 掲載1号 JUMP-1969-07〜JUMP-1969-07
+madb_only_other_candidate,,,M602da48f9e,そして大地,one_shot_candidate 掲載1号 JUMP-1981-20〜JUMP-1981-20
+madb_only_other_candidate,,,M1ed2f029ee,それいけ!ゴン,one_shot_candidate 掲載1号 JUMP-1970-15〜JUMP-1970-15
+madb_only_other_candidate,,,M7d135c69e6,それからのパイレーツ,one_shot_candidate 掲載1号 JUMP-1981-15〜JUMP-1981-15
+madb_only_other_candidate,,,M9384b2a1ee,それが金次郎!,one_shot_candidate 掲載1号 JUMP-2001-10〜JUMP-2001-10
+madb_only_other_candidate,,,M8165963bc9,それゆけ!ＧＡＧキング,unclassified 掲載3号 JUMP-1990-28〜JUMP-1990-30
+madb_only_other_candidate,,,M09318a36da,それ行けダンジョン!チョコボ＆モーグリ,one_shot_candidate 掲載1号 JUMP-1998-18〜JUMP-1998-18
+madb_only_other_candidate,,,M75e0189f69,そーじの時間,one_shot_candidate 掲載1号 JUMP-2003-28〜JUMP-2003-28
+madb_only_other_candidate,,,M1b3a70f518,たいして良い思い出もできそうにない学校生活,unclassified 掲載2号 JUMP-2005-43〜JUMP-2005-46
+madb_only_other_candidate,,,M769eca8a98,たとえ火の中・・・,one_shot_candidate 掲載1号 JUMP-1990-25〜JUMP-1990-25
+madb_only_other_candidate,,,M8e2136dd1f,たばこの煙,one_shot_candidate 掲載1号 JUMP-1970-31〜JUMP-1970-31
+madb_only_other_candidate,,,M0bde1047f6,たびだち,one_shot_candidate 掲載1号 JUMP-1978-03〜JUMP-1978-03
+madb_only_other_candidate,,,Mddc23dae9f,たんぽぽの咲く道,one_shot_candidate 掲載1号 JUMP-1983-12〜JUMP-1983-12
+madb_only_other_candidate,,,Mde6290fcad,だかあぽ,one_shot_candidate 掲載1号 JUMP-1992-01〜JUMP-1992-01
+madb_only_other_candidate,,,M87735bb45c,だんでらいおん,one_shot_candidate 掲載1号 JUMP-2002-42〜JUMP-2002-42
+madb_only_other_candidate,,,M0c4bddf732,ちいさなマジシャン,one_shot_candidate 掲載1号 JUMP-1975-24〜JUMP-1975-24
+madb_only_other_candidate,,,Mdf9c495860,ちいさな命,one_shot_candidate 掲載1号 JUMP-1971-01〜JUMP-1971-01
+madb_only_other_candidate,,,M5e067e9b97,ちぎれ雲の詩,one_shot_candidate 掲載1号 JUMP-1974-41〜JUMP-1974-41
+madb_only_other_candidate,,,Mc65650b39d,ちんぎり,one_shot_candidate 掲載1号 JUMP-2017-21〜JUMP-2017-21
+madb_only_other_candidate,,,M3a0466e73d,つくしんぼう,one_shot_candidate 掲載1号 JUMP-1995-18〜JUMP-1995-18
+madb_only_other_candidate,,,M13fb9db9c3,つってつって,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,M922778e98f,つっぱらかって」つぼみ組,one_shot_candidate 掲載1号 JUMP-1982-22〜JUMP-1982-22
+madb_only_other_candidate,,,Mf6ee88a78e,つなげたいよ,one_shot_candidate 掲載1号 JUMP-2002-10〜JUMP-2002-10
+madb_only_other_candidate,,,M42ced3036b,つるぎ一刀両断!,one_shot_candidate 掲載1号 JUMP-1993-28〜JUMP-1993-28
+madb_only_other_candidate,,,Mc2fb7b6cfe,てとくち,one_shot_candidate 掲載1号 JUMP-2013-22〜JUMP-2013-22
+madb_only_other_candidate,,,Ma53eb52cff,でてきておく霊!守太郎くん,one_shot_candidate 掲載1号 JUMP-1990-39〜JUMP-1990-39
+madb_only_other_candidate,,,M1634006317,とうちゃん,one_shot_candidate 掲載1号 JUMP-1975-14〜JUMP-1975-14
+madb_only_other_candidate,,,M8fc2a64a6d,とうちゃんのかわいいおヨメさん,one_shot_candidate 掲載1号 JUMP-1972-52〜JUMP-1972-52
+madb_only_other_candidate,,,M0d8e6fffbb,とうちゃんのぶじ通過,one_shot_candidate 掲載1号 JUMP-1973-34〜JUMP-1973-34
+madb_only_other_candidate,,,Mbe5ff6d39e,とうちゃん先生,one_shot_candidate 掲載1号 JUMP-1976-02〜JUMP-1976-02
+madb_only_other_candidate,,,M8fa6f820ff,ときめきラブポーション,one_shot_candidate 掲載1号 JUMP-1997-24〜JUMP-1997-24
+madb_only_other_candidate,,,Mc120865e12,となりのマサミちゃん,one_shot_candidate 掲載1号 JUMP-2011-08〜JUMP-2011-08
+madb_only_other_candidate,,,Mbe9f12c23d,となりの金ちゃん,one_shot_candidate 掲載1号 JUMP-1978-12〜JUMP-1978-12
+madb_only_other_candidate,,,M6138b1f6f4,となりはだあれ!?,one_shot_candidate 掲載1号 JUMP-1975-22〜JUMP-1975-22
+madb_only_other_candidate,,,Mfa04cb341f,ともだち,unclassified 掲載2号 JUMP-1977-11〜JUMP-1980-09
+madb_only_other_candidate,,,M13113d8734,とらぶるラブ,one_shot_candidate 掲載1号 JUMP-1979-34〜JUMP-1979-34
+madb_only_other_candidate,,,M781cf77b69,とんかつDJアゲ太郎,unclassified 掲載3号 JUMP-2015-04〜JUMP-2016-05
+madb_only_other_candidate,,,M99a96b3e68,とんち発明大福くん,unclassified 掲載2号 JUMP-1999-27〜JUMP-1999-35
+madb_only_other_candidate,,,Mf1039878fb,とんとんとん丸,one_shot_candidate 掲載1号 JUMP-1981-25〜JUMP-1981-25
+madb_only_other_candidate,,,Mae44e2489a,どおでも一刀,unclassified 掲載3号 JUMP-1981-51〜JUMP-1981-53
+madb_only_other_candidate,,,Mf56b642ef3,どかたの大将,one_shot_candidate 掲載1号 JUMP-1970-37〜JUMP-1970-37
+madb_only_other_candidate,,,Mb6216aa0f6,どきゅめんたりぃ足！！,one_shot_candidate 掲載1号 JUMP-1970-36〜JUMP-1970-36
+madb_only_other_candidate,,,M46a693203f,どくろ大旋風,one_shot_candidate 掲載1号 JUMP-1972-39〜JUMP-1972-39
+madb_only_other_candidate,,,M125bc31592,どすこい鬼が島,one_shot_candidate 掲載1号 JUMP-1975-13〜JUMP-1975-13
+madb_only_other_candidate,,,M62ec4195ac,どぶナイン,one_shot_candidate 掲載1号 JUMP-1979-32〜JUMP-1979-32
+madb_only_other_candidate,,,Mef733da332,どろぼう源さん,one_shot_candidate 掲載1号 JUMP-1973-16〜JUMP-1973-16
+madb_only_other_candidate,,,Ma8dfba5193,どんとこい!ダンプ,one_shot_candidate 掲載1号 JUMP-1970-01〜JUMP-1970-01
+madb_only_other_candidate,,,M0082df78a5,なかよくあそぼう!,one_shot_candidate 掲載1号 JUMP-1973-15〜JUMP-1973-15
+madb_only_other_candidate,,,Mdf56b29377,なげきの剣士,one_shot_candidate 掲載1号 JUMP-1970-48〜JUMP-1970-48
+madb_only_other_candidate,,,M048fe41966,なつまん先生,unclassified 掲載2号 JUMP-1971-44〜JUMP-1972-12
+madb_only_other_candidate,,,Mb6a175637d,なるほど納得てんこもり!!おバカちん研究所,one_shot_candidate 掲載1号 JUMP-2002-41〜JUMP-2002-41
+madb_only_other_candidate,,,M4fee955c96,なんちゃってMYWAY,one_shot_candidate 掲載1号 JUMP-1983-08〜JUMP-1983-08
+madb_only_other_candidate,,,M13a03f9536,なんて古っ代!ファラオくん,special_or_project 掲載5号 JUMP-2014-45〜JUMP-2017-31
+madb_only_other_candidate,,,M4a5f24bfa0,にいちゃん,one_shot_candidate 掲載1号 JUMP-1974-11〜JUMP-1974-11
+madb_only_other_candidate,,,Mbd0eb7af90,にがい勝利,one_shot_candidate 掲載1号 JUMP-1968-08〜JUMP-1968-08
+madb_only_other_candidate,,,M8384046a87,のんすとっぷゴー!!ゴー!!,one_shot_candidate 掲載1号 JUMP-2001-33〜JUMP-2001-33
+madb_only_other_candidate,,,Mf59e2c661a,はいけいあかね先生さま,one_shot_candidate 掲載1号 JUMP-1969-21〜JUMP-1969-21
+madb_only_other_candidate,,,M450f3d4bfb,はくしょん大番長,one_shot_candidate 掲載1号 JUMP-1992-17〜JUMP-1992-17
+madb_only_other_candidate,,,M5dba17d600,はしやすめに猫田さん,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,Mbbaf76d729,はしれ!太郎,one_shot_candidate 掲載1号 JUMP-1971-33〜JUMP-1971-33
+madb_only_other_candidate,,,M871e749bee,はじめ,one_shot_candidate 掲載2号 JUMP-2003-05〜JUMP-2003-06
+madb_only_other_candidate,,,M21d345f9d8,はだしの教師,unclassified 掲載2号 JUMP-1999-06〜JUMP-2001-29
+madb_only_other_candidate,,,M9fc0ac24f0,はったり天国,unclassified 掲載3号 JUMP-1993-41〜JUMP-1993-43
+madb_only_other_candidate,,,M3d29231fbd,はばたけ!新大関魁傑物語,one_shot_candidate 掲載1号 JUMP-1975-19〜JUMP-1975-19
+madb_only_other_candidate,,,M04d1375810,はらへっ太,one_shot_candidate 掲載1号 JUMP-1973-42〜JUMP-1973-42
+madb_only_other_candidate,,,M8dd6c4c2e7,はらわた刑事チクロくん,unclassified 掲載2号 JUMP-1997-08〜JUMP-1997-12
+madb_only_other_candidate,,,M67285c3765,はるかなる朝,one_shot_candidate 掲載1号 JUMP-1975-34〜JUMP-1975-34
+madb_only_other_candidate,,,Mf33b4b0948,はるよ、こい!,one_shot_candidate 掲載2号 JUMP-2017-04〜JUMP-2017-06
+madb_only_other_candidate,,,M02d90c6bcf,ばかやろ!ゴン,one_shot_candidate 掲載1号 JUMP-1976-09〜JUMP-1976-09
+madb_only_other_candidate,,,M5b1be652df,ばんからさんが通る,one_shot_candidate 掲載1号 JUMP-2010-46〜JUMP-2010-46
+madb_only_other_candidate,,,Mb8d3a98bf8,ぱぴぷぺポン子ちゃん,one_shot_candidate 掲載1号 JUMP-1978-26〜JUMP-1978-26
+madb_only_other_candidate,,,M4c9bf05463,ぱられるクロス,one_shot_candidate 掲載1号 JUMP-1990-24〜JUMP-1990-24
+madb_only_other_candidate,,,M7818e17e05,ひとりぼっちの風小僧,one_shot_candidate 掲載1号 JUMP-1992-08〜JUMP-1992-08
+madb_only_other_candidate,,,M5317d22503,ひみつはらプレアデス -はつ恋-,one_shot_candidate 掲載1号 JUMP-2012-34〜JUMP-2012-34
+madb_only_other_candidate,,,M1a0f7b84e9,ひらけ!モンモン-聖なるおさるの伝説-,one_shot_candidate 掲載1号 JUMP-1991-42〜JUMP-1991-42
+madb_only_other_candidate,,,M8474039190,びくびくニャンコ 男一匹ニャン次郎,one_shot_candidate 掲載1号 JUMP-1978-17〜JUMP-1978-17
+madb_only_other_candidate,,,M236cb20a3e,びっくり太郎,one_shot_candidate 掲載1号 JUMP-1968-02〜JUMP-1968-02
+madb_only_other_candidate,,,M46bb455264,ふぞろいの分身たち,one_shot_candidate 掲載1号 JUMP-2016-28〜JUMP-2016-28
+madb_only_other_candidate,,,Mdcaaaf0347,ふたごのチンパンジー神戸王子動物園・亀井一成飼育録,one_shot_candidate 掲載1号 JUMP-1973-18〜JUMP-1973-18
+madb_only_other_candidate,,,M7e0c891aa8,ふたごバンザイ,one_shot_candidate 掲載1号 JUMP-1974-35〜JUMP-1974-35
+madb_only_other_candidate,,,M38a4c6079c,ふたりのTARO,one_shot_candidate 掲載1号 JUMP-1969-23〜JUMP-1969-23
+madb_only_other_candidate,,,M4d1687d23d,ふたりの世界,one_shot_candidate 掲載1号 JUMP-1972-41〜JUMP-1972-41
+madb_only_other_candidate,,,M29648c9b3b,ふたりぼっち,one_shot_candidate 掲載1号 JUMP-1975-18〜JUMP-1975-18
+madb_only_other_candidate,,,Mca44c87c5e,ふりむいて❤ギャル,one_shot_candidate 掲載1号 JUMP-1981-19〜JUMP-1981-19
+madb_only_other_candidate,,,Mb40a56f963,ふるさとさん,one_shot_candidate 掲載1号 JUMP-2005-17〜JUMP-2005-17
+madb_only_other_candidate,,,M5690ce8208,ふわふら,one_shot_candidate 掲載1号 JUMP-1994-34〜JUMP-1994-34
+madb_only_other_candidate,,,Md8425a2d3d,ぶぎ❤うぎアリゲーター,unclassified 掲載2号 JUMP-1983-09〜JUMP-1983-20
+madb_only_other_candidate,,,Mb9a0e890b2,ぶち丸アウトロー,one_shot_candidate 掲載1号 JUMP-1980-45〜JUMP-1980-45
+madb_only_other_candidate,,,Mdcad41fdaa,ぶっちぎりヨコハマ,one_shot_candidate 掲載1号 JUMP-1981-22〜JUMP-1981-22
+madb_only_other_candidate,,,M65b80b112c,ぶらんにゅー SCHOOL DAY,one_shot_candidate 掲載1号 JUMP-2013-21〜JUMP-2013-21
+madb_only_other_candidate,,,M696d9a900f,ぷーやん,one_shot_candidate 掲載1号 JUMP-2003-52〜JUMP-2003-52
+madb_only_other_candidate,,,M80f308236d,ぼくのとうちゃん,one_shot_candidate 掲載1号 JUMP-1971-32〜JUMP-1971-32
+madb_only_other_candidate,,,Mc16aa88154,ぼくのネエタン,unclassified 掲載2号 JUMP-1974-34〜JUMP-1975-16
+madb_only_other_candidate,,,M50422f3508,ぼくの動物園日記 飼育ひとすじ・西山登志雄半生記,unclassified 掲載4号 JUMP-1973-27〜JUMP-1974-53
+madb_only_other_candidate,,,M01ece80958,ぼくの弟は怪人,one_shot_candidate 掲載1号 JUMP-1976-01〜JUMP-1976-01
+madb_only_other_candidate,,,M2204ca6af0,ぼくはチャンピイ,one_shot_candidate 掲載1号 JUMP-1974-13〜JUMP-1974-13
+madb_only_other_candidate,,,M34fe5959a5,ぼくは天使,one_shot_candidate 掲載1号 JUMP-1982-16〜JUMP-1982-16
+madb_only_other_candidate,,,M5db782e2c8,まかせろ君,one_shot_candidate 掲載1号 JUMP-1983-01〜JUMP-1983-01
+madb_only_other_candidate,,,M6c51dd7d99,まげちょん,one_shot_candidate 掲載1号 JUMP-2002-03〜JUMP-2002-03
+madb_only_other_candidate,,,Mc821ae8cec,まごころリレー,one_shot_candidate 掲載1号 JUMP-1979-52〜JUMP-1979-52
+madb_only_other_candidate,,,M61d9950130,まじかる☆りあねーちゃん,one_shot_candidate 掲載1号 JUMP-1989-49〜JUMP-1989-49
+madb_only_other_candidate,,,M23c0437185,まぶたの三度笠,one_shot_candidate 掲載1号 JUMP-1970-10〜JUMP-1970-10
+madb_only_other_candidate,,,M53a35d9c1d,まるまった亀,one_shot_candidate 掲載1号 JUMP-1993-02〜JUMP-1993-02
+madb_only_other_candidate,,,M659ba5773b,まんがコント55号,one_shot_candidate 掲載2号 JUMP-1969-20〜JUMP-1969-21
+madb_only_other_candidate,,,M3ae4947186,まんが天使,one_shot_candidate 掲載1号 JUMP-1969-02〜JUMP-1969-02
+madb_only_other_candidate,,,Mb043f106ab,みかんくん,one_shot_candidate 掲載1号 JUMP-2015-18〜JUMP-2015-18
+madb_only_other_candidate,,,M3ff2042b64,みんなで暮らせばいいじゃない,one_shot_candidate 掲載1号 JUMP-2003-18〜JUMP-2003-18
+madb_only_other_candidate,,,M9f5b63fafe,みんなのこち亀×べるぜバブ,one_shot_candidate 掲載1号 JUMP-2016-46〜JUMP-2016-46
+madb_only_other_candidate,,,M6541fa160e,みんなのこち亀×ニセコイ,one_shot_candidate 掲載1号 JUMP-2016-49〜JUMP-2016-49
+madb_only_other_candidate,,,M587fbbc75f,みんなのこち亀×仲間りょう,one_shot_candidate 掲載1号 JUMP-2016-48〜JUMP-2016-48
+madb_only_other_candidate,,,M122aec27bf,むこうみず君,one_shot_candidate 掲載1号 JUMP-2013-11〜JUMP-2013-11
+madb_only_other_candidate,,,M64be872ff3,めかばわーるど,one_shot_candidate 掲載1号 JUMP-1972-42〜JUMP-1972-42
+madb_only_other_candidate,,,M5c7e70a31e,めんどうみたよ!,one_shot_candidate 掲載1号 JUMP-1970-07〜JUMP-1970-07
+madb_only_other_candidate,,,M4c493d3fbd,もうすぐ文化祭,one_shot_candidate 掲載1号 JUMP-2001-42〜JUMP-2001-42
+madb_only_other_candidate,,,Mcf96252e07,もえる天竜城,one_shot_candidate 掲載1号 JUMP-1968-10〜JUMP-1968-10
+madb_only_other_candidate,,,Mab6d3478fa,もしも斉木楠雄が「食戟のソーマ」の世界に行ったら…!?,one_shot_candidate 掲載1号 JUMP-2014-22〜JUMP-2014-22
+madb_only_other_candidate,,,M940267cf98,もしも磯兵衛が、「こち亀」世界に行ったら…!?,one_shot_candidate 掲載1号 JUMP-2014-22〜JUMP-2014-22
+madb_only_other_candidate,,,Mae244781e9,もしジャンプの編集長がドラッカーの『マネジメント』を読んだら,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,M0723d782f9,もし超神田寿司にソーマ1話のあの人がやってきたら,one_shot_candidate 掲載1号 JUMP-2016-44〜JUMP-2016-44
+madb_only_other_candidate,,,M9f0171c422,もじもじくん,unclassified 掲載2号 JUMP-1976-50〜JUMP-1977-32
+madb_only_other_candidate,,,Md291b2c72e,もったり純平,one_shot_candidate 掲載1号 JUMP-1989-48〜JUMP-1989-48
+madb_only_other_candidate,,,M136f4fb60b,もてもて一家,one_shot_candidate 掲載1号 JUMP-1969-12〜JUMP-1969-12
+madb_only_other_candidate,,,Me9ca9315bd,もて塾へ行こう!!,one_shot_candidate 掲載1号 JUMP-2002-44〜JUMP-2002-44
+madb_only_other_candidate,,,Me39c013c96,もて塾恋愛相談,one_shot_candidate 掲載1号 JUMP-2002-34〜JUMP-2002-34
+madb_only_other_candidate,,,Me5aa2e27b2,もめるひと,one_shot_candidate 掲載1号 JUMP-2015-02〜JUMP-2015-02
+madb_only_other_candidate,,,Mca31d0d224,やってきたズル長,one_shot_candidate 掲載2号 JUMP-1969-08〜JUMP-1969-10
+madb_only_other_candidate,,,Mc6d626ba0e,やばい!!,one_shot_candidate 掲載1号 JUMP-1992-07〜JUMP-1992-07
+madb_only_other_candidate,,,M577abb37f8,やめられないとまらない,one_shot_candidate 掲載1号 JUMP-1973-38〜JUMP-1973-38
+madb_only_other_candidate,,,M6934e35206,ゆるキャラ伝説 くまモンじゃないヤツ物語,one_shot_candidate 掲載1号 JUMP-2014-22〜JUMP-2014-22
+madb_only_other_candidate,,,M2be9799c33,よい子,one_shot_candidate 掲載1号 JUMP-1971-49〜JUMP-1971-49
+madb_only_other_candidate,,,M8d07c051ad,よくふか頭巾,one_shot_candidate 掲載1号 JUMP-1971-28〜JUMP-1971-28
+madb_only_other_candidate,,,Mb070b2e043,よしっ!!,one_shot_candidate 掲載1号 JUMP-2004-52〜JUMP-2004-52
+madb_only_other_candidate,,,Maa7d8d1d9d,よた者,one_shot_candidate 掲載1号 JUMP-1972-15〜JUMP-1972-15
+madb_only_serialization_candidate,,,M7e3a920ea4,よろしくメカドックPART2,serialization_candidate 掲載25号 JUMP-1984-39〜JUMP-1985-13
+madb_only_other_candidate,,,M8189879f62,るろうに,one_shot_candidate 掲載1号 JUMP-1993-21〜JUMP-1993-21
+madb_only_other_candidate,,,Mf78ae7a109,れすらマン,one_shot_candidate 掲載1号 JUMP-1971-27〜JUMP-1971-27
+madb_only_other_candidate,,,Mf4f4a80ab5,れっつ!ハイキュー!?,unclassified 掲載2号 JUMP-2014-43〜JUMP-2015-27
+madb_only_other_candidate,,,Mc1e8d6652c,れふと,one_shot_candidate 掲載1号 JUMP-1980-15〜JUMP-1980-15
+madb_only_other_candidate,,,M10fd5ae797,わが命をみつめて,one_shot_candidate 掲載1号 JUMP-1973-21〜JUMP-1973-21
+madb_only_other_candidate,,,M0d8b0d6be2,わが青春のハーロック,one_shot_candidate 掲載1号 JUMP-1980-10〜JUMP-1980-10
+madb_only_other_candidate,,,M30c6e5d34c,わたしの超理想ボーイフレンド,one_shot_candidate 掲載1号 JUMP-2017-25〜JUMP-2017-25
+madb_only_other_candidate,,,Md7a74723b2,わらいは天国,one_shot_candidate 掲載1号 JUMP-1970-19〜JUMP-1970-19
+madb_only_other_candidate,,,M1e6f52c803,われらスペパト5/8,one_shot_candidate 掲載1号 JUMP-1980-13〜JUMP-1980-13
+madb_only_other_candidate,,,M92c506187a,わんぴぃすふぃるむごぉるど,one_shot_candidate 掲載1号 JUMP-2016-36〜JUMP-2016-36
+madb_only_other_candidate,,,M5675110037,アイラブユー太,one_shot_candidate 掲載1号 JUMP-1969-22〜JUMP-1969-22
+madb_only_other_candidate,,,M0bb09193f9,アキビン戦争,one_shot_candidate 掲載1号 JUMP-1975-48〜JUMP-1975-48
+madb_only_other_candidate,,,M67151ef1d5,アクション子役キヌガサ君危機一髪!!,one_shot_candidate 掲載1号 JUMP-1998-51〜JUMP-1998-51
+madb_only_other_candidate,,,M86737815b0,アクマくん,one_shot_candidate 掲載1号 JUMP-1968-07〜JUMP-1968-07
+madb_only_other_candidate,,,M99d6789638,アケバン,one_shot_candidate 掲載1号 JUMP-1976-46〜JUMP-1976-46
+madb_only_other_candidate,,,M66695018db,アシュラ,one_shot_candidate 掲載1号 JUMP-1981-26〜JUMP-1981-26
+madb_only_other_candidate,,,M651a970c52,アジトにて,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,M0dd6adf44b,アタッ★ク❤ラブ,one_shot_candidate 掲載1号 JUMP-1975-25〜JUMP-1975-25
+madb_only_other_candidate,,,M5c286d8993,アタックV,unclassified 掲載3号 JUMP-1968-02〜JUMP-1968-08
+madb_only_other_candidate,,,M87342efebf,アナノムジナ,one_shot_candidate 掲載1号 JUMP-2013-37〜JUMP-2013-37
+madb_only_other_candidate,,,M69e04cce0b,アニマルランド,one_shot_candidate 掲載1号 JUMP-1977-14〜JUMP-1977-14
+madb_only_other_candidate,,,M0e54407938,アニ基地 ジャンプアニメ情報基地,unclassified 掲載9号 JUMP-2007-03〜JUMP-2016-42
+madb_only_other_candidate,,,M6f84b56216,アヌ中,one_shot_candidate 掲載1号 JUMP-2014-30〜JUMP-2014-30
+madb_only_other_candidate,,,M92ed9b9480,アパッチ野郎,one_shot_candidate 掲載2号 JUMP-1968-06〜JUMP-1968-07
+madb_only_other_candidate,,,M1d7bf96e62,アビイ・ロード,one_shot_candidate 掲載1号 JUMP-1981-12〜JUMP-1981-12
+madb_only_other_candidate,,,M7f70a4d134,アポロのソラ,one_shot_candidate 掲載1号 JUMP-2006-30〜JUMP-2006-30
+madb_only_other_candidate,,,M603fe365e9,アラシと鉄と三本指,one_shot_candidate 掲載1号 JUMP-1968-04〜JUMP-1968-04
+madb_only_other_candidate,,,Mf1beb11826,アラタのツクモガミ,one_shot_candidate 掲載1号 JUMP-2010-17〜JUMP-2010-17
+madb_only_other_candidate,,,Ma6be9bf688,アルバイターキンタロウ,one_shot_candidate 掲載1号 JUMP-2008-39〜JUMP-2008-39
+madb_only_other_candidate,,,M6c12e00c11,アルベリーとアワレな悪魔憑き,one_shot_candidate 掲載1号 JUMP-2013-08〜JUMP-2013-08
+madb_only_other_candidate,,,Mc7f0564b70,イケてる便器,one_shot_candidate 掲載1号 JUMP-2006-09〜JUMP-2006-09
+madb_only_other_candidate,,,M6794271405,イケてる戦隊ごきげんジャー,unclassified 掲載2号 JUMP-2001-45〜JUMP-2002-36
+madb_only_other_candidate,,,M2b9f6aea86,イライラ一家,one_shot_candidate 掲載1号 JUMP-1969-15〜JUMP-1969-15
+madb_only_other_candidate,,,M597a03bf07,イレブン,one_shot_candidate 掲載1号 JUMP-1977-04〜JUMP-1977-04
+madb_only_other_candidate,,,Mbd57607763,ウィリアムス,one_shot_candidate 掲載1号 JUMP-2007-49〜JUMP-2007-49
+madb_only_other_candidate,,,Mc386e8311e,ウェルカム!猫の木坂!,one_shot_candidate 掲載1号 JUMP-2013-51〜JUMP-2013-51
+madb_only_other_candidate,,,M29fa7599b3,ウサギとカメとストライク,one_shot_candidate 掲載1号 JUMP-2005-36〜JUMP-2005-36
+madb_only_other_candidate,,,Ma7a7d05a4d,ウジャバランド,one_shot_candidate 掲載1号 JUMP-1976-19〜JUMP-1976-19
+madb_only_other_candidate,,,Mdb98d66fe7,ウスラセブン,one_shot_candidate 掲載1号 JUMP-1968-05〜JUMP-1968-05
+madb_only_other_candidate,,,M6f35c2c9a6,ウツボカズラ,one_shot_candidate 掲載1号 JUMP-1980-21〜JUMP-1980-21
+madb_only_other_candidate,,,M7a56c64a13,ウラシマ,one_shot_candidate 掲載1号 JUMP-1977-01〜JUMP-1977-01
+madb_only_other_candidate,,,M1f990ece04,ウルトラジャンプエッグのしずこちゃんとテラちゃん,unclassified 掲載5号 JUMP-2008-28〜JUMP-2008-51
+madb_only_other_candidate,,,M6699f2cab9,ウンコール・ワット,one_shot_candidate 掲載1号 JUMP-1974-20〜JUMP-1974-20
+madb_only_other_candidate,,,M69cf3feb36,エキゾチカ,one_shot_candidate 掲載1号 JUMP-2003-40〜JUMP-2003-40
+madb_only_other_candidate,,,Mf9d6982bc7,エゴの代償,one_shot_candidate 掲載1号 JUMP-2000-25〜JUMP-2000-25
+madb_only_other_candidate,,,M5a63e03b26,エッグマン,one_shot_candidate 掲載1号 JUMP-1992-05〜JUMP-1992-05
+madb_only_other_candidate,,,M18ed3d30c6,エト,one_shot_candidate 掲載1号 JUMP-1998-06〜JUMP-1998-06
+madb_only_other_candidate,,,Mbe5b56ae28,エブリタイム子育て,one_shot_candidate 掲載1号 JUMP-2015-04〜JUMP-2015-04
+madb_only_other_candidate,,,M157ac6a6ee,エルドライブ[elDLIVE],special_or_project 掲載2号 JUMP-2015-10〜JUMP-2016-05
+madb_only_other_candidate,,,Md12d7aa44d,エースの8ちゃん,unclassified 掲載5号 JUMP-1969-22〜JUMP-1971-46
+madb_only_other_candidate,,,Mcdbb7c04a4,オオエ丼,one_shot_candidate 掲載1号 JUMP-2006-13〜JUMP-2006-13
+madb_only_other_candidate,,,M309e555569,オトコ一匹女学園,one_shot_candidate 掲載1号 JUMP-1971-46〜JUMP-1971-46
+madb_only_other_candidate,,,Mc3a9673c1d,オニゴロキ,one_shot_candidate 掲載1号 JUMP-2015-10〜JUMP-2015-10
+madb_only_other_candidate,,,M11b20a7304,オフサイドを教えて,one_shot_candidate 掲載1号 JUMP-2015-03〜JUMP-2015-03
+madb_only_other_candidate,,,M2964a2c5ec,オヤジの縁談,one_shot_candidate 掲載1号 JUMP-1973-51〜JUMP-1973-51
+madb_only_other_candidate,,,Me1a5b76ecb,オレがゴリラでゴリラがオレで,one_shot_candidate 掲載1号 JUMP-2004-29〜JUMP-2004-29
+madb_only_other_candidate,,,M37524e8bf4,オレたちのバカ殿,one_shot_candidate 掲載1号 JUMP-2005-07〜JUMP-2005-07
+madb_only_other_candidate,,,M875edb24fc,オレンジハウスA面,one_shot_candidate 掲載1号 JUMP-1982-21〜JUMP-1982-21
+madb_only_other_candidate,,,Mb3fec389e7,オレンジハウスB面,one_shot_candidate 掲載1号 JUMP-1982-24〜JUMP-1982-24
+madb_only_other_candidate,,,M0ca865a951,オンオフ,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,Mf37edd9ba1,オー・マイブラザー,one_shot_candidate 掲載1号 JUMP-1971-17〜JUMP-1971-17
+madb_only_other_candidate,,,Mc71748ec0a,カエルマン,one_shot_candidate 掲載1号 JUMP-1994-25〜JUMP-1994-25
+madb_only_other_candidate,,,Ma4e2b9de14,カスタムカーをねらえ!,one_shot_candidate 掲載1号 JUMP-1970-01〜JUMP-1970-01
+madb_only_other_candidate,,,M89acfdeeb1,カズ!,one_shot_candidate 掲載1号 JUMP-1987-48〜JUMP-1987-48
+madb_only_other_candidate,,,Mf986d31b86,カッコカワイイ宣言!,one_shot_candidate 掲載1号 JUMP-2011-05〜JUMP-2011-05
+madb_only_other_candidate,,,Ma4f6bcce7e,カッパがでてきた日,one_shot_candidate 掲載1号 JUMP-1976-14〜JUMP-1976-14
+madb_only_other_candidate,,,Ma7edf25660,カバゴンのアタック教室,one_shot_candidate 掲載1号 JUMP-1971-42〜JUMP-1971-42
+madb_only_other_candidate,,,Mab7eabcb95,カブ吉と僕の夏休み,one_shot_candidate 掲載1号 JUMP-1998-29〜JUMP-1998-29
+madb_only_other_candidate,,,Md1576329ba,カミドリ,one_shot_candidate 掲載1号 JUMP-2014-24〜JUMP-2014-24
+madb_only_other_candidate,,,Md601a6463b,カラクリ,one_shot_candidate 掲載1号 JUMP-1998-04〜JUMP-1998-04
+madb_only_other_candidate,,,M7c9f901388,カラダ探し,special_or_project 掲載2号 JUMP-2015-11〜JUMP-2016-05
+madb_only_other_candidate,,,M4473848c88,カリキュラろぼちゃード・キーン,one_shot_candidate 掲載1号 JUMP-1978-05〜JUMP-1978-05
+madb_only_other_candidate,,,Mcaf2abc07c,カンフー用心棒,one_shot_candidate 掲載1号 JUMP-1976-47〜JUMP-1976-47
+madb_only_other_candidate,,,M208667d8dd,カーボネーター,one_shot_candidate 掲載1号 JUMP-2015-41〜JUMP-2015-41
+madb_only_other_candidate,,,M30aaee04d5,カー吉の変自動車,one_shot_candidate 掲載1号 JUMP-1969-19〜JUMP-1969-19
+madb_only_other_candidate,,,Mdb572a9f62,ガキすて山,one_shot_candidate 掲載1号 JUMP-1972-03〜JUMP-1972-03
+madb_only_other_candidate,,,Md997c93675,ガキゲバ,one_shot_candidate 掲載1号 JUMP-1970-50〜JUMP-1970-50
+madb_only_other_candidate,,,M8ea40833f4,ガキトピア,one_shot_candidate 掲載1号 JUMP-1975-20〜JUMP-1975-20
+madb_only_other_candidate,,,M4e4f18664c,ガッツだ乱平,unclassified 掲載2号 JUMP-1977-18〜JUMP-1977-44
+madb_only_other_candidate,,,M78ebc59223,ガッツ大和,one_shot_candidate 掲載1号 JUMP-1977-51〜JUMP-1977-51
+madb_only_other_candidate,,,M76e7928dd1,ガミ先生,one_shot_candidate 掲載1号 JUMP-1974-32〜JUMP-1974-32
+madb_only_other_candidate,,,Mc61077f571,ガラガラウマウマ,one_shot_candidate 掲載1号 JUMP-1972-27〜JUMP-1972-27
+madb_only_other_candidate,,,M1371dddbb0,ガリバーくん,one_shot_candidate 掲載1号 JUMP-1975-17〜JUMP-1975-17
+madb_only_other_candidate,,,M59b3e124b0,ガントレット,one_shot_candidate 掲載1号 JUMP-1997-47〜JUMP-1997-47
+madb_only_other_candidate,,,M678a84d4ab,ガ太郎くん,one_shot_candidate 掲載1号 JUMP-1972-16〜JUMP-1972-16
+madb_only_other_candidate,,,M2685a29f94,キセキの待ったなし対決!!,one_shot_candidate 掲載1号 JUMP-2015-50〜JUMP-2015-50
+madb_only_other_candidate,,,M5d20fe67ff,キノコ島の奇跡,one_shot_candidate 掲載1号 JUMP-2005-02〜JUMP-2005-02
+madb_only_serialization_candidate,,,Mb277514b2b,キャッツ・アイ CATS・EYE,serialization_candidate 掲載156号 JUMP-1981-40〜JUMP-1985-06
+madb_only_other_candidate,,,M68c985a661,キャディーガール瞬,one_shot_candidate 掲載1号 JUMP-2005-47〜JUMP-2005-47
+madb_only_other_candidate,,,M68604987b3,キャプテン,one_shot_candidate 掲載1号 JUMP-2003-21〜JUMP-2003-21
+madb_only_other_candidate,,,Mdb75b89b8a,キャプテンはだれだ!?,one_shot_candidate 掲載1号 JUMP-1973-23〜JUMP-1973-23
+madb_only_other_candidate,,,M14acc02759,キャプテンスペース,one_shot_candidate 掲載1号 JUMP-1980-35〜JUMP-1980-35
+duplicate_or_series_merge_candidate,,,Mc76bcc8da5,キャプテン翼,MADB 候補1件に Wikipedia 行が複数: p211:キャプテン翼 / p340:エース! / p458:-蹴球伝-フィールドの狼 FW陣!
+madb_only_serialization_candidate,,,Me6e362d43b,キャプテン翼＜ワールドユース編＞序ー葵の章ー,serialization_candidate 掲載5号 JUMP-1994-18〜JUMP-1994-23
+madb_only_other_candidate,,,M40cfacccc9,キャー番長,one_shot_candidate 掲載1号 JUMP-1976-30〜JUMP-1976-30
+madb_only_other_candidate,,,M6bc0a1e2db,キングダム,one_shot_candidate 掲載1号 JUMP-2013-24〜JUMP-2013-24
+madb_only_other_candidate,,,M588bb6efc4,ギャグキャラクターの作り方講座,one_shot_candidate 掲載1号 JUMP-1990-30〜JUMP-1990-30
+madb_only_other_candidate,,,Mfb6784e15a,ギャグマンガ日和,unclassified 掲載9号 JUMP-2005-28〜JUMP-2014-22
+madb_only_other_candidate,,,M437bb703ad,ギャングエイジ,one_shot_candidate 掲載1号 JUMP-1997-29〜JUMP-1997-29
+madb_only_other_candidate,,,M2d730dd139,ギャンブルキッド,one_shot_candidate 掲載1号 JUMP-1976-24〜JUMP-1976-24
+madb_only_other_candidate,,,M0e85a73178,クソッタレだぜェ!!,one_shot_candidate 掲載1号 JUMP-1987-52〜JUMP-1987-52
+madb_only_other_candidate,,,Mfb623e2c3b,クソロボ,one_shot_candidate 掲載1号 JUMP-2008-52〜JUMP-2008-52
+madb_only_other_candidate,,,Mc754dfa808,クラッシュヒーロー CRASH HERO,one_shot_candidate 掲載1号 JUMP-1982-43〜JUMP-1982-43
+madb_only_other_candidate,,,Mc4ef3fd733,クラマの閃,one_shot_candidate 掲載1号 JUMP-2015-37〜JUMP-2015-37
+madb_only_other_candidate,,,M95b1e6e9c4,クリスマスプレゼント,one_shot_candidate 掲載1号 JUMP-1993-03〜JUMP-1993-03
+madb_only_other_candidate,,,M84024f4703,クリメイターズ,one_shot_candidate 掲載1号 JUMP-2016-03〜JUMP-2016-03
+madb_only_other_candidate,,,Mfdd079b47a,クリーチャーズ,one_shot_candidate 掲載1号 JUMP-1997-43〜JUMP-1997-43
+madb_only_other_candidate,,,M5da5d930d9,クレイジーガードマン,one_shot_candidate 掲載1号 JUMP-1969-03〜JUMP-1969-03
+madb_only_other_candidate,,,Ma1d34fd742,クレイジードクター,one_shot_candidate 掲載1号 JUMP-1968-08〜JUMP-1968-08
+madb_only_other_candidate,,,M0d112248e2,クレイジー・ハリー,unclassified 掲載2号 JUMP-1980-19〜JUMP-1980-33
+madb_only_other_candidate,,,M93adce8f53,クレージーレース ぼくの弟は怪人,one_shot_candidate 掲載1号 JUMP-1976-27〜JUMP-1976-27
+madb_only_other_candidate,,,M098e543d1d,クロノマンション,one_shot_candidate 掲載1号 JUMP-2010-36〜JUMP-2010-36
+madb_only_other_candidate,,,Mc577f767be,クロモリクライム,one_shot_candidate 掲載1号 JUMP-2017-19〜JUMP-2017-19
+madb_only_other_candidate,,,M95990ecfc7,グッドボール,one_shot_candidate 掲載1号 JUMP-2001-27〜JUMP-2001-27
+madb_only_other_candidate,,,Mbb81064df0,グルメ319.5 海の八王!!,one_shot_candidate 掲載1号 JUMP-2015-20〜JUMP-2015-20
+madb_only_other_candidate,,,M1200763dab,グルメ学園トリコ,one_shot_candidate 掲載1号 JUMP-2010-50〜JUMP-2010-50
+madb_only_other_candidate,,,M0cae6cc2fb,グレイトパンプキン,one_shot_candidate 掲載1号 JUMP-1981-15〜JUMP-1981-15
+madb_only_other_candidate,,,M726933c577,グレ桃太郎,one_shot_candidate 掲載1号 JUMP-2004-10〜JUMP-2004-10
+madb_only_other_candidate,,,Mb56daa0345,ケイゴとタダノブ,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,Mce5dfbb8a7,ケルベロスッ,one_shot_candidate 掲載1号 JUMP-2011-45〜JUMP-2011-45
+madb_only_other_candidate,,,M8af88d6022,ケンカ殺法,one_shot_candidate 掲載1号 JUMP-1970-09〜JUMP-1970-09
+madb_only_other_candidate,,,M44e6fc3960,コウモリくん,one_shot_candidate 掲載1号 JUMP-1975-23〜JUMP-1975-23
+madb_only_other_candidate,,,M46a598da08,コックリとうさん,one_shot_candidate 掲載1号 JUMP-1969-10〜JUMP-1969-10
+madb_only_other_candidate,,,Mc55a755678,コマブリ,one_shot_candidate 掲載1号 JUMP-2011-51〜JUMP-2011-51
+madb_only_other_candidate,,,M7f258b6fe9,コレク太の変コレクション,one_shot_candidate 掲載1号 JUMP-1969-15〜JUMP-1969-15
+madb_only_other_candidate,,,Mb6682b81a7,コンチク笑!!!,one_shot_candidate 掲載1号 JUMP-1998-45〜JUMP-1998-45
+madb_only_other_candidate,,,M8e094a12cd,コンバットドール,one_shot_candidate 掲載1号 JUMP-1984-17〜JUMP-1984-17
+madb_only_other_candidate,,,Mbf1146c8c4,コンビニへ行こう,one_shot_candidate 掲載1号 JUMP-1992-05〜JUMP-1992-05
+madb_only_other_candidate,,,M6eefcf5903,コン・ロボ,one_shot_candidate 掲載1号 JUMP-2001-41〜JUMP-2001-41
+madb_only_other_candidate,,,M76b295322d,ゴブリンナイト,one_shot_candidate 掲載1号 JUMP-2012-35〜JUMP-2012-35
+madb_only_other_candidate,,,M60a00a0f26,ゴリラの大将,one_shot_candidate 掲載1号 JUMP-1976-18〜JUMP-1976-18
+madb_only_other_candidate,,,M792117a151,ゴーイングマイウェイ進,one_shot_candidate 掲載1号 JUMP-2004-42〜JUMP-2004-42
+madb_only_other_candidate,,,M44bdf93259,ゴールデンシュート鳥越,one_shot_candidate 掲載1号 JUMP-2003-26〜JUMP-2003-26
+madb_only_other_candidate,,,M32c48330aa,サイボーグシティ,one_shot_candidate 掲載1号 JUMP-1969-24〜JUMP-1969-24
+madb_only_other_candidate,,,Mb6ea1c4291,サオちゃん,one_shot_candidate 掲載1号 JUMP-1982-12〜JUMP-1982-12
+madb_only_other_candidate,,,M041e8a241e,サジタリ,one_shot_candidate 掲載1号 JUMP-2011-02〜JUMP-2011-02
+madb_only_other_candidate,,,M00ff292e4f,サッカー日本代表アメリカへ行こう,one_shot_candidate 掲載1号 JUMP-1993-36〜JUMP-1993-36
+madb_only_other_candidate,,,Mc52ed3c4b1,サマージャックGAL'S80,one_shot_candidate 掲載1号 JUMP-1980-39〜JUMP-1980-39
+madb_only_other_candidate,,,M557ce1bfbd,サムライ手芸部,one_shot_candidate 掲載1号 JUMP-2005-11〜JUMP-2005-11
+madb_only_other_candidate,,,Ma27ccb7eb5,サランドラの壺,one_shot_candidate 掲載1号 JUMP-1998-06〜JUMP-1998-06
+madb_only_other_candidate,,,M48c5a03205,ザ☆警察,one_shot_candidate 掲載1号 JUMP-1997-22〜JUMP-1997-22
+madb_only_other_candidate,,,Mba74e3a4bf,ザヴォーガーズ,one_shot_candidate 掲載1号 JUMP-1997-39〜JUMP-1997-39
+madb_only_other_candidate,,,Ma4d6a3949c,ザ・サムライ,one_shot_candidate 掲載1号 JUMP-1981-28〜JUMP-1981-28
+madb_only_other_candidate,,,M692458e042,ザ・スター,one_shot_candidate 掲載1号 JUMP-1978-15〜JUMP-1978-15
+madb_only_other_candidate,,,M476d3bdbaa,ザ・トチロー,one_shot_candidate 掲載1号 JUMP-1979-16〜JUMP-1979-16
+madb_only_other_candidate,,,M6eea47c4c3,ザ・手ぬきくん対物酢御くん,one_shot_candidate 掲載1号 JUMP-1991-05〜JUMP-1991-05
+madb_only_other_candidate,,,M87c045bf8d,ザ・手ぬきくん対物酢御くんパアト1,one_shot_candidate 掲載1号 JUMP-1997-22〜JUMP-1997-22
+madb_only_other_candidate,,,M13ceaa9e64,シフト・アップ,one_shot_candidate 掲載1号 JUMP-1990-11〜JUMP-1990-11
+madb_only_other_candidate,,,M399337a1fd,シャキール・オニール物語 -ドリームチーム列伝第1弾-,one_shot_candidate 掲載2号 JUMP-1995-26〜JUMP-1995-27
+madb_only_other_candidate,,,M688754be6a,シャドーポリス'82,one_shot_candidate 掲載1号 JUMP-1982-20〜JUMP-1982-20
+madb_only_other_candidate,,,M79b8d22d8f,シュガーヒーロー,one_shot_candidate 掲載1号 JUMP-2007-38〜JUMP-2007-38
+madb_only_other_candidate,,,Mb71a365390,シュールストロガノフ,one_shot_candidate 掲載1号 JUMP-2006-35〜JUMP-2006-35
+madb_only_other_candidate,,,Mdbef86c45b,ショットＩＮらぶ,one_shot_candidate 掲載1号 JUMP-1980-13〜JUMP-1980-13
+madb_only_other_candidate,,,M4b737bb530,ショルダータックル ヤスザキマン,one_shot_candidate 掲載1号 JUMP-2007-22〜JUMP-2007-22
+madb_only_other_candidate,,,Md6a11b1059,ショーアップ・ハイスクール SHOW UP HI-SCHOOL,one_shot_candidate 掲載1号 JUMP-1980-03〜JUMP-1980-03
+madb_only_other_candidate,,,M3332e517db,ショートGAG劇場,one_shot_candidate 掲載1号 JUMP-1993-05〜JUMP-1993-05
+madb_only_other_candidate,,,M9700677cc9,ジェダの通学路,one_shot_candidate 掲載1号 JUMP-2013-19〜JUMP-2013-19
+madb_only_other_candidate,,,M6bce95ac70,ジェントルくん,unclassified 掲載2号 JUMP-2014-10〜JUMP-2014-44
+madb_only_other_candidate,,,M0a2be29e84,ジャンG塾,one_shot_candidate 掲載1号 JUMP-2003-15〜JUMP-2003-15
+madb_only_other_candidate,,,M073b717f56,ジャンプビューティーコレクション'94,unclassified 掲載3号 JUMP-1994-49〜JUMP-1994-51
+madb_only_other_candidate,,,Mf6cd2c71d5,ジャンプフェスタ2006探検隊 伝説のビッグイベントの正体を追え!,one_shot_candidate 掲載1号 JUMP-2006-02〜JUMP-2006-02
+madb_only_other_candidate,,,Mf1bc8eb556,ジャンプフェスタ2009だってばよ!ってばよ!,one_shot_candidate 掲載1号 JUMP-2009-03〜JUMP-2009-03
+madb_only_other_candidate,,,Mdd3a4719b6,ジャンプフェスタ2010 ヒャッハーしすぎて怒られないためのしおり,one_shot_candidate 掲載1号 JUMP-2010-02〜JUMP-2010-02
+madb_only_other_candidate,,,M8f26386be3,ジャンプ・ラン,one_shot_candidate 掲載1号 JUMP-1988-31〜JUMP-1988-31
+madb_only_other_candidate,,,M834083a665,ジャンプ十二傑新人漫画賞,one_shot_candidate 掲載1号 JUMP-2005-35〜JUMP-2005-35
+madb_only_other_candidate,,,M08fb587514,ジャンプ新春お笑い大放出!,one_shot_candidate 掲載1号 JUMP-1996-05〜JUMP-1996-05
+madb_only_other_candidate,,,M2fefe30045,ジャンプ魂,one_shot_candidate 掲載1号 JUMP-2009-19〜JUMP-2009-19
+madb_only_other_candidate,,,Mb8aa97ff3e,ジャン助!フェス太!のレッツゴージャンプフェスタ2002,one_shot_candidate 掲載1号 JUMP-2002-03〜JUMP-2002-03
+madb_only_other_candidate,,,M7f7963c5d0,ジュゲムジュゲム,one_shot_candidate 掲載1号 JUMP-2002-29〜JUMP-2002-29
+madb_only_other_candidate,,,M99ac45748d,スカルジャッカー,one_shot_candidate 掲載1号 JUMP-2000-18〜JUMP-2000-18
+madb_only_other_candidate,,,M6bac51826d,スキ?こういうの,unclassified 掲載2号 JUMP-1976-44〜JUMP-1977-05
+madb_only_other_candidate,,,M431a1bd872,スクラップ,one_shot_candidate 掲載1号 JUMP-1971-36〜JUMP-1971-36
+madb_only_other_candidate,,,Mb2617151b9,スクラップ・スティック物語,one_shot_candidate 掲載1号 JUMP-1983-14〜JUMP-1983-14
+madb_only_other_candidate,,,Maf31db6d7a,スクールオブジャンプ,unclassified 掲載2号 JUMP-2016-24〜JUMP-2017-21
+madb_only_other_candidate,,,Maeb98ca516,スクールバトル'94 ～メガネVS天然～,one_shot_candidate 掲載1号 JUMP-2004-51〜JUMP-2004-51
+madb_only_other_candidate,,,Mc8f9beb653,スゴばあちゃん,unclassified 掲載2号 JUMP-1973-24〜JUMP-1973-32
+madb_only_other_candidate,,,M477402749c,スタートラブル スペコマE-1,one_shot_candidate 掲載1号 JUMP-1981-02〜JUMP-1981-02
+madb_only_other_candidate,,,Mdc53934b2e,スター坊主テニスコートの逆襲,one_shot_candidate 掲載1号 JUMP-1980-35〜JUMP-1980-35
+madb_only_other_candidate,,,M95b67ae773,スター誕生!,one_shot_candidate 掲載1号 JUMP-1975-23〜JUMP-1975-23
+madb_only_other_candidate,,,Maf4748117d,スチャラカ地下旅物語,one_shot_candidate 掲載1号 JUMP-1978-36〜JUMP-1978-36
+madb_only_other_candidate,,,M9734e0e73e,ストライカー義経,one_shot_candidate 掲載1号 JUMP-2004-50〜JUMP-2004-50
+madb_only_other_candidate,,,Mdc081eef8d,スパルタ快男児,one_shot_candidate 掲載1号 JUMP-1971-50〜JUMP-1971-50
+madb_only_other_candidate,,,M17c548588f,スベルヲイトワズ,one_shot_candidate 掲載1号 JUMP-2005-05〜JUMP-2005-05
+madb_only_other_candidate,,,M084c5d86eb,スペース・エンジェル,one_shot_candidate 掲載1号 JUMP-1982-16〜JUMP-1982-16
+madb_only_other_candidate,,,M3db0748602,スポットライト,one_shot_candidate 掲載1号 JUMP-1993-35〜JUMP-1993-35
+madb_only_other_candidate,,,Md7a9a6c109,スマッシュ・ケン,one_shot_candidate 掲載1号 JUMP-1977-04〜JUMP-1977-04
+madb_only_other_candidate,,,M9c2a6677a9,スマッシングショーネン!,one_shot_candidate 掲載1号 JUMP-2005-38〜JUMP-2005-38
+madb_only_other_candidate,,,Mde7df7a5a1,スマホで漫画を読もうのまんが,one_shot_candidate 掲載1号 JUMP-2013-35〜JUMP-2013-35
+madb_only_other_candidate,,,M92d0cc0982,スモークマン,one_shot_candidate 掲載1号 JUMP-1977-05〜JUMP-1977-05
+madb_only_other_candidate,,,M24d6a668b3,スラッガーベン,one_shot_candidate 掲載1号 JUMP-1982-30〜JUMP-1982-30
+madb_only_other_candidate,,,Me84eb9768c,スラッガー平塚,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,Mb426cff04d,スレンダー,one_shot_candidate 掲載1号 JUMP-2003-31〜JUMP-2003-31
+madb_only_other_candidate,,,Mc1e425658b,スーパータヌキマン,one_shot_candidate 掲載1号 JUMP-1976-10〜JUMP-1976-10
+madb_only_other_candidate,,,Md84215d004,スーパーマシンRUN -マキシムの果て-,one_shot_candidate 掲載1号 JUMP-1988-47〜JUMP-1988-47
+madb_only_other_candidate,,,Ma15c360b3c,スーパーメテオ,one_shot_candidate 掲載1号 JUMP-2004-51〜JUMP-2004-51
+madb_only_other_candidate,,,Mced7d35882,スーファミパパ,one_shot_candidate 掲載1号 JUMP-1992-05〜JUMP-1992-05
+madb_only_other_candidate,,,M6e42ae6c1a,ズッコケ大番,one_shot_candidate 掲載1号 JUMP-1970-19〜JUMP-1970-19
+madb_only_other_candidate,,,M00d4f6e53b,ズッコケ野郎,one_shot_candidate 掲載1号 JUMP-1969-19〜JUMP-1969-19
+madb_only_other_candidate,,,M17cf636218,ズンバラビン,unclassified 掲載3号 JUMP-1970-51〜JUMP-1971-46
+madb_only_other_candidate,,,M29dd564752,セイテン大帝,one_shot_candidate 掲載1号 JUMP-2004-46〜JUMP-2004-46
+madb_only_other_candidate,,,Ma413424f47,センセーションⅡ,one_shot_candidate 掲載1号 JUMP-1981-52〜JUMP-1981-52
+madb_only_other_candidate,,,M4e2a2f7cf1,セーラー服騎士,one_shot_candidate 掲載1号 JUMP-1987-49〜JUMP-1987-49
+madb_only_other_candidate,,,M128ba21392,ゼロ戦岬,one_shot_candidate 掲載1号 JUMP-1976-16〜JUMP-1976-16
+madb_only_other_candidate,,,Mcf4b4848c6,タイガー兄とドラゴン,one_shot_candidate 掲載1号 JUMP-2015-06〜JUMP-2015-06
+madb_only_other_candidate,,,Md579d467e5,タカオ愛の天使,one_shot_candidate 掲載1号 JUMP-1980-32〜JUMP-1980-32
+madb_only_other_candidate,,,M33efad4114,タカヤ -おとなりさんパニック!!-,one_shot_candidate 掲載1号 JUMP-2004-35〜JUMP-2004-35
+madb_only_other_candidate,,,M8a9a77dea8,タクミンエンジン,one_shot_candidate 掲載1号 JUMP-2000-16〜JUMP-2000-16
+madb_only_other_candidate,,,Mb035a7658c,タケル,one_shot_candidate 掲載2号 JUMP-1970-39〜JUMP-1970-40
+madb_only_other_candidate,,,M006f40b980,タビオの変旅行,one_shot_candidate 掲載1号 JUMP-1970-06〜JUMP-1970-06
+madb_only_other_candidate,,,Mb987de63b0,タベ代の変料理,one_shot_candidate 掲載1号 JUMP-1969-26〜JUMP-1969-26
+madb_only_other_candidate,,,M6bc05a15d6,タロ・ザ・フューチャー,one_shot_candidate 掲載1号 JUMP-2006-12〜JUMP-2006-12
+madb_only_other_candidate,,,M684a4f89ec,タータン大将,one_shot_candidate 掲載1号 JUMP-1973-25〜JUMP-1973-25
+madb_only_other_candidate,,,Mb4b26eb9c1,ダイヤモンド大作戦,one_shot_candidate 掲載1号 JUMP-1979-24〜JUMP-1979-24
+madb_only_other_candidate,,,M7c7ad7670c,ダウンタウン八五郎,one_shot_candidate 掲載1号 JUMP-1978-32〜JUMP-1978-32
+madb_only_other_candidate,,,M82a39212c9,ダサイ君,unclassified 掲載3号 JUMP-1982-50〜JUMP-1983-05
+madb_only_other_candidate,,,Me65eb91afa,ダストシューターズ!,one_shot_candidate 掲載1号 JUMP-2008-48〜JUMP-2008-48
+madb_only_other_candidate,,,M25b961c774,ダチとブチ,one_shot_candidate 掲載1号 JUMP-1971-12〜JUMP-1971-12
+madb_only_other_candidate,,,Mfee05e72bf,ダブルマメダイチ,one_shot_candidate 掲載1号 JUMP-2009-06〜JUMP-2009-06
+madb_only_other_candidate,,,Med1a4837de,ダンダラ新選組,one_shot_candidate 掲載1号 JUMP-1973-17〜JUMP-1973-17
+madb_only_other_candidate,,,M899a3ab8a2,ダンディ・ジョーンズ ～アマゾンの秘宝～,one_shot_candidate 掲載1号 JUMP-1994-25〜JUMP-1994-25
+madb_only_other_candidate,,,M772f1e8038,ダー!!! ～便所の壁をブチ破れ～,one_shot_candidate 掲載1号 JUMP-2004-01〜JUMP-2004-01
+madb_only_other_candidate,,,M0e77bb27ef,ダーリンは宇宙人,one_shot_candidate 掲載1号 JUMP-2014-13〜JUMP-2014-13
+madb_only_other_candidate,,,M3c4df615f1,チキンガン,one_shot_candidate 掲載1号 JUMP-2007-06〜JUMP-2007-06
+madb_only_other_candidate,,,Ma7d5f275f6,チバリョー豊見城,one_shot_candidate 掲載1号 JUMP-1978-37〜JUMP-1978-37
+madb_only_other_candidate,,,M8adfaee5b8,チビ太が行く,one_shot_candidate 掲載1号 JUMP-1972-18〜JUMP-1972-18
+madb_only_other_candidate,,,M5a424cd7f8,チビ太くん,one_shot_candidate 掲載1号 JUMP-1969-18〜JUMP-1969-18
+madb_only_other_candidate,,,Mcd7aae1655,チャタニイズム,one_shot_candidate 掲載1号 JUMP-2001-33〜JUMP-2001-33
+madb_only_other_candidate,,,M30b11c5e88,チョッパーマン,one_shot_candidate 掲載1号 JUMP-2013-03〜JUMP-2013-03
+madb_only_other_candidate,,,M5f02a97822,チームG59上!!,unclassified 掲載4号 JUMP-2004-12〜JUMP-2010-14
+madb_only_other_candidate,,,M84b4508d25,ツエルブ TWELVE,one_shot_candidate 掲載1号 JUMP-1979-49〜JUMP-1979-49
+madb_only_other_candidate,,,M4464330a69,ツキミのソバ,one_shot_candidate 掲載1号 JUMP-2011-34〜JUMP-2011-34
+madb_only_other_candidate,,,M41f48aa6f2,ツッパリベイベー,one_shot_candidate 掲載1号 JUMP-1981-27〜JUMP-1981-27
+madb_only_other_candidate,,,Mcc186af604,テガミバチ,unclassified 掲載2号 JUMP-2007-46〜JUMP-2011-32
+madb_only_other_candidate,,,Ma7eb53911a,テクサスから来た男,one_shot_candidate 掲載1号 JUMP-1970-42〜JUMP-1970-42
+madb_only_other_candidate,,,M1fc54efa25,テコンドー師範!!鏡くんのカカト落とし,one_shot_candidate 掲載1号 JUMP-1998-35〜JUMP-1998-35
+madb_only_serialization_candidate,,,M42c52a68a9,テニスボーイ in AMERICA,serialization_candidate 掲載43号 JUMP-1981-04〜JUMP-1981-47
+madb_only_other_candidate,,,M1491f543bd,テラピー戦士マダムーン,one_shot_candidate 掲載1号 JUMP-2003-33〜JUMP-2003-33
+madb_only_other_candidate,,,Mba4420328b,テラフォーマーズ[TERRA FORMARS],one_shot_candidate 掲載1号 JUMP-2014-44〜JUMP-2014-44
+madb_only_other_candidate,,,M8d68a53c8c,デカダンス,one_shot_candidate 掲載1号 JUMP-1999-22〜JUMP-1999-22
+madb_only_other_candidate,,,M67a8b5f7f2,デスゲーム,one_shot_candidate 掲載1号 JUMP-1980-16〜JUMP-1980-16
+madb_only_other_candidate,,,M8c283cc627,デスマッチ,one_shot_candidate 掲載1号 JUMP-1982-11〜JUMP-1982-11
+madb_only_other_candidate,,,Mc9b3ad1ba2,デビル☆クラッチ,one_shot_candidate 掲載1号 JUMP-2010-16〜JUMP-2010-16
+madb_only_other_candidate,,,M17474a10b7,デビルバッツV.S.蚊,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,Mbe337dcebd,デビルヴァイオリン,one_shot_candidate 掲載1号 JUMP-2005-01〜JUMP-2005-01
+madb_only_other_candidate,,,Mde1e8912c3,データカードダス NARUTO-ナルト-疾風伝 ナルティメットミッション で遊ぼう!!,one_shot_candidate 掲載1号 JUMP-2007-12〜JUMP-2007-12
+madb_only_other_candidate,,,Mcfac561560,トイレット博士＋ど根性ガエル,one_shot_candidate 掲載1号 JUMP-1976-03〜JUMP-1976-03
+madb_only_other_candidate,,,M63508fedda,トイレット博士＋女だらけ,one_shot_candidate 掲載1号 JUMP-1974-47〜JUMP-1974-47
+madb_only_other_candidate,,,M67f7b733aa,トイレット博士＋女だらけ＋スケ番あらし,one_shot_candidate 掲載1号 JUMP-1975-34〜JUMP-1975-34
+madb_only_other_candidate,,,M7888678e5f,トイレ競走曲,one_shot_candidate 掲載1号 JUMP-2004-39〜JUMP-2004-39
+madb_only_other_candidate,,,M2367981b6b,トラがやってくる,one_shot_candidate 掲載1号 JUMP-1974-36〜JUMP-1974-36
+madb_only_other_candidate,,,Ma3dbeb0da5,トラブル昆虫記,one_shot_candidate 掲載1号 JUMP-1990-18〜JUMP-1990-18
+madb_only_other_candidate,,,Mf0a203f7a0,トランジスター,one_shot_candidate 掲載1号 JUMP-1999-49〜JUMP-1999-49
+madb_only_other_candidate,,,M90a3d5d24d,トリガーキーパー,one_shot_candidate 掲載2号 JUMP-2009-08〜JUMP-2009-09
+madb_only_other_candidate,,,M76f03b0f83,トレビアンナイト,one_shot_candidate 掲載1号 JUMP-1976-26〜JUMP-1976-26
+madb_only_other_candidate,,,M2e5772c483,トロ太郎列伝,one_shot_candidate 掲載1号 JUMP-1992-05〜JUMP-1992-05
+madb_only_other_candidate,,,M54a3f41bb0,トンキー物語,one_shot_candidate 掲載1号 JUMP-1971-51〜JUMP-1971-51
+madb_only_other_candidate,,,M269f8e2bd7,トンプー大冒険,one_shot_candidate 掲載1号 JUMP-1983-52〜JUMP-1983-52
+madb_only_other_candidate,,,M1f4f2b86dd,ドガチャガ銃士ドタバタ,one_shot_candidate 掲載1号 JUMP-1971-17〜JUMP-1971-17
+madb_only_other_candidate,,,M9ab4517c51,ドキュメンタリー!!私はこうしてギャグキャラクターをつくった!,one_shot_candidate 掲載1号 JUMP-1990-28〜JUMP-1990-28
+madb_only_other_candidate,,,Mcd170cc3d7,ドッグ＆ボーイの巻,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,Md632fce608,ドッグマン旋風,unclassified 掲載3号 JUMP-1973-15〜JUMP-1973-44
+madb_only_other_candidate,,,Ma042f4508e,ドラキュラ君と天使さん,one_shot_candidate 掲載1号 JUMP-2007-42〜JUMP-2007-42
+madb_only_other_candidate,,,Mb50de58f0f,ドラクエ外伝!,unclassified 掲載5号 JUMP-1989-25〜JUMP-1989-37
+madb_only_other_candidate,,,Mfad3c5bd2d,ドラゴン・クエスト魔斬激闘ポスター,one_shot_candidate 掲載1号 JUMP-1989-45〜JUMP-1989-45
+madb_only_other_candidate,,,M44041ca86a,ドラゴン危機一髪,one_shot_candidate 掲載1号 JUMP-1975-49〜JUMP-1975-49
+madb_only_other_candidate,,,M1ac0af79bf,ドル野郎,one_shot_candidate 掲載1号 JUMP-1968-01〜JUMP-1968-01
+madb_only_other_candidate,,,M2a83fd37ee,ドンドハレ,one_shot_candidate 掲載1号 JUMP-2015-17〜JUMP-2015-17
+madb_only_other_candidate,,,M52635775dd,ドンマイ!!地球防衛軍,one_shot_candidate 掲載1号 JUMP-2007-16〜JUMP-2007-16
+madb_only_other_candidate,,,M70d0745c44,ドンマイ主将,unclassified 掲載2号 JUMP-1978-20〜JUMP-1978-32
+madb_only_other_candidate,,,M36843fefe9,ドーミエ,one_shot_candidate 掲載1号 JUMP-2003-16〜JUMP-2003-16
+madb_only_other_candidate,,,M05b0b2a248,ド真面目!サラリーマン教師,one_shot_candidate 掲載1号 JUMP-1991-18〜JUMP-1991-18
+madb_only_other_candidate,,,Mf78bac5f0a,ナイスガイ転校生よしお,one_shot_candidate 掲載1号 JUMP-2005-49〜JUMP-2005-49
+madb_only_other_candidate,,,Mda52b40c34,ナックモエ,one_shot_candidate 掲載1号 JUMP-2005-41〜JUMP-2005-41
+madb_only_other_candidate,,,M71c6160614,ナンセンス劇場,one_shot_candidate 掲載1号 JUMP-1975-21〜JUMP-1975-21
+madb_only_other_candidate,,,Me6185bd7e7,ニセキュー!!  ハイキュー!!×ニセコイ,one_shot_candidate 掲載1号 JUMP-2013-06〜JUMP-2013-06
+madb_only_other_candidate,,,Ma20ba664ed,ニートに翔んで,one_shot_candidate 掲載1号 JUMP-1981-16〜JUMP-1981-16
+madb_only_other_candidate,,,M58e7a66cfd,ネコの王様,one_shot_candidate 掲載1号 JUMP-1980-17〜JUMP-1980-17
+madb_only_other_candidate,,,M77c48cfebf,ネコまんまおかわり❤,one_shot_candidate 掲載1号 JUMP-1986-06〜JUMP-1986-06
+madb_only_other_candidate,,,M1f3e7572f6,ネコマジンがいる,one_shot_candidate 掲載1号 JUMP-1999-22〜JUMP-1999-22
+madb_only_other_candidate,,,M6c2d7d7906,ネコマジンがいる2,one_shot_candidate 掲載1号 JUMP-1999-37〜JUMP-1999-37
+madb_only_other_candidate,,,M772664fa15,ネコマジンみけ,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,M933a8c3d37,ネジヤマさん。,one_shot_candidate 掲載1号 JUMP-2014-35〜JUMP-2014-35
+madb_only_other_candidate,,,M3b2b0e5a93,ノブ=風の季節=,one_shot_candidate 掲載1号 JUMP-1979-43〜JUMP-1979-43
+madb_only_other_candidate,,,Mbf77bfbade,ハイギョのマヒマヒ,one_shot_candidate 掲載1号 JUMP-1999-04〜JUMP-1999-04
+madb_only_other_candidate,,,Mf5a3623256,ハイジ,one_shot_candidate 掲載1号 JUMP-1998-46〜JUMP-1998-46
+madb_only_other_candidate,,,M6a1c369eee,ハガユイズム,unclassified 掲載2号 JUMP-2003-44〜JUMP-2004-02
+madb_only_other_candidate,,,M439046293c,ハゲ髪鬼毛毛髪,one_shot_candidate 掲載1号 JUMP-1975-16〜JUMP-1975-16
+madb_only_other_candidate,,,Me91c1a6198,ハッスルごり太,one_shot_candidate 掲載1号 JUMP-1969-01〜JUMP-1969-01
+madb_only_other_candidate,,,M59e109cf07,ハッピー神社❤コマ太!,one_shot_candidate 掲載1号 JUMP-2004-13〜JUMP-2004-13
+madb_only_other_candidate,,,Mc7fc78d955,ハピマジ,unclassified 掲載2号 JUMP-2004-48〜JUMP-2005-15
+madb_only_serialization_candidate,,,Maf9ec15194,ハレハレ笑学校,serialization_candidate 掲載38号 JUMP-1971-21〜JUMP-1978-38
+madb_only_other_candidate,,,Mb98a0f4cd5,ハロー地蔵堂!!,one_shot_candidate 掲載1号 JUMP-2004-21〜JUMP-2004-21
+madb_only_other_candidate,,,M12a7901306,ハンマーヘッド,one_shot_candidate 掲載1号 JUMP-2007-50〜JUMP-2007-50
+madb_only_other_candidate,,,M2779760434,バカ in the CITY!!,one_shot_candidate 掲載1号 JUMP-2005-39〜JUMP-2005-39
+madb_only_other_candidate,,,Mdd20b7a547,バカチョンくんの冒険,one_shot_candidate 掲載1号 JUMP-1975-12〜JUMP-1975-12
+madb_only_other_candidate,,,M13a1c76247,バクマン。age 13,one_shot_candidate 掲載1号 JUMP-2015-43〜JUMP-2015-43
+madb_only_other_candidate,,,M7fb6ebe7c6,バクマン。age 14,one_shot_candidate 掲載1号 JUMP-2015-44〜JUMP-2015-44
+madb_only_other_candidate,,,M1fff929a29,バケッタレだあ西部を行く,one_shot_candidate 掲載1号 JUMP-1970-32〜JUMP-1970-32
+madb_only_other_candidate,,,Mdfe9936c77,バッタリ4×4,unclassified 掲載3号 JUMP-1990-19〜JUMP-1990-21
+madb_only_other_candidate,,,Me062ddd076,バトルスピリッツ ダブルドライブ,one_shot_candidate 掲載1号 JUMP-2016-27〜JUMP-2016-27
+madb_only_other_candidate,,,M0054b62d6d,ババアゾーン,unclassified 掲載3号 JUMP-1995-05〜JUMP-1995-17
+madb_only_other_candidate,,,M97c15cc000,バラバルジュラ,one_shot_candidate 掲載1号 JUMP-2016-44〜JUMP-2016-44
+madb_only_other_candidate,,,M5567051bf1,バレエ入門 -俺がバレエを始めたわけ-,one_shot_candidate 掲載1号 JUMP-1995-39〜JUMP-1995-39
+madb_only_other_candidate,,,M950961764d,バンドネオンヘッド,one_shot_candidate 掲載1号 JUMP-2000-52〜JUMP-2000-52
+madb_only_other_candidate,,,M56cbd2a844,バンバレカンチャン!!,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,M022966b673,パパのお仕事,one_shot_candidate 掲載1号 JUMP-1999-34〜JUMP-1999-34
+madb_only_other_candidate,,,M5b26913adc,パロパロ,one_shot_candidate 掲載1号 JUMP-1980-31〜JUMP-1980-31
+madb_only_other_candidate,,,M3b45459268,パンダとポンタくん,one_shot_candidate 掲載1号 JUMP-1968-07〜JUMP-1968-07
+madb_only_other_candidate,,,M78353e6775,パンツ大作戦,one_shot_candidate 掲載1号 JUMP-2009-37〜JUMP-2009-37
+madb_only_other_candidate,,,Mcec7ec06f7,パートナー真児くん,one_shot_candidate 掲載1号 JUMP-1990-40〜JUMP-1990-40
+madb_only_other_candidate,,,M9bd2b59f08,ヒートオン!! HEAT ON,one_shot_candidate 掲載1号 JUMP-1990-35〜JUMP-1990-35
+madb_only_other_candidate,,,M34f0e2f70e,ビィフィータ,one_shot_candidate 掲載1号 JUMP-1997-26〜JUMP-1997-26
+madb_only_other_candidate,,,M00fe74b5ca,ビクトリー・ウチダのVジャンプ20歳の挑戦!!,one_shot_candidate 掲載1号 JUMP-2013-25〜JUMP-2013-25
+madb_only_other_candidate,,,M6b7877f447,ピアス,one_shot_candidate 掲載1号 JUMP-1998-09〜JUMP-1998-09
+madb_only_other_candidate,,,M6f3c9e851b,ピエロのしんちゃんがドバ!ドバ!,one_shot_candidate 掲載2号 JUMP-1990-23〜JUMP-1990-24
+madb_only_other_candidate,,,M1d5f352b55,ピャーピャーピャ,one_shot_candidate 掲載1号 JUMP-1968-10〜JUMP-1968-10
+madb_only_other_candidate,,,Mba717cdc63,ピラミッドトラブル,one_shot_candidate 掲載1号 JUMP-1978-29〜JUMP-1978-29
+madb_only_other_candidate,,,Mafcf554824,ピンチだキラーズ,one_shot_candidate 掲載1号 JUMP-1969-03〜JUMP-1969-03
+madb_only_other_candidate,,,M6442fe1b9f,ファイト・ファイト,one_shot_candidate 掲載1号 JUMP-1977-31〜JUMP-1977-31
+madb_only_other_candidate,,,M276fcd9ba7,ファイヤーズ奮戦す!,one_shot_candidate 掲載1号 JUMP-1977-17〜JUMP-1977-17
+madb_only_other_candidate,,,M353a31108c,ファニーハニー,one_shot_candidate 掲載1号 JUMP-2014-17〜JUMP-2014-17
+madb_only_other_candidate,,,M990d415ee1,ファミコン快盗芸魔団,one_shot_candidate 掲載1号 JUMP-1991-50〜JUMP-1991-50
+madb_only_other_candidate,,,M4b57e7d269,ファミリー・プロット,one_shot_candidate 掲載1号 JUMP-1992-11〜JUMP-1992-11
+madb_only_other_candidate,,,Mc4f3dbd552,ファンタじい,one_shot_candidate 掲載1号 JUMP-1977-18〜JUMP-1977-18
+madb_only_other_candidate,,,Mdfdfbfee6d,ファーステスト・ワン -史上最速の男A・セナ-,one_shot_candidate 掲載1号 JUMP-1991-12〜JUMP-1991-12
+madb_only_other_candidate,,,Mcb0df0be15,フクメンくん,one_shot_candidate 掲載1号 JUMP-1969-20〜JUMP-1969-20
+madb_only_other_candidate,,,Mb9fee779a5,フタガミ☆ダブル,one_shot_candidate 掲載1号 JUMP-2010-05〜JUMP-2010-05
+madb_only_other_candidate,,,M245f25bc41,フライボーイ,one_shot_candidate 掲載1号 JUMP-1979-30〜JUMP-1979-30
+madb_only_other_candidate,,,M41aae49237,フライング・ダーウィン,one_shot_candidate 掲載1号 JUMP-2016-33〜JUMP-2016-33
+madb_only_other_candidate,,,M75e2e638c2,フラッシュ・ゴートン,unclassified 掲載2号 JUMP-1968-01〜JUMP-1968-04
+madb_only_other_candidate,,,Mce3604c7c9,フリスビーベースボール,one_shot_candidate 掲載1号 JUMP-1979-48〜JUMP-1979-48
+madb_only_other_candidate,,,Meb579181a2,フリーメイソン小林,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,Ma88b2aa33e,フルチャージ!!家電ちゃん,one_shot_candidate 掲載1号 JUMP-2015-52〜JUMP-2015-52
+madb_only_other_candidate,,,Me6ae1d4deb,フレッシュGAG劇場,one_shot_candidate 掲載1号 JUMP-1991-17〜JUMP-1991-17
+madb_only_other_candidate,,,M1d029a62df,フードファイタータベル,one_shot_candidate 掲載2号 JUMP-2016-05〜JUMP-2016-07
+madb_only_other_candidate,,,Mbc14d3a7dd,フーライ坊,one_shot_candidate 掲載1号 JUMP-1969-28〜JUMP-1969-28
+madb_only_other_candidate,,,Md52b029d8b,ブギーブック,one_shot_candidate 掲載1号 JUMP-1997-09〜JUMP-1997-09
+madb_only_other_candidate,,,M1867a9d6ab,ブチカマシ,one_shot_candidate 掲載1号 JUMP-2009-11〜JUMP-2009-11
+madb_only_other_candidate,,,M2ed98b4e7c,ブラッディ・ソルジャー,one_shot_candidate 掲載1号 JUMP-1993-29〜JUMP-1993-29
+madb_only_other_candidate,,,M3884157ab7,ブルーアース,one_shot_candidate 掲載1号 JUMP-1977-49〜JUMP-1977-49
+madb_only_other_candidate,,,M4b03a79546,ブルースを歌う少女,one_shot_candidate 掲載1号 JUMP-1972-10〜JUMP-1972-10
+madb_only_other_candidate,,,M7638001dd3,プッツン物語,one_shot_candidate 掲載1号 JUMP-1987-31〜JUMP-1987-31
+madb_only_other_candidate,,,Mb9010f5211,プラチナエンド,one_shot_candidate 掲載1号 JUMP-2016-03〜JUMP-2016-03
+madb_only_other_candidate,,,Md469028b82,プルソウル,one_shot_candidate 掲載1号 JUMP-2004-34〜JUMP-2004-34
+madb_only_serialization_candidate,,,Mbb7ae289d0,プロジェクトSQ. -ジャンプSQ.を作る男女達-,serialization_candidate 掲載5号 JUMP-2007-44〜JUMP-2007-48
+madb_only_other_candidate,,,M30ba4faef8,プロジェクト・ヒメジマ,one_shot_candidate 掲載1号 JUMP-2005-51〜JUMP-2005-51
+madb_only_other_candidate,,,Mc055ff990a,ヘロヘロヒーロー!不健康マスク,one_shot_candidate 掲載1号 JUMP-2000-47〜JUMP-2000-47
+madb_only_other_candidate,,,M86eec5f8cd,ヘンテコな,one_shot_candidate 掲載1号 JUMP-2004-16〜JUMP-2004-16
+madb_only_other_candidate,,,M206a8a3a73,ヘンテコ忍者いもがくれチンゲンサイ様,unclassified 掲載2号 JUMP-2011-15〜JUMP-2012-01
+madb_only_other_candidate,,,M6e58fd3140,ヘンデレヘレンチョくん,one_shot_candidate 掲載1号 JUMP-1977-05〜JUMP-1977-05
+madb_only_other_candidate,,,M3fa80568d3,ベンチ,one_shot_candidate 掲載1号 JUMP-2010-45〜JUMP-2010-45
+madb_only_other_candidate,,,M49c4aad927,ベンピマン,one_shot_candidate 掲載1号 JUMP-1972-19〜JUMP-1972-19
+madb_only_other_candidate,,,M4741fdbc8c,ベートウ便,one_shot_candidate 掲載1号 JUMP-1969-24〜JUMP-1969-24
+madb_only_other_candidate,,,Ma11e163ce4,ホビでぱっ! ジャンプホビーデパート,one_shot_candidate 掲載1号 JUMP-2006-30〜JUMP-2006-30
+madb_only_other_candidate,,,Mc7bbab93eb,ホンワカ学級,one_shot_candidate 掲載1号 JUMP-2006-38〜JUMP-2006-38
+madb_only_other_candidate,,,Mf688963b17,ボイスビーアンビシャス,one_shot_candidate 掲載1号 JUMP-2016-44〜JUMP-2016-44
+madb_only_other_candidate,,,M2a59e13bf8,ボウギャクビジン,one_shot_candidate 掲載1号 JUMP-2002-19〜JUMP-2002-19
+madb_only_other_candidate,,,Ma5c59accc7,ボウボウHEAD☆カウボーイ,one_shot_candidate 掲載1号 JUMP-2003-35〜JUMP-2003-35
+madb_only_other_candidate,,,Mce30f565e9,ボクのHEART,one_shot_candidate 掲載1号 JUMP-1998-02〜JUMP-1998-02
+madb_only_other_candidate,,,M90a6f71a05,ボクのアイドル,one_shot_candidate 掲載1号 JUMP-2010-21〜JUMP-2010-21
+madb_only_other_candidate,,,Mf87774a02c,ボンジュール ジンでボーン!!,one_shot_candidate 掲載1号 JUMP-2000-05〜JUMP-2000-05
+madb_only_other_candidate,,,M3e8c49de52,ボンドくん,one_shot_candidate 掲載1号 JUMP-1972-21〜JUMP-1972-21
+madb_only_other_candidate,,,M9443624e12,ポテポテポテト男爵一家,one_shot_candidate 掲載1号 JUMP-2001-50〜JUMP-2001-50
+madb_only_other_candidate,,,M6ac66a6b14,ポポちゃん,one_shot_candidate 掲載1号 JUMP-1983-03〜JUMP-1983-03
+madb_only_other_candidate,,,M1ce92856a0,ポラアンドロイド,one_shot_candidate 掲載1号 JUMP-1981-17〜JUMP-1981-17
+madb_only_other_candidate,,,M68a1767e4c,ポンとコン -POM＆COM-,one_shot_candidate 掲載1号 JUMP-1991-03〜JUMP-1991-03
+madb_only_other_candidate,,,M5a3945b362,ポー,one_shot_candidate 掲載1号 JUMP-2010-48〜JUMP-2010-48
+madb_only_other_candidate,,,Mb991ec63f0,マインズ,one_shot_candidate 掲載1号 JUMP-2010-29〜JUMP-2010-29
+madb_only_other_candidate,,,Me9247e185d,マジカルパティシエ小咲ちゃん!!,one_shot_candidate 掲載1号 JUMP-2015-27〜JUMP-2015-27
+madb_only_other_candidate,,,M02472eb03e,マジック魔耶ちゃん,one_shot_candidate 掲載1号 JUMP-1980-19〜JUMP-1980-19
+madb_only_other_candidate,,,M073462e205,マジャスティック12,one_shot_candidate 掲載1号 JUMP-1990-06〜JUMP-1990-06
+madb_only_other_candidate,,,M13d2754169,マスターマン対懇親会,one_shot_candidate 掲載1号 JUMP-2015-21〜JUMP-2015-21
+madb_only_other_candidate,,,Mca792f5879,マッストレート!!,one_shot_candidate 掲載1号 JUMP-2004-48〜JUMP-2004-48
+madb_only_other_candidate,,,M33fee9a4c9,マッドドッグス MAD DOGS,one_shot_candidate 掲載1号 JUMP-1999-02〜JUMP-1999-02
+madb_only_other_candidate,,,Md27441f7d8,マラソン八ちゃん,one_shot_candidate 掲載1号 JUMP-1978-28〜JUMP-1978-28
+madb_only_other_candidate,,,M047c850231,マラソン社長,one_shot_candidate 掲載1号 JUMP-1977-47〜JUMP-1977-47
+madb_only_other_candidate,,,M241357f716,マリオ,one_shot_candidate 掲載1号 JUMP-2013-22〜JUMP-2013-22
+madb_only_other_candidate,,,M52e7df03b5,マロ,one_shot_candidate 掲載1号 JUMP-1970-32〜JUMP-1970-32
+madb_only_serialization_candidate,,,Mae0d524371,マンギリ,serialization_candidate 掲載46号 JUMP-2013-01〜JUMP-2013-52
+madb_only_serialization_candidate,,,M7c335da0dd,ミオとヒロシの週間パトロール,serialization_candidate 掲載73号 JUMP-1975-29〜JUMP-1976-52
+madb_only_other_candidate,,,M310078972a,ミスター・ホー Mr.■,one_shot_candidate 掲載1号 JUMP-1986-49〜JUMP-1986-49
+madb_only_other_candidate,,,M5481732bc0,ミスター・レディー,one_shot_candidate 掲載1号 JUMP-1979-11〜JUMP-1979-11
+madb_only_other_candidate,,,M53588d265c,ミスター赤ヘル,one_shot_candidate 掲載1号 JUMP-1980-50〜JUMP-1980-50
+madb_only_other_candidate,,,Mae42c6ab72,ミステリー・ダイアルマジックゼロ,one_shot_candidate 掲載1号 JUMP-1969-25〜JUMP-1969-25
+madb_only_other_candidate,,,Ma37929edde,ミチとの遭遇,one_shot_candidate 掲載1号 JUMP-1981-19〜JUMP-1981-19
+madb_only_other_candidate,,,M13cce1b7da,ミニガミッツの猫,one_shot_candidate 掲載1号 JUMP-1995-21〜JUMP-1995-21
+madb_only_other_candidate,,,M783c6a6080,ムテキマン,one_shot_candidate 掲載1号 JUMP-2001-39〜JUMP-2001-39
+madb_only_other_candidate,,,M5b71149ff8,ムンムクムン,one_shot_candidate 掲載1号 JUMP-1980-12〜JUMP-1980-12
+madb_only_other_candidate,,,M6e76343d1c,メイド in Cat ～あなたネコにする?それともメイド?～,one_shot_candidate 掲載1号 JUMP-2008-31〜JUMP-2008-31
+madb_only_other_candidate,,,M2e00b0886c,メイプルハウスの私たち,one_shot_candidate 掲載1号 JUMP-1996-08〜JUMP-1996-08
+madb_only_other_candidate,,,Mdbbe571cdb,メカペン先生 変形ゼミ,one_shot_candidate 掲載1号 JUMP-2012-49〜JUMP-2012-49
+madb_only_other_candidate,,,M1b5923bcc6,メガネマッスル ～ツヨシ最強伝説～,one_shot_candidate 掲載1号 JUMP-2007-17〜JUMP-2007-17
+madb_only_other_candidate,,,M1e47712953,メガネ侍,one_shot_candidate 掲載1号 JUMP-2004-44〜JUMP-2004-44
+madb_only_other_candidate,,,M83c5de5489,メキシコ砦,one_shot_candidate 掲載1号 JUMP-1968-06〜JUMP-1968-06
+madb_only_other_candidate,,,M5d25b4ec8c,メテオ・ストライク,one_shot_candidate 掲載1号 JUMP-1997-32〜JUMP-1997-32
+madb_only_other_candidate,,,M15e80f9464,メリーXmasジャンプGAG【ギャグ】オールスター,one_shot_candidate 掲載1号 JUMP-1988-05〜JUMP-1988-05
+madb_only_other_candidate,,,Md1c14fc6e1,メルとも!Eー之介,one_shot_candidate 掲載1号 JUMP-2002-19〜JUMP-2002-19
+madb_only_other_candidate,,,M2f3bde448e,モウちゃんは強かった!,unclassified 掲載2号 JUMP-1974-19〜JUMP-1977-19
+madb_only_serialization_candidate,,,Mdf2d1c908e,モグラのモグちゃん,serialization_candidate 掲載4号 JUMP-1975-43〜JUMP-1975-46
+madb_only_other_candidate,,,M891345389f,モグリ陰陽師SAYMAY!,one_shot_candidate 掲載1号 JUMP-2005-07〜JUMP-2005-07
+madb_only_other_candidate,,,M16fd66c19a,モテキマジック,one_shot_candidate 掲載1号 JUMP-2015-06〜JUMP-2015-06
+madb_only_other_candidate,,,M2e7335bee9,モテルの変ガールフレンド,one_shot_candidate 掲載1号 JUMP-1969-21〜JUMP-1969-21
+madb_only_other_candidate,,,Md3663ab05b,モリ監督の大冒険,one_shot_candidate 掲載1号 JUMP-1991-05〜JUMP-1991-05
+madb_only_other_candidate,,,M3b93243ff6,モンキージャンプ,one_shot_candidate 掲載1号 JUMP-1973-37〜JUMP-1973-37
+madb_only_other_candidate,,,M55c25ef3f2,モンキーハニー,one_shot_candidate 掲載1号 JUMP-2001-27〜JUMP-2001-27
+madb_only_other_candidate,,,M06ef7a2daf,モンスターズ,one_shot_candidate 掲載1号 JUMP-2008-47〜JUMP-2008-47
+madb_only_other_candidate,,,Mb28245b5df,モンスタートらぶル,one_shot_candidate 掲載1号 JUMP-1980-18〜JUMP-1980-18
+madb_only_other_candidate,,,M58fa02ffe9,モンスターハンター,one_shot_candidate 掲載1号 JUMP-1988-30〜JUMP-1988-30
+madb_only_other_candidate,,,Mbb292eaff3,モンモンの相撲遊戯,one_shot_candidate 掲載1号 JUMP-1992-03〜JUMP-1992-03
+madb_only_other_candidate,,,M3043db5202,ヤングスター劇場山口百恵物語,one_shot_candidate 掲載1号 JUMP-1975-23〜JUMP-1975-23
+madb_only_other_candidate,,,M42203b31d1,ヤングスター劇場桜田淳子物語,one_shot_candidate 掲載1号 JUMP-1975-22〜JUMP-1975-22
+madb_only_other_candidate,,,M6e37f594a4,ヤンショフ,one_shot_candidate 掲載1号 JUMP-2015-04〜JUMP-2015-04
+madb_only_other_candidate,,,Md350355748,ユガミズム,one_shot_candidate 掲載1号 JUMP-1997-25〜JUMP-1997-25
+madb_only_other_candidate,,,M2ecc40eeda,ユートピア理想郷の戦士,one_shot_candidate 掲載1号 JUMP-1979-51〜JUMP-1979-51
+madb_only_other_candidate,,,Ma0d7986693,ユーレー奇想譚,one_shot_candidate 掲載1号 JUMP-1997-17〜JUMP-1997-17
+madb_only_other_candidate,,,M41f8560a44,ヨースケくんの恋,one_shot_candidate 掲載1号 JUMP-1978-25〜JUMP-1978-25
+madb_only_other_candidate,,,M97b719eb05,ヨーロッパ特派員の体験レポート漫画!!,one_shot_candidate 掲載1号 JUMP-2013-30〜JUMP-2013-30
+madb_only_other_candidate,,,M5a7f3c7a75,ライブ,one_shot_candidate 掲載1号 JUMP-1980-14〜JUMP-1980-14
+madb_only_other_candidate,,,Mb84d96e615,ラストワルツ,one_shot_candidate 掲載1号 JUMP-1979-30〜JUMP-1979-30
+madb_only_other_candidate,,,M8a787d6c4e,ラスト・スパート,one_shot_candidate 掲載1号 JUMP-1982-05〜JUMP-1982-05
+madb_only_other_candidate,,,Mb4acfe75fc,ラッキールートへランナウェイ,one_shot_candidate 掲載1号 JUMP-1981-27〜JUMP-1981-27
+madb_only_other_candidate,,,M8f3f7334ce,ラッコ11号,one_shot_candidate 掲載1号 JUMP-2010-36〜JUMP-2010-36
+madb_only_other_candidate,,,M740bf0cdaf,ラッパくん,one_shot_candidate 掲載1号 JUMP-1968-03〜JUMP-1968-03
+madb_only_other_candidate,,,Mb957708caa,ラフオアスレース,one_shot_candidate 掲載1号 JUMP-1988-48〜JUMP-1988-48
+madb_only_other_candidate,,,M307fa1a50c,ランナウェイ シャネルズ物語,one_shot_candidate 掲載2号 JUMP-1980-22〜JUMP-1980-23
+madb_only_other_candidate,,,M230480491f,ラーマゲドン拉麺最終戦争,one_shot_candidate 掲載1号 JUMP-2002-20〜JUMP-2002-20
+madb_only_other_candidate,,,M9613fbedd4,リベンジャー 復讐者,one_shot_candidate 掲載1号 JUMP-1978-14〜JUMP-1978-14
+madb_only_other_candidate,,,Mb4499a2c39,リングで勝て!,one_shot_candidate 掲載1号 JUMP-1977-12〜JUMP-1977-12
+madb_only_other_candidate,,,M1b3893c9e5,リングの救世主 ハイブリッドレスラー船木誠勝物語,one_shot_candidate 掲載1号 JUMP-1995-02〜JUMP-1995-02
+madb_only_other_candidate,,,M5fc15cfd11,リングの竜,one_shot_candidate 掲載1号 JUMP-2001-34〜JUMP-2001-34
+madb_only_other_candidate,,,Md8c878e7cd,ルーキー悪太郎,one_shot_candidate 掲載1号 JUMP-1974-16〜JUMP-1974-16
+madb_only_other_candidate,,,M6b6981515b,レジー・ミラー物語 -ドリームチーム列伝第2弾-,one_shot_candidate 掲載2号 JUMP-1996-09〜JUMP-1996-10
+madb_only_other_candidate,,,M5b04e60824,レッツGORO,one_shot_candidate 掲載1号 JUMP-1981-31〜JUMP-1981-31
+madb_only_other_candidate,,,M4eaa28fc85,レッツゴォ!!ジャンプフェスタ2004!,one_shot_candidate 掲載1号 JUMP-2004-03〜JUMP-2004-03
+madb_only_other_candidate,,,M5a9d652388,レッツゴー!ジャンプフェスタ2003,one_shot_candidate 掲載1号 JUMP-2003-03〜JUMP-2003-03
+madb_only_other_candidate,,,M6ce2c8b305,レミちゃん,one_shot_candidate 掲載1号 JUMP-1970-35〜JUMP-1970-35
+madb_only_other_candidate,,,M4ef56cedf2,レンゴク,one_shot_candidate 掲載1号 JUMP-2012-03〜JUMP-2012-03
+madb_only_other_candidate,,,M05a704c762,レーザー発見!! -電波から光をつくった物理学者-,one_shot_candidate 掲載1号 JUMP-1992-36〜JUMP-1992-36
+madb_only_serialization_candidate,,,M8c5bdcff19,ロク郎テレ助サウンド道中記,serialization_candidate 掲載5号 JUMP-1975-38〜JUMP-1975-42
+madb_only_other_candidate,,,M4377669fde,ロザリオとバンパイア,one_shot_candidate 掲載1号 JUMP-2007-43〜JUMP-2007-43
+madb_only_other_candidate,,,M648e3ec08b,ロック・リーの青春フルパワー忍伝,unclassified 掲載4号 JUMP-2010-48〜JUMP-2014-03
+madb_only_other_candidate,,,M907d58efc5,ロボット大作戦,one_shot_candidate 掲載1号 JUMP-1975-17〜JUMP-1975-17
+madb_only_other_candidate,,,M187cb8fde4,ロマンタジーノ,one_shot_candidate 掲載1号 JUMP-1999-10〜JUMP-1999-10
+madb_only_other_candidate,,,M0c1313fdb1,ロロの旅路,one_shot_candidate 掲載1号 JUMP-1973-14〜JUMP-1973-14
+madb_only_other_candidate,,,M0f2ff3d080,ロ・マン,one_shot_candidate 掲載1号 JUMP-2001-33〜JUMP-2001-33
+madb_only_other_candidate,,,Maafd6584a6,ワイルドアドベンチャー 爆走4000マイル!!アメリカ横断冒険記,one_shot_candidate 掲載1号 JUMP-1982-14〜JUMP-1982-14
+madb_only_other_candidate,,,M5a78787d4b,ワンダー・アイランド,one_shot_candidate 掲載1号 JUMP-1978-52〜JUMP-1978-52
+madb_only_other_candidate,,,M5b9a5c534a,ワンツーキック,one_shot_candidate 掲載1号 JUMP-1978-13〜JUMP-1978-13
+madb_only_other_candidate,,,M9937fdf910,ワンパンマン,one_shot_candidate 掲載1号 JUMP-2013-51〜JUMP-2013-51
+madb_only_serialization_candidate,,,M7b28b17a23,・・・のマル秘エピソードをマンガ化!!,serialization_candidate 掲載33号 JUMP-2013-25〜JUMP-2014-28
+madb_only_other_candidate,,,Ma89d6811db,一度は 行きたい新生中国,one_shot_candidate 掲載1号 JUMP-1971-47〜JUMP-1971-47
+madb_only_other_candidate,,,Md91a6423ac,一狂はん,one_shot_candidate 掲載1号 JUMP-1978-34〜JUMP-1978-34
+madb_only_other_candidate,,,M030c3f6cfc,三派全ガキ連,one_shot_candidate 掲載1号 JUMP-1972-28〜JUMP-1972-28
+madb_only_other_candidate,,,M9267f206ea,上り特急はつかり,one_shot_candidate 掲載1号 JUMP-1977-19〜JUMP-1977-19
+madb_only_other_candidate,,,Mbdbe1cd9d0,下町弁慶,one_shot_candidate 掲載1号 JUMP-1972-51〜JUMP-1972-51
+madb_only_other_candidate,,,Ma749d4b3fe,不恋愛戦隊ハヤタ★ジョー,one_shot_candidate 掲載1号 JUMP-2007-40〜JUMP-2007-40
+madb_only_other_candidate,,,Mba574c936c,世にも不幸な男の話,one_shot_candidate 掲載1号 JUMP-1972-53〜JUMP-1972-53
+madb_only_other_candidate,,,M660bf176ac,世界しーん,one_shot_candidate 掲載1号 JUMP-2003-36〜JUMP-2003-36
+madb_only_other_candidate,,,M887cbce818,世界の黒さわ,one_shot_candidate 掲載1号 JUMP-2015-33〜JUMP-2015-33
+madb_only_other_candidate,,,M0da5e8f512,世界再戦 松坂大輔 リトルシニア物語,one_shot_candidate 掲載1号 JUMP-2000-41〜JUMP-2000-41
+madb_only_other_candidate,,,Ma51d8c0e9b,世界平和と僕 -バイトでGO-,unclassified 掲載2号 JUMP-1998-41〜JUMP-1999-41
+madb_only_other_candidate,,,M7e661c3cf6,世界遺産大戦パルテノンくん,one_shot_candidate 掲載1号 JUMP-2014-08〜JUMP-2014-08
+madb_only_other_candidate,,,Ma133f4b673,世直し伝説 世奈押郎,one_shot_candidate 掲載1号 JUMP-2009-39〜JUMP-2009-39
+madb_only_other_candidate,,,Mdeed38fcb1,世紀末リーダー外伝たけし!,unclassified 掲載2号 JUMP-1997-05〜JUMP-1997-11
+madb_only_other_candidate,,,Mf42bc779de,世紀末教習所,one_shot_candidate 掲載1号 JUMP-2000-44〜JUMP-2000-44
+madb_only_other_candidate,,,M1749b3f358,丘の上のホロ,one_shot_candidate 掲載1号 JUMP-1969-28〜JUMP-1969-28
+madb_only_other_candidate,,,M1ca46cbc9e,両さんの夏休み,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,M71556408d1,両さん・フォーエバー,one_shot_candidate 掲載1号 JUMP-2016-44〜JUMP-2016-44
+madb_only_other_candidate,,,Me4368cb62e,両津VS首領パッチ!! Jギャグオールスターズ葛飾大騒動,one_shot_candidate 掲載1号 JUMP-2006-41〜JUMP-2006-41
+madb_only_other_candidate,,,Mad488ce104,並木恵美子物語,one_shot_candidate 掲載1号 JUMP-1972-39〜JUMP-1972-39
+madb_only_other_candidate,,,Me07c40d86a,乱調ハント学,one_shot_candidate 掲載1号 JUMP-1973-20〜JUMP-1973-20
+madb_only_other_candidate,,,Me42223490f,二人はひとり,one_shot_candidate 掲載1号 JUMP-1971-11〜JUMP-1971-11
+madb_only_other_candidate,,,M45d7256852,二天の剣,one_shot_candidate 掲載1号 JUMP-1996-34〜JUMP-1996-34
+madb_only_other_candidate,,,Mca6a567ac4,五郎くん登場,one_shot_candidate 掲載1号 JUMP-1972-01〜JUMP-1972-01
+madb_only_other_candidate,,,Mca44692693,交通安全'76,one_shot_candidate 掲載1号 JUMP-1976-36〜JUMP-1976-36
+madb_only_other_candidate,,,Mabafa6f87a,人造人間ガロン,one_shot_candidate 掲載1号 JUMP-2003-46〜JUMP-2003-46
+madb_only_other_candidate,,,Ma9d405fec0,人間なんてラララ,one_shot_candidate 掲載1号 JUMP-1990-06〜JUMP-1990-06
+madb_only_other_candidate,,,M4bb1aca3bc,人間 碓氷一臣,one_shot_candidate 掲載1号 JUMP-2016-14〜JUMP-2016-14
+madb_only_other_candidate,,,M8e5b33a4d1,仁義なきクリスマスプレゼント争奪戦,one_shot_candidate 掲載2号 JUMP-2007-04〜JUMP-2007-06
+madb_only_other_candidate,,,M70af9be697,仇討ち子守唄,one_shot_candidate 掲載1号 JUMP-1970-32〜JUMP-1970-32
+madb_only_other_candidate,,,Mabc2b5ac29,今源氏物語,one_shot_candidate 掲載1号 JUMP-1980-13〜JUMP-1980-13
+madb_only_other_candidate,,,Mc54acbef70,仙人を呼ぼう,one_shot_candidate 掲載1号 JUMP-2001-43〜JUMP-2001-43
+madb_only_other_candidate,,,M08ff43e66e,任侠!!マスラオ部屋,one_shot_candidate 掲載1号 JUMP-1993-36〜JUMP-1993-36
+madb_only_other_candidate,,,M5654e86bdd,企画の趣旨を理解してない奴の為の漫画。,one_shot_candidate 掲載1号 JUMP-2016-44〜JUMP-2016-44
+madb_only_other_candidate,,,M984cef69bb,伊藤戦隊イトウレンジャー,one_shot_candidate 掲載1号 JUMP-1999-11〜JUMP-1999-11
+madb_only_other_candidate,,,M25239d8dc9,伊賀の木猿,one_shot_candidate 掲載1号 JUMP-1968-04〜JUMP-1968-04
+madb_only_other_candidate,,,M6baf658d42,伊賀丸,unclassified 掲載2号 JUMP-1968-02〜JUMP-1968-06
+madb_only_other_candidate,,,Mfde63d02a1,伝説のヒロイヤルシティー,one_shot_candidate 掲載1号 JUMP-2004-44〜JUMP-2004-44
+madb_only_other_candidate,,,M5b92a32395,伝説へのキックオフ,one_shot_candidate 掲載1号 JUMP-1998-28〜JUMP-1998-28
+madb_only_other_candidate,,,M9e2605d82a,低俗天使,one_shot_candidate 掲載1号 JUMP-1975-19〜JUMP-1975-19
+madb_only_other_candidate,,,Mde53f7651b,何かが起きる!,one_shot_candidate 掲載1号 JUMP-1970-34〜JUMP-1970-34
+madb_only_other_candidate,,,M6da446e056,例の奴等の大冒険～桃太郎編～,one_shot_candidate 掲載1号 JUMP-1995-19〜JUMP-1995-19
+madb_only_other_candidate,,,M20dd2665df,侵蝕惑星,one_shot_candidate 掲載1号 JUMP-1974-36〜JUMP-1974-36
+madb_only_other_candidate,,,Mf18f84bcc1,信魂さんいらっしゃい,one_shot_candidate 掲載1号 JUMP-2011-05〜JUMP-2011-05
+madb_only_other_candidate,,,M1c94c23513,俺たちの夕やけ,one_shot_candidate 掲載1号 JUMP-1972-27〜JUMP-1972-27
+madb_only_other_candidate,,,M9aaced7501,俺たちゃスペース野球軍!!,one_shot_candidate 掲載1号 JUMP-1999-29〜JUMP-1999-29
+madb_only_other_candidate,,,M381b5e591c,俺はボクサー,one_shot_candidate 掲載1号 JUMP-1997-22〜JUMP-1997-22
+madb_only_other_candidate,,,M17e3f78070,俺コイ!!,one_shot_candidate 掲載1号 JUMP-2013-40〜JUMP-2013-40
+madb_only_other_candidate,,,M1be531e412,偉大なる教師,one_shot_candidate 掲載1号 JUMP-2002-13〜JUMP-2002-13
+madb_only_other_candidate,,,Mab9ad6e21d,傷だらけのキーパー,one_shot_candidate 掲載1号 JUMP-1970-08〜JUMP-1970-08
+madb_only_other_candidate,,,Mc6aa973f17,傷だらけのジル,one_shot_candidate 掲載1号 JUMP-1969-03〜JUMP-1969-03
+madb_only_other_candidate,,,M11702a9bba,傷だらけの春,one_shot_candidate 掲載1号 JUMP-1970-51〜JUMP-1970-51
+madb_only_other_candidate,,,M8a5b9c325a,僕のヒーローアカデミアすまっしゅ!!,unclassified 掲載4号 JUMP-2015-49〜JUMP-2017-32
+madb_only_other_candidate,,,M197553672f,僕らはホームラン,one_shot_candidate 掲載1号 JUMP-1998-27〜JUMP-1998-27
+madb_only_other_candidate,,,Mb813c00bb7,僕らは雑には学ばない,one_shot_candidate 掲載1号 JUMP-2015-08〜JUMP-2015-08
+madb_only_other_candidate,,,Macda374a9c,優勝!高見山,one_shot_candidate 掲載1号 JUMP-1972-38〜JUMP-1972-38
+madb_only_other_candidate,,,M844fe9abb2,元妖怪ポト丸,one_shot_candidate 掲載1号 JUMP-2014-51〜JUMP-2014-51
+madb_only_other_candidate,,,M19d1b78676,兄弟の賛歌,one_shot_candidate 掲載1号 JUMP-1969-22〜JUMP-1969-22
+madb_only_other_candidate,,,Mbf6d5a8950,兄弟仁義,one_shot_candidate 掲載1号 JUMP-2004-24〜JUMP-2004-24
+madb_only_other_candidate,,,Mc6ddcca701,先生の日,one_shot_candidate 掲載1号 JUMP-1974-53〜JUMP-1974-53
+madb_only_other_candidate,,,Mcefd64ae9a,光太郎光太郎,one_shot_candidate 掲載1号 JUMP-1980-26〜JUMP-1980-26
+madb_only_other_candidate,,,Ma76e042250,全力!Tunes,one_shot_candidate 掲載1号 JUMP-2008-32〜JUMP-2008-32
+madb_only_other_candidate,,,M6d5958f700,全力マジシャン,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,M854a6d82df,全滅特攻部隊,one_shot_candidate 掲載1号 JUMP-1968-04〜JUMP-1968-04
+madb_only_other_candidate,,,M7326b7a238,公害坊や,one_shot_candidate 掲載1号 JUMP-1971-12〜JUMP-1971-12
+madb_only_other_candidate,,,Mcbb2edd408,六攻特課,one_shot_candidate 掲載1号 JUMP-2012-48〜JUMP-2012-48
+madb_only_other_candidate,,,M53dba0a4fe,出口兄弟恋愛記,one_shot_candidate 掲載1号 JUMP-1979-40〜JUMP-1979-40
+madb_only_other_candidate,,,M8dba82fb17,出発の歌,one_shot_candidate 掲載1号 JUMP-1972-31〜JUMP-1972-31
+madb_only_other_candidate,,,M689cd36ca1,出陣ナルト高校剣道部,one_shot_candidate 掲載1号 JUMP-1996-47〜JUMP-1996-47
+madb_only_other_candidate,,,M81466d501f,分割笑い,one_shot_candidate 掲載1号 JUMP-2001-36〜JUMP-2001-36
+madb_only_other_candidate,,,M5181c9adab,刑事シゲさん,one_shot_candidate 掲載1号 JUMP-2010-46〜JUMP-2010-46
+madb_only_other_candidate,,,M6aa1bd4053,刻魔師 麗,one_shot_candidate 掲載1号 JUMP-1996-36〜JUMP-1996-36
+madb_only_other_candidate,,,Mdb8cca18da,前夜祭,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,M2078e3fd92,前衛のアーチャー,one_shot_candidate 掲載1号 JUMP-2016-05〜JUMP-2016-05
+madb_only_other_candidate,,,M1c766ba89e,剣之助さま,one_shot_candidate 掲載1号 JUMP-1987-38〜JUMP-1987-38
+madb_only_other_candidate,,,M417ef1e4e4,剣客ひょっこり厄三郎,one_shot_candidate 掲載1号 JUMP-2000-50〜JUMP-2000-50
+madb_only_other_candidate,,,M4c09abe1df,劇団!インプロビゼーション,one_shot_candidate 掲載1号 JUMP-2008-50〜JUMP-2008-50
+madb_only_other_candidate,,,Me94ca69bff,勇者ドリアン,one_shot_candidate 掲載1号 JUMP-1997-51〜JUMP-1997-51
+madb_only_other_candidate,,,M89a92bc228,勇者パーティー現る,one_shot_candidate 掲載1号 JUMP-2006-34〜JUMP-2006-34
+madb_only_other_candidate,,,M109e899a3f,勇者ビッグボディ,one_shot_candidate 掲載1号 JUMP-1983-15〜JUMP-1983-15
+madb_only_other_candidate,,,Me60a814362,勇者歓迎!ドラトンホテル,one_shot_candidate 掲載1号 JUMP-2015-45〜JUMP-2015-45
+madb_only_other_candidate,,,Mb34980756e,勝って泣け!男子バレー,one_shot_candidate 掲載1号 JUMP-1972-43〜JUMP-1972-43
+madb_only_other_candidate,,,M31304c97b1,勝手にマルチ君,one_shot_candidate 掲載2号 JUMP-1995-51〜JUMP-1995-52
+madb_only_other_candidate,,,Mc54b3ffb38,勝負,one_shot_candidate 掲載1号 JUMP-1971-50〜JUMP-1971-50
+madb_only_other_candidate,,,M48abe16df4,勝負!!熱き青春の戦い,one_shot_candidate 掲載1号 JUMP-1991-16〜JUMP-1991-16
+madb_only_other_candidate,,,M71bc254923,北の海,one_shot_candidate 掲載1号 JUMP-1975-43〜JUMP-1975-43
+madb_only_other_candidate,,,M3a8e8822d1,北壁ダウンヒラー!!,one_shot_candidate 掲載1号 JUMP-1989-18〜JUMP-1989-18
+madb_only_other_candidate,,,M8911e53181,千早さんはそのままでいい,one_shot_candidate 掲載1号 JUMP-2016-03〜JUMP-2016-03
+madb_only_other_candidate,,,M019c7ac773,半見開きまんが,one_shot_candidate 掲載1号 JUMP-2015-04〜JUMP-2015-04
+madb_only_other_candidate,,,M070e17f4d9,半見開き昔話,one_shot_candidate 掲載1号 JUMP-2013-52〜JUMP-2013-52
+madb_only_other_candidate,,,M45d27d8acf,半見開き漫画,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,M58fe407a24,卒業,one_shot_candidate 掲載1号 JUMP-1985-17〜JUMP-1985-17
+madb_only_other_candidate,,,M7fe6ff0e01,南寛樹先生紹介!(のようなもの),one_shot_candidate 掲載1号 JUMP-1998-45〜JUMP-1998-45
+madb_only_other_candidate,,,M871adf6a2a,南沙織物語,one_shot_candidate 掲載1号 JUMP-1972-23〜JUMP-1972-23
+madb_only_other_candidate,,,M444683e775,原人っ子ピーター,one_shot_candidate 掲載1号 JUMP-1970-11〜JUMP-1970-11
+madb_only_other_candidate,,,M8188fdd405,双星の陰陽師,one_shot_candidate 掲載1号 JUMP-2016-18〜JUMP-2016-18
+madb_only_other_candidate,,,M2f7ca45f61,受験ワールド,one_shot_candidate 掲載1号 JUMP-1976-28〜JUMP-1976-28
+madb_only_other_candidate,,,Mc567a6fd92,受験戦士一文字解,one_shot_candidate 掲載2号 JUMP-2006-31〜JUMP-2006-32
+madb_only_other_candidate,,,Mf2793dcb3e,受験番長クソ列伝,one_shot_candidate 掲載1号 JUMP-2006-14〜JUMP-2006-14
+madb_only_other_candidate,,,M2d59e02d9c,叢鋼 -ムラハガネ-,one_shot_candidate 掲載1号 JUMP-2011-35〜JUMP-2011-35
+madb_only_other_candidate,,,Mb033a68533,司鬼道士 仙堂寺八紘,one_shot_candidate 掲載1号 JUMP-2002-37〜JUMP-2002-37
+madb_only_other_candidate,,,M1e5a3771b5,名探偵はいつもスランプ,one_shot_candidate 掲載1号 JUMP-1978-16〜JUMP-1978-16
+madb_only_other_candidate,,,M7817bda6d6,名探偵 田中一郎,one_shot_candidate 掲載1号 JUMP-2005-48〜JUMP-2005-48
+madb_only_other_candidate,,,M437404815d,君が見た地球,one_shot_candidate 掲載1号 JUMP-1997-07〜JUMP-1997-07
+madb_only_other_candidate,,,M751575b8e9,吸血の夜,one_shot_candidate 掲載1号 JUMP-1979-50〜JUMP-1979-50
+madb_only_other_candidate,,,Mb57b807c1c,周恩来物語,one_shot_candidate 掲載1号 JUMP-1972-46〜JUMP-1972-46
+madb_only_other_candidate,,,Mf31284a70e,呪いガメ,one_shot_candidate 掲載1号 JUMP-1968-05〜JUMP-1968-05
+madb_only_other_candidate,,,M88a3afa14d,呪われたアポロ13号,one_shot_candidate 掲載1号 JUMP-1970-21〜JUMP-1970-21
+madb_only_other_candidate,,,M5cf035e7fd,呪禁奇譚宮浦さん,one_shot_candidate 掲載1号 JUMP-2012-47〜JUMP-2012-47
+madb_only_other_candidate,,,Med45b0a615,命捨十郎,unclassified 掲載2号 JUMP-1968-07〜JUMP-1968-10
+madb_only_other_candidate,,,M6fa667c0e4,哀愁ヒーロー,one_shot_candidate 掲載1号 JUMP-1983-21〜JUMP-1983-21
+madb_only_other_candidate,,,Mf7d70e5837,善代官,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,M76a68a0d96,嗚呼!!毘沙門高校柔道部,one_shot_candidate 掲載1号 JUMP-1982-18〜JUMP-1982-18
+madb_only_other_candidate,,,M8fdd72fc9c,嗚呼!!毘沙門高校野球部,one_shot_candidate 掲載1号 JUMP-1981-13〜JUMP-1981-13
+madb_only_other_candidate,,,Ma3e8c09073,嗚呼桜田門,one_shot_candidate 掲載1号 JUMP-1980-11〜JUMP-1980-11
+madb_only_other_candidate,,,M8a26d493e7,嘆きのボービーマン,one_shot_candidate 掲載1号 JUMP-1976-27〜JUMP-1976-27
+madb_only_other_candidate,,,M867b594445,嘘です,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,M47591c29d2,四谷快談,one_shot_candidate 掲載1号 JUMP-1976-15〜JUMP-1976-15
+madb_only_other_candidate,,,Mba99f67ab4,土佐王,one_shot_candidate 掲載1号 JUMP-1979-19〜JUMP-1979-19
+madb_only_other_candidate,,,Me418f61c44,地獄で怒れ!,one_shot_candidate 掲載1号 JUMP-1969-20〜JUMP-1969-20
+duplicate_or_series_merge_candidate,,,Mb20cca002e,地獄先生ぬ～べ～,MADB 候補1件に Wikipedia 行が複数: p385:地獄先生ぬ〜べ〜 / p486:魔術師2
+madb_only_other_candidate,,,M421f22d9c9,地獄先生ぬ～ぼ～,one_shot_candidate 掲載1号 JUMP-1993-27〜JUMP-1993-27
+madb_only_other_candidate,,,Me7acec5a43,地獄剣,one_shot_candidate 掲載1号 JUMP-1968-01〜JUMP-1968-01
+madb_only_other_candidate,,,Me67e9dae76,地球人間テラちゃん,one_shot_candidate 掲載2号 JUMP-2016-51〜JUMP-2016-52
+madb_only_other_candidate,,,Med0df3f4ed,士魂 鉄忠左衛門の最期,one_shot_candidate 掲載2号 JUMP-1995-18〜JUMP-1995-19
+madb_only_other_candidate,,,Mc40ccef268,壱応大学付属 ソレナリ中学校,one_shot_candidate 掲載1号 JUMP-1980-42〜JUMP-1980-42
+madb_only_other_candidate,,,Mcd1183813d,夏のジャンプマルチワールド日記,one_shot_candidate 掲載1号 JUMP-1993-30〜JUMP-1993-30
+madb_only_other_candidate,,,M717e25c325,夏の朝にキャッチボールを,one_shot_candidate 掲載1号 JUMP-1999-33〜JUMP-1999-33
+madb_only_other_candidate,,,Ma5e487dc05,夏休み,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,M9d555177a5,夕日のギャグマン,one_shot_candidate 掲載1号 JUMP-1980-03〜JUMP-1980-03
+madb_only_other_candidate,,,Mc0b3b4c8af,外人部隊,one_shot_candidate 掲載1号 JUMP-1971-25〜JUMP-1971-25
+madb_only_other_candidate,,,M57bed1ba34,外道,one_shot_candidate 掲載1号 JUMP-1997-03〜JUMP-1997-03
+madb_only_other_candidate,,,Mecc3c47a1d,多摩川キングダム,one_shot_candidate 掲載1号 JUMP-2005-08〜JUMP-2005-08
+madb_only_other_candidate,,,Ma305d82562,夜店,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,Mbe8598654b,夢は無情,one_shot_candidate 掲載1号 JUMP-1970-36〜JUMP-1970-36
+madb_only_other_candidate,,,M59ee13e547,夢みるウメオちゃん,one_shot_candidate 掲載1号 JUMP-1992-15〜JUMP-1992-15
+madb_only_other_candidate,,,M0f7688b8a9,夢みる機械,one_shot_candidate 掲載1号 JUMP-1974-45〜JUMP-1974-45
+madb_only_other_candidate,,,M326e0bf3b9,夢幻導士DREAM MASTER,one_shot_candidate 掲載1号 JUMP-1993-51〜JUMP-1993-51
+madb_only_other_candidate,,,M5ab86248fa,夢泡釣団,one_shot_candidate 掲載1号 JUMP-2004-03〜JUMP-2004-03
+madb_only_other_candidate,,,M78519c21a7,大あばれアパッチ君,one_shot_candidate 掲載1号 JUMP-1968-01〜JUMP-1968-01
+madb_only_other_candidate,,,Mcd79797477,大仮面,one_shot_candidate 掲載1号 JUMP-1971-30〜JUMP-1971-30
+madb_only_other_candidate,,,Mec9b8bfefa,大喜利大会!!,one_shot_candidate 掲載1号 JUMP-1994-05〜JUMP-1994-05
+madb_only_other_candidate,,,M9cc1c28315,大宮ジェット,one_shot_candidate 掲載1号 JUMP-2005-23〜JUMP-2005-23
+madb_only_other_candidate,,,M5b05b7198f,大山岳,one_shot_candidate 掲載1号 JUMP-1970-37〜JUMP-1970-37
+madb_only_other_candidate,,,M3b24ab00c4,大挑戦,unclassified 掲載5号 JUMP-1979-30〜JUMP-1980-25
+madb_only_other_candidate,,,M369eca10f3,大攻防戦,one_shot_candidate 掲載1号 JUMP-1977-52〜JUMP-1977-52
+madb_only_other_candidate,,,M67589ca598,大衆娯楽漫画きくらげ劇場,one_shot_candidate 掲載1号 JUMP-1992-05〜JUMP-1992-05
+madb_only_other_candidate,,,Md6b1688ba1,大道芸人 稲月葉子,one_shot_candidate 掲載1号 JUMP-1998-12〜JUMP-1998-12
+madb_only_other_candidate,,,M1e01c45996,大飢饉,one_shot_candidate 掲載2号 JUMP-1981-04〜JUMP-1981-06
+madb_only_other_candidate,,,M83e669afd2,天に昇った金メダル -カール・ルイス物語-,one_shot_candidate 掲載1号 JUMP-1992-32〜JUMP-1992-32
+madb_only_other_candidate,,,M7c0bb50bf8,天下に冠たる 純愛戦,one_shot_candidate 掲載1号 JUMP-1988-28〜JUMP-1988-28
+madb_only_other_candidate,,,M916e31cd30,天使になれない,one_shot_candidate 掲載1号 JUMP-1973-36〜JUMP-1973-36
+madb_only_other_candidate,,,Ma24ce257d8,天使にエールを,one_shot_candidate 掲載1号 JUMP-2016-50〜JUMP-2016-50
+madb_only_other_candidate,,,M7f2ec4766a,天使の贈りもの,one_shot_candidate 掲載1号 JUMP-1988-34〜JUMP-1988-34
+madb_only_other_candidate,,,Mda574af1f8,天兵一番勝負,one_shot_candidate 掲載1号 JUMP-1968-10〜JUMP-1968-10
+madb_only_other_candidate,,,Mbbd386d3ea,天地真理物語,one_shot_candidate 掲載1号 JUMP-1972-24〜JUMP-1972-24
+madb_only_other_candidate,,,Mfc33bbe393,天才あかご,one_shot_candidate 掲載1号 JUMP-1973-21〜JUMP-1973-21
+madb_only_other_candidate,,,M7483ea48cf,天才アホウ,one_shot_candidate 掲載1号 JUMP-1971-47〜JUMP-1971-47
+madb_only_other_candidate,,,M90961e5edc,天才錬菌術師花市もんてろ,one_shot_candidate 掲載1号 JUMP-2008-32〜JUMP-2008-32
+madb_only_other_candidate,,,Mb97574bcf4,天杖のアルワンド,one_shot_candidate 掲載1号 JUMP-2015-09〜JUMP-2015-09
+madb_only_other_candidate,,,M219b570d4e,天狗,one_shot_candidate 掲載1号 JUMP-1992-06〜JUMP-1992-06
+madb_only_other_candidate,,,Maa8027ad3a,天狗警察,one_shot_candidate 掲載1号 JUMP-2015-29〜JUMP-2015-29
+madb_only_other_candidate,,,Mf52720061b,天駆ける男,one_shot_candidate 掲載1号 JUMP-1969-05〜JUMP-1969-05
+madb_only_other_candidate,,,M9d36bdd6f3,太陽に泳げ,one_shot_candidate 掲載1号 JUMP-1972-17〜JUMP-1972-17
+madb_only_other_candidate,,,M6f1bebfd1a,太陽の投手,one_shot_candidate 掲載1号 JUMP-1972-15〜JUMP-1972-15
+madb_only_other_candidate,,,M0f17a8d78f,太陽惑星イカルス,one_shot_candidate 掲載1号 JUMP-1975-38〜JUMP-1975-38
+madb_only_other_candidate,,,M5aef1af056,失われた兵隊 LOST SOLDIER,one_shot_candidate 掲載1号 JUMP-1975-50〜JUMP-1975-50
+madb_only_other_candidate,,,Ma5991af3b7,奇怪とんち噺 花咲一休,one_shot_candidate 掲載1号 JUMP-2010-34〜JUMP-2010-34
+madb_only_other_candidate,,,Ma317bf21e3,奇跡英雄伝ミラクルリン,unclassified 掲載2号 JUMP-2001-07〜JUMP-2001-14
+madb_only_other_candidate,,,M0e535071f8,奥間セイのツボ,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,Mc651b46d65,女子高教師,one_shot_candidate 掲載1号 JUMP-1980-47〜JUMP-1980-47
+madb_only_other_candidate,,,M533e8be563,女族ふろとかげ,one_shot_candidate 掲載1号 JUMP-1976-13〜JUMP-1976-13
+madb_only_other_candidate,,,Ma64732c67f,好敵手 室伏広治物語,one_shot_candidate 掲載1号 JUMP-2000-42〜JUMP-2000-42
+madb_only_other_candidate,,,Macf2ea3680,妖移植変異体ガロ,one_shot_candidate 掲載1号 JUMP-2016-01〜JUMP-2016-01
+madb_only_other_candidate,,,Mc385f74da6,始末屋K,one_shot_candidate 掲載1号 JUMP-2015-53〜JUMP-2015-53
+madb_only_other_candidate,,,Mb5fc3cf39a,始発,one_shot_candidate 掲載1号 JUMP-1971-37〜JUMP-1971-37
+madb_only_other_candidate,,,Mf6e0a0867c,娘入り箱,one_shot_candidate 掲載1号 JUMP-2014-49〜JUMP-2014-49
+madb_only_other_candidate,,,M738bb696a9,子どもハ天使デハナイノデス,one_shot_candidate 掲載1号 JUMP-1976-52〜JUMP-1976-52
+madb_only_other_candidate,,,M84bb08b033,子鹿ちゃん,one_shot_candidate 掲載1号 JUMP-1975-23〜JUMP-1975-23
+madb_only_other_candidate,,,M3c1a04fec8,学ちゃんとメリー,one_shot_candidate 掲載1号 JUMP-1975-20〜JUMP-1975-20
+madb_only_other_candidate,,,M935fa74a9d,学園Z【絶人】,one_shot_candidate 掲載1号 JUMP-1981-30〜JUMP-1981-30
+madb_only_other_candidate,,,M5bfd7b3808,学園のあばれん坊,one_shot_candidate 掲載1号 JUMP-1969-27〜JUMP-1969-27
+madb_only_other_candidate,,,Me86f149d11,学園ぱじゃまん,one_shot_candidate 掲載1号 JUMP-1982-17〜JUMP-1982-17
+madb_only_other_candidate,,,M5ceb3925aa,学園指令'71,one_shot_candidate 掲載1号 JUMP-1971-16〜JUMP-1971-16
+madb_only_other_candidate,,,M08610a85a1,学校,one_shot_candidate 掲載1号 JUMP-1994-21〜JUMP-1994-21
+madb_only_other_candidate,,,Mfc8281bb3b,学校処刑人,one_shot_candidate 掲載1号 JUMP-1986-29〜JUMP-1986-29
+madb_only_other_candidate,,,M49c286d43a,孫子春秋,one_shot_candidate 掲載1号 JUMP-1997-49〜JUMP-1997-49
+madb_only_other_candidate,,,M0f3bd64ae0,宇宙のSPARROW,one_shot_candidate 掲載1号 JUMP-2010-03〜JUMP-2010-03
+madb_only_other_candidate,,,Mfe1a9958aa,宇宙人と僕,one_shot_candidate 掲載1号 JUMP-2012-43〜JUMP-2012-43
+madb_only_other_candidate,,,Ma8f900523e,宇宙卓球,one_shot_candidate 掲載1号 JUMP-2010-38〜JUMP-2010-38
+madb_only_other_candidate,,,Me156b4335e,宇宙商人ポメットさん,one_shot_candidate 掲載1号 JUMP-2006-08〜JUMP-2006-08
+madb_only_other_candidate,,,M1f76c8c361,宇宙探検隊アオムラサキ号,one_shot_candidate 掲載1号 JUMP-1980-01〜JUMP-1980-01
+madb_only_other_candidate,,,Mfa434c25a9,宇宙空母ガラクター,one_shot_candidate 掲載1号 JUMP-1981-19〜JUMP-1981-19
+madb_only_other_candidate,,,M4109919639,宇宙船銀魂号,one_shot_candidate 掲載1号 JUMP-1977-48〜JUMP-1977-48
+madb_only_other_candidate,,,M61d08b5ceb,実力派エリート迅,one_shot_candidate 掲載1号 JUMP-2011-44〜JUMP-2011-44
+madb_only_other_candidate,,,Ma51b039722,実録!神輪会,unclassified 掲載3号 JUMP-1979-13〜JUMP-1981-11
+madb_only_other_candidate,,,M92d06309b1,実録市川南一丁目,one_shot_candidate 掲載1号 JUMP-1982-10〜JUMP-1982-10
+madb_only_other_candidate,,,Mbb3d0c1015,実食!ウサキチくん,special_or_project 掲載3号 JUMP-2014-45〜JUMP-2017-31
+madb_only_other_candidate,,,Me8f3e563d8,実食!悪魔の実!!,one_shot_candidate 掲載1号 JUMP-2011-17〜JUMP-2011-17
+madb_only_other_candidate,,,M29d6bd4ede,家・なき子,one_shot_candidate 掲載1号 JUMP-1995-09〜JUMP-1995-09
+madb_only_other_candidate,,,Mb1909bbc86,家庭教師エイリアン,one_shot_candidate 掲載1号 JUMP-1986-43〜JUMP-1986-43
+madb_only_other_candidate,,,Mb46c8b7543,対機装甲JUNK,one_shot_candidate 掲載1号 JUMP-1998-22〜JUMP-1998-22
+madb_only_other_candidate,,,Mf62501d531,小人の作り方,one_shot_candidate 掲載1号 JUMP-1997-19〜JUMP-1997-19
+madb_only_other_candidate,,,M910ae62e7c,小柳ルミ子物語,one_shot_candidate 掲載1号 JUMP-1972-22〜JUMP-1972-22
+madb_only_other_candidate,,,Mbdc00e76f1,少ジャンの良くん,one_shot_candidate 掲載1号 JUMP-1985-22〜JUMP-1985-22
+madb_only_other_candidate,,,M052323b4a2,少女の季節-サマー ドリーム-,one_shot_candidate 掲載1号 JUMP-1992-39〜JUMP-1992-39
+madb_only_other_candidate,,,Mc512d8d45c,少女復旧リカバリーQ,one_shot_candidate 掲載1号 JUMP-2015-34〜JUMP-2015-34
+madb_only_other_candidate,,,Mebb818a570,少年たちのいた夏 ～Melody of Jenny～,one_shot_candidate 掲載2号 JUMP-1995-28〜JUMP-1995-29
+madb_only_other_candidate,,,Mee4c9bd2e1,少年は青春が好きだった,one_shot_candidate 掲載1号 JUMP-1982-23〜JUMP-1982-23
+madb_only_other_candidate,,,M3822aa317a,少年ナンデヤネン,one_shot_candidate 掲載1号 JUMP-2014-41〜JUMP-2014-41
+madb_only_other_candidate,,,M3f354976f4,局長近藤勇,one_shot_candidate 掲載1号 JUMP-1972-21〜JUMP-1972-21
+madb_only_other_candidate,,,Mb113fe3b27,屋台王,one_shot_candidate 掲載1号 JUMP-1971-29〜JUMP-1971-29
+madb_only_other_candidate,,,M53a0e3adea,屋根裏のワルたち,one_shot_candidate 掲載1号 JUMP-1971-17〜JUMP-1971-17
+madb_only_other_candidate,,,Mf6f6a77d42,山ゆかば!,one_shot_candidate 掲載1号 JUMP-1970-43〜JUMP-1970-43
+madb_only_other_candidate,,,Ma2b3b6691c,山犬狩り,one_shot_candidate 掲載1号 JUMP-1977-20〜JUMP-1977-20
+madb_only_other_candidate,,,M11407419ed,岡崎慎司ヒストリー 一生ダイビングヘッド!!,one_shot_candidate 掲載1号 JUMP-2014-29〜JUMP-2014-29
+madb_only_other_candidate,,,Ma7649dae6d,嵐の海まっただ中,one_shot_candidate 掲載1号 JUMP-1973-22〜JUMP-1973-22
+madb_only_other_candidate,,,M466e596431,巌流島,one_shot_candidate 掲載1号 JUMP-1978-02〜JUMP-1978-02
+madb_only_other_candidate,,,M8049925702,左門くんは舎弟,one_shot_candidate 掲載1号 JUMP-2016-44〜JUMP-2016-44
+madb_only_other_candidate,,,M369ebbd194,巨人のベン,one_shot_candidate 掲載1号 JUMP-1971-34〜JUMP-1971-34
+madb_only_other_candidate,,,M935b334df5,師匠とぼく,one_shot_candidate 掲載1号 JUMP-2004-51〜JUMP-2004-51
+madb_only_other_candidate,,,M3a7a830d46,帰ってきたっ!新米婦警キルコさん,one_shot_candidate 掲載1号 JUMP-2013-37〜JUMP-2013-37
+madb_only_other_candidate,,,Mb1ef193fa0,帰ってきた地獄戦士 魔王,one_shot_candidate 掲載1号 JUMP-1995-18〜JUMP-1995-18
+madb_only_other_candidate,,,Mda618310dc,平凡太郎の奇跡,one_shot_candidate 掲載1号 JUMP-1991-15〜JUMP-1991-15
+madb_only_other_candidate,,,M5a331a3377,平成GAGフェスティバル,one_shot_candidate 掲載1号 JUMP-1991-03〜JUMP-1991-03
+madb_only_other_candidate,,,Mbe0ad54da9,年寄への道,one_shot_candidate 掲載1号 JUMP-1977-51〜JUMP-1977-51
+madb_only_other_candidate,,,Mba34162c4b,幸せの探し方,one_shot_candidate 掲載1号 JUMP-1994-39〜JUMP-1994-39
+madb_only_other_candidate,,,Mb0911bdf6a,幻獣医トテク,one_shot_candidate 掲載1号 JUMP-2015-39〜JUMP-2015-39
+madb_only_other_candidate,,,M29e67ace9d,幼年猿飛佐助,one_shot_candidate 掲載1号 JUMP-1971-02〜JUMP-1971-02
+madb_only_other_candidate,,,M25c607fd61,廃人20面チョ,one_shot_candidate 掲載1号 JUMP-1973-13〜JUMP-1973-13
+madb_only_other_candidate,,,M9d89965354,式神トワイライトデイズ,one_shot_candidate 掲載1号 JUMP-2014-28〜JUMP-2014-28
+madb_only_other_candidate,,,M097af11f72,弱虫ジャッカル,one_shot_candidate 掲載1号 JUMP-1971-45〜JUMP-1971-45
+madb_only_other_candidate,,,M6fc2606014,彼女が家にきた日,one_shot_candidate 掲載1号 JUMP-1986-42〜JUMP-1986-42
+madb_only_other_candidate,,,M47e43ef9f5,彼女の告白,one_shot_candidate 掲載1号 JUMP-1995-44〜JUMP-1995-44
+madb_only_other_candidate,,,Mc954eeb514,征次郎の道,one_shot_candidate 掲載1号 JUMP-2005-09〜JUMP-2005-09
+madb_only_other_candidate,,,M6388a1947c,後夜祭,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,Md345eee1d5,復讐のチャレンジャー,one_shot_candidate 掲載1号 JUMP-1982-17〜JUMP-1982-17
+madb_only_other_candidate,,,M6cc3e4ddc6,微塵虎兄さん,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,M481e547b1a,心,one_shot_candidate 掲載1号 JUMP-1970-36〜JUMP-1970-36
+madb_only_other_candidate,,,Mcbf4b7f46c,心の求道者-史上最強のカラテ家 アンディ・フグ物語-,one_shot_candidate 掲載1号 JUMP-1995-01〜JUMP-1995-01
+madb_only_other_candidate,,,Mf247d909d1,心理捜査官 三島清人,one_shot_candidate 掲載1号 JUMP-1995-35〜JUMP-1995-35
+madb_only_other_candidate,,,Maf90611f22,心霊スポット,one_shot_candidate 掲載1号 JUMP-2009-37〜JUMP-2009-37
+madb_only_other_candidate,,,M0ff11ae8c3,必殺!学園救助隊キャラクター,one_shot_candidate 掲載1号 JUMP-1992-25〜JUMP-1992-25
+madb_only_other_candidate,,,Me91bb238ba,必殺のクロスカウンター,one_shot_candidate 掲載1号 JUMP-1969-26〜JUMP-1969-26
+madb_only_other_candidate,,,M7a77d8129d,必殺動物部,one_shot_candidate 掲載1号 JUMP-2007-30〜JUMP-2007-30
+madb_only_other_candidate,,,Mf66c572a9d,忌の重倶郎,one_shot_candidate 掲載1号 JUMP-2017-07〜JUMP-2017-07
+madb_only_other_candidate,,,Ma58a687595,忍者とお侍さん,one_shot_candidate 掲載1号 JUMP-1978-29〜JUMP-1978-29
+madb_only_other_candidate,,,Md209d6cf6d,忍者学級,one_shot_candidate 掲載1号 JUMP-1968-11〜JUMP-1968-11
+madb_only_other_candidate,,,M3b2343ff57,忍者総合学院IGA!,unclassified 掲載2号 JUMP-1996-32〜JUMP-1998-09
+madb_only_other_candidate,,,M7495ed6b43,忍者部隊ゲンバリング・ボイ,one_shot_candidate 掲載1号 JUMP-1998-22〜JUMP-1998-22
+madb_only_other_candidate,,,Me0bd6e5111,快かいナオンちゃん,one_shot_candidate 掲載1号 JUMP-1978-35〜JUMP-1978-35
+madb_only_other_candidate,,,Me392d3722f,快心少年エム!!,unclassified 掲載2号 JUMP-1994-31〜JUMP-1995-07
+madb_only_other_candidate,,,M870f19e837,怒りのボウラー,one_shot_candidate 掲載1号 JUMP-1972-36〜JUMP-1972-36
+madb_only_other_candidate,,,Mc3ea478edf,怒りのボクサー,one_shot_candidate 掲載1号 JUMP-1968-08〜JUMP-1968-08
+madb_only_other_candidate,,,M693d16983f,怒りの剣,one_shot_candidate 掲載1号 JUMP-1969-25〜JUMP-1969-25
+madb_only_other_candidate,,,Me9c37a5c31,怨霊英雄物語,one_shot_candidate 掲載1号 JUMP-2002-52〜JUMP-2002-52
+madb_only_other_candidate,,,Mcdf29e91a7,怪人ゲジゲジ魔王,one_shot_candidate 掲載1号 JUMP-1974-15〜JUMP-1974-15
+madb_only_other_candidate,,,M142d370d11,怪奇コンビネィション,one_shot_candidate 掲載1号 JUMP-2013-40〜JUMP-2013-40
+madb_only_other_candidate,,,M3f081973aa,怪物サッシー,one_shot_candidate 掲載1号 JUMP-1976-38〜JUMP-1976-38
+madb_only_other_candidate,,,Mc4ecf34319,怪盗COLT,one_shot_candidate 掲載1号 JUMP-2002-12〜JUMP-2002-12
+madb_only_other_candidate,,,Mbcec93101b,怪盗ルーパン獄中記,one_shot_candidate 掲載1号 JUMP-1973-28〜JUMP-1973-28
+madb_only_other_candidate,,,Mbdf01185fb,怪盗銃士,one_shot_candidate 掲載1号 JUMP-2005-14〜JUMP-2005-14
+madb_only_other_candidate,,,Ma9ae4ec231,怪童のひびき,one_shot_candidate 掲載1号 JUMP-1969-02〜JUMP-1969-02
+madb_only_other_candidate,,,Mda2f1f3f6a,恋するチーク・ドッグ,one_shot_candidate 掲載1号 JUMP-1982-19〜JUMP-1982-19
+madb_only_other_candidate,,,Md6018654a3,恋の神様,one_shot_candidate 掲載1号 JUMP-2007-20〜JUMP-2007-20
+madb_only_other_candidate,,,M0daf263b25,恋人ください,one_shot_candidate 掲載1号 JUMP-1977-40〜JUMP-1977-40
+madb_only_other_candidate,,,Mbb568ec937,恋愛配達人ぽすお,one_shot_candidate 掲載1号 JUMP-2016-08〜JUMP-2016-08
+madb_only_other_candidate,,,M62c7c0a394,恋愛銀河区石川荘,one_shot_candidate 掲載1号 JUMP-2012-46〜JUMP-2012-46
+madb_only_other_candidate,,,M1eabbc91c9,恐るべき子どもたち,one_shot_candidate 掲載1号 JUMP-1977-21〜JUMP-1977-21
+madb_only_other_candidate,,,M58ca32f580,恐怖のビーチ,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,Mec7050e7ec,恵太二人,one_shot_candidate 掲載1号 JUMP-1993-12〜JUMP-1993-12
+madb_only_other_candidate,,,Meab275dafb,悪たれ騎士道,one_shot_candidate 掲載1号 JUMP-1975-15〜JUMP-1975-15
+madb_only_other_candidate,,,M1524965f90,悪ジャリ騎士団【ナイツ】,one_shot_candidate 掲載1号 JUMP-1973-52〜JUMP-1973-52
+madb_only_other_candidate,,,Mc19646ac31,悪友二匹,one_shot_candidate 掲載1号 JUMP-1970-36〜JUMP-1970-36
+madb_only_other_candidate,,,M5b438fc551,悪友伝,one_shot_candidate 掲載1号 JUMP-1969-21〜JUMP-1969-21
+madb_only_other_candidate,,,Meedb595cdf,悪友野郎,one_shot_candidate 掲載1号 JUMP-1970-30〜JUMP-1970-30
+madb_only_other_candidate,,,Me63d7fb1eb,悪魔のメムメムちゃん,one_shot_candidate 掲載1号 JUMP-2016-49〜JUMP-2016-49
+madb_only_other_candidate,,,Ma47fc54be4,悪魔の救世主,one_shot_candidate 掲載1号 JUMP-1977-43〜JUMP-1977-43
+madb_only_other_candidate,,,Mb256390a8c,惑星 特捜野郎 銀次,one_shot_candidate 掲載1号 JUMP-1993-24〜JUMP-1993-24
+madb_only_other_candidate,,,Ma63559929f,惨事のおやつ,one_shot_candidate 掲載1号 JUMP-1990-30〜JUMP-1990-30
+madb_only_other_candidate,,,Mda1b4403cb,想いよ届け ～物理的には届かない～,one_shot_candidate 掲載1号 JUMP-2017-31〜JUMP-2017-31
+madb_only_other_candidate,,,Mccd1f62588,愛すれどせつなく,one_shot_candidate 掲載1号 JUMP-1974-14〜JUMP-1974-14
+madb_only_other_candidate,,,M168c179622,愛のKOパンチ,one_shot_candidate 掲載1号 JUMP-1979-10〜JUMP-1979-10
+madb_only_other_candidate,,,Mafadef6ff4,愛の疾走,one_shot_candidate 掲載1号 JUMP-1976-11〜JUMP-1976-11
+madb_only_other_candidate,,,Maf39280f75,愛犬コースケ,one_shot_candidate 掲載1号 JUMP-1979-15〜JUMP-1979-15
+madb_only_other_candidate,,,Me91539a830,憂鬱サッカーダンス,one_shot_candidate 掲載1号 JUMP-1999-01〜JUMP-1999-01
+madb_only_other_candidate,,,M212c5e3c7b,或美野中学2年C組 竹田君 ～featuring SETSUCO～,one_shot_candidate 掲載1号 JUMP-2007-03〜JUMP-2007-03
+madb_only_other_candidate,,,Me915f3ce59,戦国バショウ,one_shot_candidate 掲載1号 JUMP-2010-39〜JUMP-2010-39
+madb_only_other_candidate,,,Mbcde6a29a2,戦国ベースボール,one_shot_candidate 掲載1号 JUMP-2017-16〜JUMP-2017-16
+madb_only_other_candidate,,,Mc08a56997a,手,one_shot_candidate 掲載1号 JUMP-1968-01〜JUMP-1968-01
+madb_only_other_candidate,,,M1bd4c529b6,手塚賞/赤塚賞,unclassified 掲載4号 JUMP-2006-27〜JUMP-2015-10
+madb_only_other_candidate,,,M480ab69e75,抜絵道士,one_shot_candidate 掲載1号 JUMP-1995-33〜JUMP-1995-33
+madb_only_other_candidate,,,Ma92b59122b,抱きしめて!ベースボールラブ,unclassified 掲載3号 JUMP-2001-49〜JUMP-2002-48
+madb_only_other_candidate,,,Ma5187b82f4,抱きしムェタイ!,unclassified 掲載2号 JUMP-2010-14〜JUMP-2010-27
+madb_only_other_candidate,,,M99fbcd56f4,拍子木の歌,one_shot_candidate 掲載1号 JUMP-1972-33〜JUMP-1972-33
+madb_only_other_candidate,,,M7311b3917f,拝啓 運命の人,one_shot_candidate 掲載1号 JUMP-2014-42〜JUMP-2014-42
+madb_only_other_candidate,,,M771b105ceb,拳侠闘士フィストマン,one_shot_candidate 掲載1号 JUMP-1998-37〜JUMP-1998-37
+madb_only_other_candidate,,,M9c3cb7aa9b,拳闘王ゴッドフェニックス順平,one_shot_candidate 掲載1号 JUMP-1991-06〜JUMP-1991-06
+madb_only_other_candidate,,,M5411309035,挑戦!!漫画賞,one_shot_candidate 掲載1号 JUMP-1975-09〜JUMP-1975-09
+madb_only_other_candidate,,,M7b607f7951,撃ちてし止まむ,one_shot_candidate 掲載1号 JUMP-1973-31〜JUMP-1973-31
+madb_only_other_candidate,,,M5cae6452ac,改造人間ロギィ,one_shot_candidate 掲載1号 JUMP-2011-08〜JUMP-2011-08
+madb_only_other_candidate,,,M62a9d70bd6,攻・守!-KOSHU- MY FRIEND/OUR DREAM,one_shot_candidate 掲載2号 JUMP-1998-24〜JUMP-1998-25
+madb_only_other_candidate,,,Mde5f195012,放課後アイドル,one_shot_candidate 掲載1号 JUMP-2012-39〜JUMP-2012-39
+madb_only_other_candidate,,,Mb9c82609c0,放課後オブ・ザ・デッド,one_shot_candidate 掲載1号 JUMP-2014-09〜JUMP-2014-09
+madb_only_other_candidate,,,Mc44e7f7d89,教授百々目木,one_shot_candidate 掲載1号 JUMP-2004-34〜JUMP-2004-34
+madb_only_other_candidate,,,Mac2078f75e,文明のひにく,one_shot_candidate 掲載1号 JUMP-1983-51〜JUMP-1983-51
+madb_only_other_candidate,,,M706c00e278,新こちら葛飾区亀有公園前派出所,one_shot_candidate 掲載1号 JUMP-1990-18〜JUMP-1990-18
+madb_only_other_candidate,,,M0d624350c4,新たなるホライズン,one_shot_candidate 掲載1号 JUMP-2015-32〜JUMP-2015-32
+madb_only_other_candidate,,,Md60fc23789,新・沖田はつらいよ ～空次郎サラダ記念日～,one_shot_candidate 掲載1号 JUMP-2006-12〜JUMP-2006-12
+madb_only_other_candidate,,,M6c6e18d1ed,新世紀忍者外伝 服部さん,one_shot_candidate 掲載1号 JUMP-2006-33〜JUMP-2006-33
+madb_only_other_candidate,,,Mf280cd3a3a,新型花火,one_shot_candidate 掲載1号 JUMP-2009-37〜JUMP-2009-37
+madb_only_other_candidate,,,M34310a3dc1,新幹線パニック,one_shot_candidate 掲載1号 JUMP-1976-17〜JUMP-1976-17
+madb_only_other_candidate,,,M5d51b56e5f,新米刑事,one_shot_candidate 掲載1号 JUMP-1969-22〜JUMP-1969-22
+madb_only_serialization_candidate,,,M5d408e7edd,新読者ページ,serialization_candidate 掲載5号 JUMP-2015-14〜JUMP-2015-18
+madb_only_other_candidate,,,M8a534bb522,旅の達人,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,M46afb76a1e,旗日なふたり,one_shot_candidate 掲載1号 JUMP-1985-38〜JUMP-1985-38
+madb_only_other_candidate,,,Mf10d6ab525,旗本用心棒,one_shot_candidate 掲載1号 JUMP-1968-05〜JUMP-1968-05
+madb_only_other_candidate,,,M5f6a51c701,日の丸ひろしのお教えしましょう!!,one_shot_candidate 掲載1号 JUMP-2001-13〜JUMP-2001-13
+madb_only_other_candidate,,,Mbabf0de258,日ペンの美子ちゃん,unclassified 掲載77号 JUMP-1974-34〜JUMP-1988-30
+madb_only_other_candidate,,,M410f9ba4be,日本ヒッチャカメッチャカ家族,one_shot_candidate 掲載1号 JUMP-1970-41〜JUMP-1970-41
+madb_only_other_candidate,,,Mba48fcf6c2,日本一の漫画家はだれだ!?,one_shot_candidate 掲載1号 JUMP-1974-06〜JUMP-1974-06
+madb_only_other_candidate,,,M9f34396221,日本代表、世界と戦う!!ファンタジスタ、決めろGOAL!!,one_shot_candidate 掲載1号 JUMP-2006-28〜JUMP-2006-28
+madb_only_other_candidate,,,M9166806b0f,日本列島異常なし・・・,one_shot_candidate 掲載1号 JUMP-1984-04〜JUMP-1984-04
+madb_only_other_candidate,,,M28cf0b999a,早朝マラソン大暴走,one_shot_candidate 掲載1号 JUMP-1979-29〜JUMP-1979-29
+madb_only_other_candidate,,,M488591645c,昆蟲採集,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,Mf9ebc52e71,明るい人,one_shot_candidate 掲載1号 JUMP-2013-16〜JUMP-2013-16
+madb_only_other_candidate,,,M9467a62625,明治百機八匣譚 DENGI,one_shot_candidate 掲載1号 JUMP-2009-35〜JUMP-2009-35
+madb_only_other_candidate,,,M92ae747cc7,星,one_shot_candidate 掲載1号 JUMP-1980-30〜JUMP-1980-30
+madb_only_other_candidate,,,M808d8440cb,星とダイヤモンド,one_shot_candidate 掲載1号 JUMP-1978-32〜JUMP-1978-32
+madb_only_other_candidate,,,M1c656b1d24,星と刀とつむじ風,one_shot_candidate 掲載1号 JUMP-1968-03〜JUMP-1968-03
+madb_only_other_candidate,,,M1ce829fc47,星十二学暴,one_shot_candidate 掲載1号 JUMP-2004-31〜JUMP-2004-31
+madb_only_other_candidate,,,Mc85f9050d6,映画監督水野くん 撮影快調!!,one_shot_candidate 掲載1号 JUMP-1999-09〜JUMP-1999-09
+madb_only_other_candidate,,,Mc68df6272c,春爛漫,unclassified 掲載2号 JUMP-1979-14〜JUMP-1980-15
+madb_only_other_candidate,,,M2c5b80ee0d,昴,one_shot_candidate 掲載1号 JUMP-1983-11〜JUMP-1983-11
+madb_only_other_candidate,,,M98666d4dab,時空無頼漢,one_shot_candidate 掲載1号 JUMP-1982-33〜JUMP-1982-33
+madb_only_other_candidate,,,Maa9f8e79c0,暁の狩人,one_shot_candidate 掲載1号 JUMP-1976-28〜JUMP-1976-28
+madb_only_other_candidate,,,M823089517c,暗闇にドッキリ,one_shot_candidate 掲載1号 JUMP-2002-43〜JUMP-2002-43
+madb_only_other_candidate,,,M3984166b60,暴れん坊万々歳,one_shot_candidate 掲載1号 JUMP-1993-12〜JUMP-1993-12
+madb_only_other_candidate,,,Mfd676bddf8,暴走特急 山手外回り,one_shot_candidate 掲載1号 JUMP-2004-19〜JUMP-2004-19
+madb_only_other_candidate,,,Mf518e2797a,最強!!新春恒例 GAG4コマ大会,one_shot_candidate 掲載1号 JUMP-1997-05〜JUMP-1997-05
+madb_only_other_candidate,,,M307ff6f0c5,最強ジャンプ3周年!!,one_shot_candidate 掲載1号 JUMP-2015-02〜JUMP-2015-02
+madb_only_other_candidate,,,Mf3a3099c01,最強ヒーローがやってきた!!チョッパーマン,one_shot_candidate 掲載1号 JUMP-2012-24〜JUMP-2012-24
+madb_only_other_candidate,,,Mc4f4e64d84,最強ボスザル伝アラシ!!!,special_or_project 掲載2号 JUMP-2016-33〜JUMP-2017-31
+madb_only_other_candidate,,,M7c1f261f8c,最後の実録!!神輪会,one_shot_candidate 掲載1号 JUMP-1983-19〜JUMP-1983-19
+madb_only_other_candidate,,,Mdb8322943e,最後の狙撃兵,one_shot_candidate 掲載1号 JUMP-1977-10〜JUMP-1977-10
+madb_only_other_candidate,,,Mc106d51af3,月・水・金はスイミング,one_shot_candidate 掲載1号 JUMP-2011-10〜JUMP-2011-10
+madb_only_other_candidate,,,M3977a236f9,月光のアルカディア,one_shot_candidate 掲載1号 JUMP-2017-15〜JUMP-2017-15
+madb_only_other_candidate,,,Ma8734b9625,月形半平チャン,one_shot_candidate 掲載1号 JUMP-1970-12〜JUMP-1970-12
+madb_only_other_candidate,,,M781cd1c8f1,月華美人,one_shot_candidate 掲載1号 JUMP-2000-51〜JUMP-2000-51
+madb_only_other_candidate,,,M24cd6b01ae,有毒の源,one_shot_candidate 掲載1号 JUMP-1994-25〜JUMP-1994-25
+madb_only_other_candidate,,,Mf4ef2fdb44,未来からきた御先祖さま,one_shot_candidate 掲載1号 JUMP-1976-02〜JUMP-1976-02
+madb_only_other_candidate,,,M7ec7c0d36e,未来への跳躍～長浜洋次郎物語～,one_shot_candidate 掲載1号 JUMP-2014-22〜JUMP-2014-22
+madb_only_other_candidate,,,Me955948dbf,未熟仙,one_shot_candidate 掲載1号 JUMP-2005-31〜JUMP-2005-31
+madb_only_other_candidate,,,Mcbbcce39e5,本当にはなかったし別に怖くもない話,one_shot_candidate 掲載1号 JUMP-2014-43〜JUMP-2014-43
+madb_only_other_candidate,,,Mf6de7b4119,朱魔罹-シュマリ-,one_shot_candidate 掲載1号 JUMP-1992-13〜JUMP-1992-13
+madb_only_other_candidate,,,M7690919971,東京の青い空,one_shot_candidate 掲載1号 JUMP-1977-15〜JUMP-1977-15
+madb_only_other_candidate,,,M1f6d8c4107,東京喰種 トーキョーグール,one_shot_candidate 掲載1号 JUMP-2014-31〜JUMP-2014-31
+madb_only_other_candidate,,,M48d532b2b5,東京深川三代目,unclassified 掲載2号 JUMP-1987-37〜JUMP-1988-29
+madb_only_other_candidate,,,M50d54d1e87,柴又戒厳令,one_shot_candidate 掲載1号 JUMP-1979-12〜JUMP-1979-12
+madb_only_other_candidate,,,M8dadb61cc5,格闘パニック,one_shot_candidate 掲載1号 JUMP-1980-16〜JUMP-1980-16
+madb_only_other_candidate,,,M12b8e9f8ff,格闘職人アウディ,unclassified 掲載2号 JUMP-1996-43〜JUMP-2001-14
+madb_only_other_candidate,,,Md7c6154713,桃太郎の海,one_shot_candidate 掲載1号 JUMP-2002-01〜JUMP-2002-01
+madb_only_other_candidate,,,Meb224138db,桐野佐亜子と仲間たち,one_shot_candidate 掲載2号 JUMP-2004-19〜JUMP-2004-20
+madb_only_other_candidate,,,Md09de59eba,桜の花咲くころ,one_shot_candidate 掲載1号 JUMP-1993-03〜JUMP-1993-03
+madb_only_other_candidate,,,M6be495f400,桜ノ花サイタ?,one_shot_candidate 掲載1号 JUMP-1979-15〜JUMP-1979-15
+madb_only_other_candidate,,,M4e359974a9,楓パープル,one_shot_candidate 掲載1号 JUMP-1988-32〜JUMP-1988-32
+madb_only_other_candidate,,,M528ef2ff3e,榊原くん地震の巻,one_shot_candidate 掲載1号 JUMP-1977-45〜JUMP-1977-45
+madb_only_other_candidate,,,M32314472d7,機動球児リベラ ～ベンチがアホやから～,one_shot_candidate 掲載1号 JUMP-2007-13〜JUMP-2007-13
+madb_only_other_candidate,,,M089bd9fa17,機動球児山田 ～めぐりあい稲木～,one_shot_candidate 掲載2号 JUMP-2004-32〜JUMP-2004-33
+madb_only_other_candidate,,,Mbae6397422,櫻ノ園学園 じょそうッコクラブ,one_shot_candidate 掲載1号 JUMP-1994-21〜JUMP-1994-21
+madb_only_other_candidate,,,Mf5e005fc90,正月休みと仲間たち,one_shot_candidate 掲載1号 JUMP-1979-03〜JUMP-1979-03
+madb_only_other_candidate,,,Mf5103b0027,武装ポーカー,one_shot_candidate 掲載1号 JUMP-1981-01〜JUMP-1981-01
+madb_only_other_candidate,,,M3fbb01ce5e,死にかけ戦士!!痩身マン,one_shot_candidate 掲載1号 JUMP-2010-11〜JUMP-2010-11
+madb_only_other_candidate,,,M66772130a4,死神に乾杯!,one_shot_candidate 掲載1号 JUMP-1988-37〜JUMP-1988-37
+madb_only_other_candidate,,,Mf775fb5dde,死線突破,one_shot_candidate 掲載1号 JUMP-1968-09〜JUMP-1968-09
+madb_only_other_candidate,,,M0ac9d3b8cb,残りの一匹,one_shot_candidate 掲載1号 JUMP-1973-30〜JUMP-1973-30
+madb_only_other_candidate,,,M3ee4e8583d,殺し屋がやってきた!,one_shot_candidate 掲載1号 JUMP-1972-46〜JUMP-1972-46
+madb_only_other_candidate,,,Mab50eb530c,殺し屋も笑う,one_shot_candidate 掲載1号 JUMP-1991-05〜JUMP-1991-05
+madb_only_other_candidate,,,Mbfcb0b466c,殺し屋ドミノ,one_shot_candidate 掲載1号 JUMP-2016-02〜JUMP-2016-02
+madb_only_other_candidate,,,Mc58d26dc51,殺せんせーQ[クエスト],unclassified 掲載7号 JUMP-2016-01〜JUMP-2017-14
+madb_only_other_candidate,,,M423cc2c025,殺陣師二代,one_shot_candidate 掲載1号 JUMP-1973-15〜JUMP-1973-15
+madb_only_other_candidate,,,M51a432a1f0,毎日まつりクン!,one_shot_candidate 掲載1号 JUMP-1983-52〜JUMP-1983-52
+madb_only_other_candidate,,,M4e4467e4f9,気まぐれ❤アーティスト,one_shot_candidate 掲載1号 JUMP-1980-19〜JUMP-1980-19
+madb_only_other_candidate,,,M9f236d1dc5,氷の国のナターシャ NATASSIA,one_shot_candidate 掲載1号 JUMP-1988-13〜JUMP-1988-13
+madb_only_other_candidate,,,M2762b01886,氷上布武,one_shot_candidate 掲載1号 JUMP-2013-06〜JUMP-2013-06
+madb_only_other_candidate,,,M6bbc142c04,氷姫奇譚,one_shot_candidate 掲載1号 JUMP-2006-04〜JUMP-2006-04
+madb_only_other_candidate,,,M0d18f75b5f,氷河時代,one_shot_candidate 掲載1号 JUMP-1969-14〜JUMP-1969-14
+madb_only_other_candidate,,,Me5582e34c8,永久不滅デビルポイント,one_shot_candidate 掲載1号 JUMP-2014-18〜JUMP-2014-18
+madb_only_other_candidate,,,M1002f573b1,永遠のアンカー,one_shot_candidate 掲載1号 JUMP-1972-32〜JUMP-1972-32
+madb_only_other_candidate,,,M2c37f1cb98,河童レボリューション 踊れ!カッパステップ,unclassified 掲載3号 JUMP-1998-30〜JUMP-1998-32
+madb_only_other_candidate,,,M5828af83ef,泣きドクロ,one_shot_candidate 掲載1号 JUMP-1968-06〜JUMP-1968-06
+madb_only_other_candidate,,,Mdba528b04e,泣くな!兵吉,one_shot_candidate 掲載1号 JUMP-1970-18〜JUMP-1970-18
+madb_only_other_candidate,,,Mf865f79c8b,泣くな大将,one_shot_candidate 掲載1号 JUMP-1971-03〜JUMP-1971-03
+madb_only_other_candidate,,,M229c504ec4,注意を守って楽しく!!ジャンプフェスタ2000,one_shot_candidate 掲載2号 JUMP-2000-01〜JUMP-2000-02
+madb_only_other_candidate,,,M94babc32ad,流しそうめん職人,one_shot_candidate 掲載1号 JUMP-2009-37〜JUMP-2009-37
+madb_only_other_candidate,,,M874c9dccca,流れ拳士,one_shot_candidate 掲載1号 JUMP-1981-24〜JUMP-1981-24
+madb_only_other_candidate,,,Meacd295e0f,海野球ビキニ軍,one_shot_candidate 掲載1号 JUMP-1973-19〜JUMP-1973-19
+madb_only_other_candidate,,,Md497b3f7a9,涙の極点,one_shot_candidate 掲載1号 JUMP-1969-04〜JUMP-1969-04
+madb_only_other_candidate,,,Md382b3b04e,涙の追手,one_shot_candidate 掲載1号 JUMP-1968-03〜JUMP-1968-03
+madb_only_other_candidate,,,M8519105a4d,清と金色,one_shot_candidate 掲載1号 JUMP-1969-23〜JUMP-1969-23
+madb_only_other_candidate,,,M0c3122ee1a,清丸参上!,one_shot_candidate 掲載1号 JUMP-1974-03〜JUMP-1974-03
+madb_only_other_candidate,,,M696730551c,温泉街のメデューサ,one_shot_candidate 掲載1号 JUMP-2015-28〜JUMP-2015-28
+madb_only_other_candidate,,,M3116dd9414,湖賊,one_shot_candidate 掲載1号 JUMP-2004-47〜JUMP-2004-47
+madb_only_other_candidate,,,M839e605487,漫画ちゃんという名の少年,one_shot_candidate 掲載1号 JUMP-1973-50〜JUMP-1973-50
+madb_only_other_candidate,,,M9cbd3e1e13,漫画ドリフターズ＋ヤングおー!おー!,one_shot_candidate 掲載1号 JUMP-1972-29〜JUMP-1972-29
+madb_only_other_candidate,,,M561b61835a,漫画家日記,one_shot_candidate 掲載1号 JUMP-1972-50〜JUMP-1972-50
+madb_only_other_candidate,,,Mea340d14da,激辛!カレー王子,unclassified 掲載3号 JUMP-2013-01〜JUMP-2014-45
+madb_only_other_candidate,,,M1b175d4a39,瀬戸際少年野球団,one_shot_candidate 掲載1号 JUMP-1987-25〜JUMP-1987-25
+madb_only_other_candidate,,,M80cda9c3f2,灰色高官を追え,one_shot_candidate 掲載1号 JUMP-1976-48〜JUMP-1976-48
+madb_only_other_candidate,,,M6413ef4c99,照元法師絵伝,one_shot_candidate 掲載1号 JUMP-1999-28〜JUMP-1999-28
+madb_only_other_candidate,,,M3a0cd8e12a,熱球の果てに・・・,one_shot_candidate 掲載1号 JUMP-1976-05〜JUMP-1976-05
+madb_only_other_candidate,,,M79a72021e7,熱球兄弟,one_shot_candidate 掲載1号 JUMP-1979-21〜JUMP-1979-21
+madb_only_other_candidate,,,Mf6028db214,熱血新入りモンモン物語,one_shot_candidate 掲載1号 JUMP-1994-47〜JUMP-1994-47
+madb_only_other_candidate,,,M46de46c0dd,燃えよ!!若きライバル,one_shot_candidate 掲載1号 JUMP-1980-48〜JUMP-1980-48
+madb_only_other_candidate,,,M08a9d534b0,燃えよ!サイ・ジャックD!!,one_shot_candidate 掲載1号 JUMP-2016-02〜JUMP-2016-02
+madb_only_serialization_candidate,,,Mb7fe13dcf5,燃える!お兄さん2,serialization_candidate 掲載22号 JUMP-1991-11〜JUMP-1991-34
+madb_only_serialization_candidate,,,M39add22917,爆発!宇宙クマさん タータ・ベア,serialization_candidate 掲載7号 JUMP-1992-05〜JUMP-1992-24
+madb_only_other_candidate,,,M15a891307f,爆笑妖怪めらりにょん,one_shot_candidate 掲載1号 JUMP-2006-20〜JUMP-2006-20
+madb_only_serialization_candidate,,,M4733534f23,爆裂1コマ漫画,serialization_candidate 掲載44号 JUMP-2012-01〜JUMP-2012-52
+madb_only_other_candidate,,,M1268a70f35,爆裂給食当番ランチくん,one_shot_candidate 掲載2号 JUMP-1998-40〜JUMP-1998-41
+madb_only_other_candidate,,,Ma171ef0015,爆裂非常勤講師ビッグバン,one_shot_candidate 掲載1号 JUMP-2006-03〜JUMP-2006-03
+madb_only_other_candidate,,,M7b483effbe,爆走!!まんがロード,one_shot_candidate 掲載1号 JUMP-2002-06〜JUMP-2002-06
+madb_only_other_candidate,,,Mcb46440eb0,父の耳 -オン ザ ティ-,one_shot_candidate 掲載1号 JUMP-1992-09〜JUMP-1992-09
+madb_only_other_candidate,,,M4c28921a69,父帰る!,one_shot_candidate 掲載1号 JUMP-1975-34〜JUMP-1975-34
+madb_only_other_candidate,,,Mab24126598,特別国家公務員改造者対策課 田中誠司,one_shot_candidate 掲載1号 JUMP-2016-42〜JUMP-2016-42
+madb_only_other_candidate,,,Mbf0a228ffe,犬士ヒムカ,one_shot_candidate 掲載1号 JUMP-2001-16〜JUMP-2001-16
+madb_only_other_candidate,,,M2c1ac0db37,狼－ケモノの時代－,one_shot_candidate 掲載2号 JUMP-1969-23〜JUMP-1969-24
+madb_only_other_candidate,,,M8c23fa6b16,狼が町にやってきた,one_shot_candidate 掲載1号 JUMP-1969-25〜JUMP-1969-25
+madb_only_other_candidate,,,Mdf1e222a65,狼なんて怖くない!!,one_shot_candidate 掲載1号 JUMP-1989-20〜JUMP-1989-20
+madb_only_other_candidate,,,M38833f5124,狼はほえて死ぬ,one_shot_candidate 掲載1号 JUMP-1968-04〜JUMP-1968-04
+madb_only_serialization_candidate,,,Mdf9c773900,猛き龍星 新世紀翔龍伝説,serialization_candidate 掲載9号 JUMP-1995-40〜JUMP-1995-48
+madb_only_other_candidate,,,Mf01e195efc,猫田びより,one_shot_candidate 掲載1号 JUMP-2015-04〜JUMP-2015-04
+madb_only_other_candidate,,,M774c5faeae,珍遊記,one_shot_candidate 掲載1号 JUMP-1992-03〜JUMP-1992-03
+madb_only_other_candidate,,,Mcf3b820eaf,球春ING,one_shot_candidate 掲載1号 JUMP-1980-51〜JUMP-1980-51
+madb_only_other_candidate,,,M5007b7d9a8,生まれた日に、,one_shot_candidate 掲載1号 JUMP-1992-38〜JUMP-1992-38
+madb_only_other_candidate,,,M8dbc8740db,生命の探求者,one_shot_candidate 掲載1号 JUMP-1993-24〜JUMP-1993-24
+madb_only_other_candidate,,,M9f10cabca2,生物都市,one_shot_candidate 掲載1号 JUMP-1974-31〜JUMP-1974-31
+madb_only_other_candidate,,,M103bd04b83,田中角栄物語,one_shot_candidate 掲載1号 JUMP-1972-38〜JUMP-1972-38
+madb_only_other_candidate,,,M3f8b0d835e,田桜DX,one_shot_candidate 掲載1号 JUMP-1997-16〜JUMP-1997-16
+madb_only_other_candidate,,,M97fb9a8f45,甲子園,one_shot_candidate 掲載1号 JUMP-2009-37〜JUMP-2009-37
+madb_only_other_candidate,,,M79a2259ff3,甲子園の星,one_shot_candidate 掲載1号 JUMP-1970-02〜JUMP-1970-02
+madb_only_other_candidate,,,Md0ec38c569,男!文太,one_shot_candidate 掲載1号 JUMP-1977-07〜JUMP-1977-07
+madb_only_other_candidate,,,Mf30264c276,男はキザ也,one_shot_candidate 掲載1号 JUMP-1970-32〜JUMP-1970-32
+madb_only_other_candidate,,,M077b951090,男はタスケ!,one_shot_candidate 掲載1号 JUMP-1973-35〜JUMP-1973-35
+madb_only_other_candidate,,,M05d835f829,男・新介!純情パンチ,one_shot_candidate 掲載1号 JUMP-1980-52〜JUMP-1980-52
+madb_only_other_candidate,,,Meebe2d24a2,留守電マスター木村,unclassified 掲載2号 JUMP-2011-43〜JUMP-2012-35
+madb_only_other_candidate,,,M548960d412,番長はだれだ!?,one_shot_candidate 掲載1号 JUMP-1971-47〜JUMP-1971-47
+madb_only_other_candidate,,,Mc8496464a1,番長決定戦,one_shot_candidate 掲載1号 JUMP-2005-47〜JUMP-2005-47
+madb_only_other_candidate,,,Md72f36b121,異人屋敷殺人事件,one_shot_candidate 掲載1号 JUMP-1976-51〜JUMP-1976-51
+madb_only_other_candidate,,,M5e23eb48dc,異説 封神演義,one_shot_candidate 掲載1号 JUMP-2001-05〜JUMP-2001-05
+madb_only_other_candidate,,,M38595c4509,異議あり!!,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,Mc02dc6a425,疾風のジーク,one_shot_candidate 掲載1号 JUMP-1991-11〜JUMP-1991-11
+madb_only_other_candidate,,,M7357b7d050,疾風の紫,one_shot_candidate 掲載1号 JUMP-1990-21〜JUMP-1990-21
+madb_only_other_candidate,,,Md34e26adf7,疾風伝ハヤテ,one_shot_candidate 掲載1号 JUMP-1996-30〜JUMP-1996-30
+madb_only_other_candidate,,,M605316d5b6,痛天街SCRAP,one_shot_candidate 掲載1号 JUMP-2016-09〜JUMP-2016-09
+madb_only_other_candidate,,,Mf7a05c5a22,白い夏の日,one_shot_candidate 掲載1号 JUMP-1975-11〜JUMP-1975-11
+madb_only_other_candidate,,,M7152d1003c,白い白馬から落馬,unclassified 掲載2号 JUMP-2002-31〜JUMP-2003-35
+madb_only_other_candidate,,,Me8b589ebde,白熱の愛,one_shot_candidate 掲載1号 JUMP-1978-11〜JUMP-1978-11
+madb_only_other_candidate,,,M95b316aa11,盆踊ラー小宮,one_shot_candidate 掲載1号 JUMP-2009-37〜JUMP-2009-37
+madb_only_other_candidate,,,M81504adf7a,目を見張るほどの未成年,one_shot_candidate 掲載1号 JUMP-2013-14〜JUMP-2013-14
+madb_only_other_candidate,,,Mdb15cb5da4,目玉博士,one_shot_candidate 掲載1号 JUMP-1973-53〜JUMP-1973-53
+madb_only_other_candidate,,,M04319674f0,目立ってんじゃねえよ!!,one_shot_candidate 掲載1号 JUMP-1990-06〜JUMP-1990-06
+madb_only_other_candidate,,,M7a23ec2868,真友仁義,one_shot_candidate 掲載1号 JUMP-1978-10〜JUMP-1978-10
+madb_only_other_candidate,,,Mcc4b0c818d,真夜中の戦士,one_shot_candidate 掲載1号 JUMP-1974-17〜JUMP-1974-17
+madb_only_other_candidate,,,M3655a46695,眠寝太郎現る!!,one_shot_candidate 掲載1号 JUMP-2014-19〜JUMP-2014-19
+madb_only_other_candidate,,,Mca721432e0,瞬間×ヒロイズム,one_shot_candidate 掲載1号 JUMP-2010-35〜JUMP-2010-35
+madb_only_other_candidate,,,M0f49252d72,知恵熱!!タビットさん,one_shot_candidate 掲載1号 JUMP-2013-30〜JUMP-2013-30
+madb_only_other_candidate,,,Mc3b213d335,砂浜の遊☆戯☆王,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,Me6bdf98ec5,砂漠の鬼将軍,one_shot_candidate 掲載1号 JUMP-1972-12〜JUMP-1972-12
+madb_only_other_candidate,,,M784070dc37,破天荒,one_shot_candidate 掲載1号 JUMP-2006-01〜JUMP-2006-01
+madb_only_other_candidate,,,Md8be2a5077,硬派山崎銀次郎,one_shot_candidate 掲載1号 JUMP-1974-18〜JUMP-1974-18
+madb_only_other_candidate,,,Mb790e8206e,碼衣の大発明,one_shot_candidate 掲載1号 JUMP-2002-49〜JUMP-2002-49
+madb_only_serialization_candidate,,,M8f94e957c6,磯部磯兵衛物語,serialization_candidate 掲載8号 JUMP-2013-26〜JUMP-2017-09
+madb_only_other_candidate,,,M725081031a,磯部磯兵衛物語、2月期JCを告知する。,one_shot_candidate 掲載1号 JUMP-2014-10〜JUMP-2014-10
+madb_only_other_candidate,,,M65081bcd63,祝!ONE PIECE 20周年!!尾田さんとの思い出漫画! by しまぶー.,one_shot_candidate 掲載1号 JUMP-2017-33〜JUMP-2017-33
+madb_only_other_candidate,,,M3b11b2e230,私が甲子園に連れてったる!!,one_shot_candidate 掲載1号 JUMP-2017-01〜JUMP-2017-01
+madb_only_other_candidate,,,M1ece119b8b,秘剣八の字,one_shot_candidate 掲載1号 JUMP-1968-07〜JUMP-1968-07
+madb_only_other_candidate,,,M01d93507a3,秘密会議みどりの会,one_shot_candidate 掲載1号 JUMP-1999-45〜JUMP-1999-45
+madb_only_other_candidate,,,Mff1060722b,秘密兵器ハットリ,one_shot_candidate 掲載1号 JUMP-2004-42〜JUMP-2004-42
+madb_only_other_candidate,,,M67cf9df49b,秘密結社D対ファントム戦闘員エンタロウ,one_shot_candidate 掲載1号 JUMP-2016-50〜JUMP-2016-50
+madb_only_other_candidate,,,M31e2fe9e7f,秘密諜報員コリガン,one_shot_candidate 掲載2号 JUMP-1968-03〜JUMP-1968-07
+madb_only_other_candidate,,,M9e22e4f433,究極球舞,one_shot_candidate 掲載1号 JUMP-2015-19〜JUMP-2015-19
+madb_only_other_candidate,,,M69f97f599d,空丸くん日本晴れ,one_shot_candidate 掲載1号 JUMP-1989-13〜JUMP-1989-13
+madb_only_other_candidate,,,M4a2af9f8ed,空手バカ街へ行く,one_shot_candidate 掲載1号 JUMP-1999-14〜JUMP-1999-14
+madb_only_other_candidate,,,Mf7045946ff,突撃!アッ4,one_shot_candidate 掲載1号 JUMP-1979-30〜JUMP-1979-30
+madb_only_other_candidate,,,M5f598f7c7f,突撃捕手 ワカナだぜ!!,one_shot_candidate 掲載1号 JUMP-1982-44〜JUMP-1982-44
+madb_only_other_candidate,,,M2d954f6fe7,突進!ファミリー,one_shot_candidate 掲載1号 JUMP-1976-31〜JUMP-1976-31
+madb_only_other_candidate,,,Me560e5e1a9,立ち読み厳禁,one_shot_candidate 掲載1号 JUMP-1974-34〜JUMP-1974-34
+madb_only_other_candidate,,,Mf16241c872,竜胆坂もののけ堂,one_shot_candidate 掲載1号 JUMP-1997-02〜JUMP-1997-02
+madb_only_other_candidate,,,Mc6171a5444,竜鬚虎図,one_shot_candidate 掲載1号 JUMP-1996-34〜JUMP-1996-34
+madb_only_other_candidate,,,Mebaed8a3ad,競技ダンス部へようこそ,one_shot_candidate 掲載1号 JUMP-2011-46〜JUMP-2011-46
+madb_only_other_candidate,,,M8b98e31611,竹取憑き物語,one_shot_candidate 掲載1号 JUMP-2016-43〜JUMP-2016-43
+madb_only_other_candidate,,,M18365dc687,笑いの神々～最終回～,one_shot_candidate 掲載1号 JUMP-2015-28〜JUMP-2015-28
+madb_only_other_candidate,,,M173381a731,笑撃コネクション,one_shot_candidate 掲載1号 JUMP-1980-20〜JUMP-1980-20
+madb_only_other_candidate,,,M3f4ccbea2b,笑撃ボンバー,one_shot_candidate 掲載1号 JUMP-1980-34〜JUMP-1980-34
+madb_only_other_candidate,,,M333332502b,笠原さんと雨の日に,one_shot_candidate 掲載1号 JUMP-2014-39〜JUMP-2014-39
+madb_only_other_candidate,,,M9ea1f2ebca,笠谷選手物語,one_shot_candidate 掲載1号 JUMP-1972-14〜JUMP-1972-14
+madb_only_other_candidate,,,Mf8b5b736b8,約束,one_shot_candidate 掲載1号 JUMP-1971-47〜JUMP-1971-47
+madb_only_serialization_candidate,,,M3e10554893,紅三四郎,serialization_candidate 掲載4号 JUMP-1969-10〜JUMP-1969-13
+madb_only_other_candidate,,,M34170e8f46,紅紫炎・ダンディ,one_shot_candidate 掲載1号 JUMP-1979-18〜JUMP-1979-18
+madb_only_other_candidate,,,M739cd1ec7b,終わりのセラフ,special_or_project 掲載3号 JUMP-2013-26〜JUMP-2016-03
+madb_only_other_candidate,,,Mdaf33084b5,結成!?ジャンプ海賊団!!,one_shot_candidate 掲載1号 JUMP-2003-22〜JUMP-2003-22
+madb_only_other_candidate,,,M9281d0d30f,絶!!漢前伝説,one_shot_candidate 掲載1号 JUMP-1999-31〜JUMP-1999-31
+madb_only_other_candidate,,,M26aa9816b7,綾樫くんは飼っている,one_shot_candidate 掲載1号 JUMP-2017-14〜JUMP-2017-14
+madb_only_other_candidate,,,M69a21760b3,総理条件,one_shot_candidate 掲載1号 JUMP-1977-52〜JUMP-1977-52
+madb_only_other_candidate,,,Md1ea8f4579,縁結びの神!?マッケイ,one_shot_candidate 掲載1号 JUMP-2013-16〜JUMP-2013-16
+madb_only_other_candidate,,,Mc880e31796,罪花罰,one_shot_candidate 掲載1号 JUMP-2008-31〜JUMP-2008-31
+madb_only_other_candidate,,,Mf4aaec33a4,罪薬,one_shot_candidate 掲載1号 JUMP-1983-51〜JUMP-1983-51
+madb_only_other_candidate,,,M5d47c9f2ff,羅刹-修羅たちの鎮魂曲,one_shot_candidate 掲載2号 JUMP-1988-44〜JUMP-1988-45
+madb_only_other_candidate,,,M4e901b4e5f,美食屋両さん!!,one_shot_candidate 掲載1号 JUMP-2016-44〜JUMP-2016-44
+madb_only_other_candidate,,,M1ba673b41e,羽田発7時10分,one_shot_candidate 掲載1号 JUMP-1970-19〜JUMP-1970-19
+madb_only_other_candidate,,,M1a0419bf38,老王,one_shot_candidate 掲載1号 JUMP-1981-18〜JUMP-1981-18
+madb_only_other_candidate,,,Md1e7517ebb,聖なるものども,one_shot_candidate 掲載1号 JUMP-1972-09〜JUMP-1972-09
+madb_only_other_candidate,,,M4fa586fd9b,聖徳太子くん,one_shot_candidate 掲載1号 JUMP-1969-01〜JUMP-1969-01
+madb_only_other_candidate,,,M47ee557b3b,職業兇手,one_shot_candidate 掲載1号 JUMP-1993-05〜JUMP-1993-05
+madb_only_other_candidate,,,M69b89ab708,肉ガリ -NIKUGARI-,one_shot_candidate 掲載1号 JUMP-2005-15〜JUMP-2005-15
+madb_only_other_candidate,,,M0ae0a37603,肋骨さん,one_shot_candidate 掲載1号 JUMP-2014-39〜JUMP-2014-39
+madb_only_other_candidate,,,M117e3bf1cb,胸にまっ赤なバラの花,one_shot_candidate 掲載1号 JUMP-1968-09〜JUMP-1968-09
+madb_only_other_candidate,,,M117caeb019,胸騒ぎの夏休み,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,M264864258d,自由工作,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,Mf0d5a423de,自称ナイスガイ,one_shot_candidate 掲載1号 JUMP-2005-52〜JUMP-2005-52
+madb_only_other_candidate,,,M71006df4fd,花の男,one_shot_candidate 掲載1号 JUMP-1970-52〜JUMP-1970-52
+madb_only_other_candidate,,,M307cf2b59e,茄子くん,one_shot_candidate 掲載1号 JUMP-1987-24〜JUMP-1987-24
+madb_only_other_candidate,,,Md858e11cf5,荒野の脱出,one_shot_candidate 掲載1号 JUMP-1975-39〜JUMP-1975-39
+madb_only_other_candidate,,,Mfad7947ce0,菊一輪,one_shot_candidate 掲載1号 JUMP-1983-37〜JUMP-1983-37
+madb_only_other_candidate,,,M0621ecf755,華SHONEN,one_shot_candidate 掲載1号 JUMP-1988-42〜JUMP-1988-42
+madb_only_other_candidate,,,Mc9fc9aca92,華麗なるジョージ,one_shot_candidate 掲載1号 JUMP-1980-22〜JUMP-1980-22
+madb_only_other_candidate,,,Mb78762a6bd,華麗なる応援団,one_shot_candidate 掲載1号 JUMP-1976-05〜JUMP-1976-05
+madb_only_other_candidate,,,M41bfdc4c20,葉瀬中アクターズ本能寺炎上,one_shot_candidate 掲載1号 JUMP-2000-05〜JUMP-2000-05
+madb_only_other_candidate,,,M2399a7cdde,蒼空の果て-少年たちの戦場-,one_shot_candidate 掲載2号 JUMP-1995-16〜JUMP-1995-17
+madb_only_other_candidate,,,Me3b6f39a04,虎,one_shot_candidate 掲載1号 JUMP-1969-17〜JUMP-1969-17
+madb_only_other_candidate,,,M057ea9b6cf,虫捕り博士,one_shot_candidate 掲載1号 JUMP-2009-37〜JUMP-2009-37
+madb_only_other_candidate,,,M634f418ef6,虹よ急げ!,one_shot_candidate 掲載1号 JUMP-1971-52〜JUMP-1971-52
+madb_only_other_candidate,,,M7c4794c02e,蛙少年カワズくん,one_shot_candidate 掲載1号 JUMP-2001-47〜JUMP-2001-47
+madb_only_other_candidate,,,M8c86b372d0,蟲人間INSECTOR,one_shot_candidate 掲載1号 JUMP-2006-15〜JUMP-2006-15
+madb_only_other_candidate,,,M873ce5b1dd,蠅庭のジグザグ,one_shot_candidate 掲載1号 JUMP-2015-21〜JUMP-2015-21
+madb_only_other_candidate,,,M1026382285,血界戦線,one_shot_candidate 掲載1号 JUMP-2015-20〜JUMP-2015-20
+madb_only_other_candidate,,,M6a1e2a5773,血風学級怪,one_shot_candidate 掲載1号 JUMP-2009-21〜JUMP-2009-21
+madb_only_other_candidate,,,M937524be08,行ってきましたオーストラリア,one_shot_candidate 掲載1号 JUMP-2000-49〜JUMP-2000-49
+madb_only_other_candidate,,,Mdf38e7eb2d,西の瓜割り,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,M77d812694c,西武新宿漁園前警察釣・ポリィ,one_shot_candidate 掲載1号 JUMP-2001-26〜JUMP-2001-26
+madb_only_other_candidate,,,Mce32593527,見渡すかぎりの未成年,one_shot_candidate 掲載1号 JUMP-2012-34〜JUMP-2012-34
+madb_only_other_candidate,,,Ma68b41f5cd,解説フルパワー高校野球!!～今年のポメ高は一味違う!?～,one_shot_candidate 掲載1号 JUMP-2009-37〜JUMP-2009-37
+madb_only_other_candidate,,,Mf20265b602,誓いのチェッカー,one_shot_candidate 掲載1号 JUMP-1977-16〜JUMP-1977-16
+madb_only_other_candidate,,,M94770357a3,誰?,one_shot_candidate 掲載1号 JUMP-2015-04〜JUMP-2015-04
+madb_only_other_candidate,,,M7c05aa65ca,謎の悪夢仮面,one_shot_candidate 掲載1号 JUMP-1977-46〜JUMP-1977-46
+madb_only_other_candidate,,,M6a00dad0d7,豪腕サイボーグツトム,one_shot_candidate 掲載1号 JUMP-2008-49〜JUMP-2008-49
+madb_only_other_candidate,,,M47f710068a,豪腕江川投手,one_shot_candidate 掲載2号 JUMP-1974-49〜JUMP-1974-50
+madb_only_other_candidate,,,M329039f716,負けるな紀三郎,one_shot_candidate 掲載1号 JUMP-1973-01〜JUMP-1973-01
+madb_only_other_candidate,,,Madffc8308d,負け犬,one_shot_candidate 掲載1号 JUMP-1968-02〜JUMP-1968-02
+madb_only_other_candidate,,,Me1a3a54967,貧乏神が!,unclassified 掲載2号 JUMP-2008-49〜JUMP-2012-30
+madb_only_other_candidate,,,Maae17a8f13,貴ノ花兄弟仁義,one_shot_candidate 掲載1号 JUMP-1975-26〜JUMP-1975-26
+madb_only_other_candidate,,,Mdb8c50d079,賈允 -KAIN-,one_shot_candidate 掲載1号 JUMP-2004-25〜JUMP-2004-25
+madb_only_other_candidate,,,M6626dace9c,赤い手袋,one_shot_candidate 掲載1号 JUMP-1968-11〜JUMP-1968-11
+madb_only_other_candidate,,,Ma7932f0615,赤とんぼの歌,one_shot_candidate 掲載1号 JUMP-1971-14〜JUMP-1971-14
+madb_only_other_candidate,,,M2d3a03a6e4,赤毛のアチョー!!,one_shot_candidate 掲載1号 JUMP-2015-16〜JUMP-2015-16
+madb_only_other_candidate,,,M6548d87126,走れ!D51,one_shot_candidate 掲載1号 JUMP-1973-24〜JUMP-1973-24
+madb_only_other_candidate,,,M6fdcc82aea,走れ!流れ星,one_shot_candidate 掲載1号 JUMP-1973-06〜JUMP-1973-06
+madb_only_other_candidate,,,M373d650010,走れ!番長,one_shot_candidate 掲載1号 JUMP-1968-03〜JUMP-1968-03
+madb_only_other_candidate,,,Mdf02bca205,走れクンタキンテ!アドリブ・アタック,one_shot_candidate 掲載1号 JUMP-1979-24〜JUMP-1979-24
+madb_only_other_candidate,,,M433ecf1b53,超☆嗅覚戦士犬マン,one_shot_candidate 掲載1号 JUMP-2000-28〜JUMP-2000-28
+madb_only_other_candidate,,,Mf0e6d1d761,超人間ロクロー,one_shot_candidate 掲載1号 JUMP-1985-01〜JUMP-1985-01
+madb_only_other_candidate,,,M617491547a,超便利マシーン スピンちゃん,one_shot_candidate 掲載1号 JUMP-2003-40〜JUMP-2003-40
+madb_only_other_candidate,,,M926ebb012a,超便利ロボ スピンちゃん,one_shot_candidate 掲載1号 JUMP-2003-48〜JUMP-2003-48
+madb_only_other_candidate,,,M5940793992,超新撰組,one_shot_candidate 掲載1号 JUMP-2001-01〜JUMP-2001-01
+madb_only_other_candidate,,,M589e50277e,超肥満ミート刑事,one_shot_candidate 掲載1号 JUMP-1979-09〜JUMP-1979-09
+madb_only_other_candidate,,,M36c2a948de,超能力戦隊双ちゃんズ,one_shot_candidate 掲載1号 JUMP-1998-48〜JUMP-1998-48
+madb_only_other_candidate,,,M6e3a878861,超能力者 斉木楠雄のΨ難,unclassified 掲載7号 JUMP-2011-22〜JUMP-2011-50
+madb_only_other_candidate,,,M21a0a6d228,超豪華Wふろく紹介マンガ!!,one_shot_candidate 掲載1号 JUMP-2016-05〜JUMP-2016-05
+madb_only_other_candidate,,,M78180c5555,超速変形ジャイロゼッター,one_shot_candidate 掲載1号 JUMP-2012-44〜JUMP-2012-44
+madb_only_other_candidate,,,M47ea70fe68,超野球!!バッテリー夫婦,unclassified 掲載4号 JUMP-1999-32〜JUMP-1999-48
+madb_only_other_candidate,,,M0b42c4f535,超頭脳王子ユニ平さまZ,one_shot_candidate 掲載1号 JUMP-2013-27〜JUMP-2013-27
+madb_only_other_candidate,,,M9efc488a1a,踊れ!刑事ダンス!!!,one_shot_candidate 掲載1号 JUMP-2002-22〜JUMP-2002-22
+madb_only_other_candidate,,,Mbf6b30145e,蹴ジャン! SHOOT JUMP! 番外編 ブラジルなう!,one_shot_candidate 掲載1号 JUMP-2014-33〜JUMP-2014-33
+madb_only_other_candidate,,,Mc9aef44c57,軟派!剣太郎,one_shot_candidate 掲載1号 JUMP-1984-05〜JUMP-1984-05
+madb_only_other_candidate,,,M60e9a8e299,転校生はヘンソウセイ!?,one_shot_candidate 掲載1号 JUMP-1981-32〜JUMP-1981-32
+madb_only_other_candidate,,,Meb35d51652,輝石燃ゆる時,one_shot_candidate 掲載1号 JUMP-1996-43〜JUMP-1996-43
+madb_only_other_candidate,,,M250158cf8e,輪島功一物語,one_shot_candidate 掲載1号 JUMP-1972-30〜JUMP-1972-30
+madb_only_other_candidate,,,Mffe94d1b58,返信願望!,one_shot_candidate 掲載1号 JUMP-2014-37〜JUMP-2014-37
+madb_only_other_candidate,,,Ma99e237093,追跡25000マイル,one_shot_candidate 掲載1号 JUMP-1977-13〜JUMP-1977-13
+madb_only_other_candidate,,,M0a49a3768e,退魔師ネネと黒影,one_shot_candidate 掲載1号 JUMP-2004-49〜JUMP-2004-49
+madb_only_other_candidate,,,M7d64ba1e09,逃がし屋,one_shot_candidate 掲載1号 JUMP-2013-28〜JUMP-2013-28
+madb_only_other_candidate,,,M165d560bf5,週刊少年伊原,one_shot_candidate 掲載1号 JUMP-2014-04〜JUMP-2014-04
+madb_only_other_candidate,,,M6b39139cf2,進め!フィンガー5,one_shot_candidate 掲載1号 JUMP-1974-19〜JUMP-1974-19
+madb_only_other_candidate,,,M595b8edbcd,進化戦争,one_shot_candidate 掲載1号 JUMP-1970-01〜JUMP-1970-01
+madb_only_other_candidate,,,Mea84da8441,遊☆戯☆王ZEXAL,one_shot_candidate 掲載1号 JUMP-2011-18〜JUMP-2011-18
+madb_only_other_candidate,,,Mc6bdb13b84,遊天使,one_shot_candidate 掲載1号 JUMP-1996-29〜JUMP-1996-29
+madb_only_other_candidate,,,Mc1fa00ab61,運命がいく!,one_shot_candidate 掲載1号 JUMP-1976-45〜JUMP-1976-45
+madb_only_other_candidate,,,Meb5f8f4a32,郵便屋ノバル,one_shot_candidate 掲載1号 JUMP-1993-34〜JUMP-1993-34
+madb_only_other_candidate,,,Mff955cbe48,重装思春機兵ティーンエイザー,one_shot_candidate 掲載1号 JUMP-2010-51〜JUMP-2010-51
+madb_only_other_candidate,,,Mb5f65bea46,野津ケン割り!?,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,M9f642caf98,野犬狩り,one_shot_candidate 掲載1号 JUMP-1969-24〜JUMP-1969-24
+madb_only_other_candidate,,,Ma10005b1c7,野球狂一代,one_shot_candidate 掲載1号 JUMP-1978-52〜JUMP-1978-52
+madb_only_other_candidate,,,M4b7d03ce96,野球狂師の詩,one_shot_candidate 掲載1号 JUMP-2003-17〜JUMP-2003-17
+madb_only_other_candidate,,,M57d417b70f,金のオノ,one_shot_candidate 掲載1号 JUMP-1982-19〜JUMP-1982-19
+madb_only_other_candidate,,,Mda135b9ae3,金メダル・ウォーズ!!,one_shot_candidate 掲載1号 JUMP-1992-33〜JUMP-1992-33
+madb_only_other_candidate,,,M6b28958b21,金メダル田口キック,one_shot_candidate 掲載1号 JUMP-1972-45〜JUMP-1972-45
+madb_only_other_candidate,,,Mee135269d8,釣りバカニッシー＜愛称＞,one_shot_candidate 掲載1号 JUMP-2000-32〜JUMP-2000-32
+madb_only_other_candidate,,,M0e0d5f3ccc,鉄条,one_shot_candidate 掲載1号 JUMP-1998-51〜JUMP-1998-51
+madb_only_other_candidate,,,M4615338608,鋼鉄の殺人者,one_shot_candidate 掲載1号 JUMP-1979-50〜JUMP-1979-50
+madb_only_other_candidate,,,Me2294d7bc5,鏡が笑う時,one_shot_candidate 掲載1号 JUMP-1969-04〜JUMP-1969-04
+madb_only_other_candidate,,,Mbf58af452e,長嶋茂雄物語,one_shot_candidate 掲載1号 JUMP-1974-51〜JUMP-1974-51
+madb_only_other_candidate,,,M673a6b9c34,門番カエルはしゃがみたい,one_shot_candidate 掲載1号 JUMP-2015-04〜JUMP-2015-04
+madb_only_other_candidate,,,M7a12f970cd,関根忍物語,one_shot_candidate 掲載1号 JUMP-1972-29〜JUMP-1972-29
+madb_only_other_candidate,,,M45a52ff131,闇を狩る者,one_shot_candidate 掲載1号 JUMP-1999-25〜JUMP-1999-25
+madb_only_other_candidate,,,M5ddd48af5f,闘いのホイッスル!!,one_shot_candidate 掲載1号 JUMP-1993-50〜JUMP-1993-50
+madb_only_other_candidate,,,M63cf53133a,闘いを終えて,one_shot_candidate 掲載1号 JUMP-2009-37〜JUMP-2009-37
+madb_only_other_candidate,,,M8207b4b46e,闘う科学者 -地球市民として-,one_shot_candidate 掲載1号 JUMP-1992-46〜JUMP-1992-46
+madb_only_other_candidate,,,Md78e984762,闘将!!拉麺男,one_shot_candidate 掲載1号 JUMP-1982-15〜JUMP-1982-15
+madb_only_other_candidate,,,M36b16cd341,闘神スサノオー,one_shot_candidate 掲載1号 JUMP-1998-17〜JUMP-1998-17
+madb_only_other_candidate,,,Mdb100f2764,闘魂の譜,one_shot_candidate 掲載1号 JUMP-1969-02〜JUMP-1969-02
+madb_only_other_candidate,,,Mfde82373f3,闘魂パンダーランド -学業立志編-,one_shot_candidate 掲載1号 JUMP-2005-46〜JUMP-2005-46
+madb_only_other_candidate,,,M5e30dc04be,阿佐ヶ谷芸術高校映像科へようこそ,one_shot_candidate 掲載1号 JUMP-2017-09〜JUMP-2017-09
+madb_only_other_candidate,,,M0ec7a7efa7,阿加木と千葉の夏休み,one_shot_candidate 掲載1号 JUMP-2003-37〜JUMP-2003-37
+madb_only_other_candidate,,,M6780cb8fd6,隣の席の珍子ちゃん,one_shot_candidate 掲載1号 JUMP-2013-48〜JUMP-2013-48
+madb_only_other_candidate,,,Mfe69aafcfd,隼くんと御鷹くん,one_shot_candidate 掲載1号 JUMP-2002-44〜JUMP-2002-44
+madb_only_other_candidate,,,Mb45aa0fcf5,雨に消えた現金,one_shot_candidate 掲載1号 JUMP-1970-44〜JUMP-1970-44
+madb_only_other_candidate,,,M2d5ccc1f08,雨のカーウォッシュ,one_shot_candidate 掲載1号 JUMP-1980-30〜JUMP-1980-30
+madb_only_other_candidate,,,Md71f9556de,雨のキーストン,one_shot_candidate 掲載1号 JUMP-1979-26〜JUMP-1979-26
+madb_only_other_candidate,,,M5b47d930ff,雨の街角で歌え,one_shot_candidate 掲載1号 JUMP-1976-03〜JUMP-1976-03
+madb_only_other_candidate,,,M1b0dc36db2,雨女、晴れ男,one_shot_candidate 掲載1号 JUMP-2004-22〜JUMP-2004-22
+madb_only_other_candidate,,,Me890162ba5,雪のふる日の物語,one_shot_candidate 掲載1号 JUMP-1970-20〜JUMP-1970-20
+madb_only_other_candidate,,,Mdf04af6bd2,雷鳴のザジ,one_shot_candidate 掲載1号 JUMP-1984-13〜JUMP-1984-13
+madb_only_other_candidate,,,M59070a3acd,雷鳴のザジ サンダーショックⅢ,one_shot_candidate 掲載1号 JUMP-1988-06〜JUMP-1988-06
+madb_only_other_candidate,,,Mbe7a54d9e8,電気式トランスRISE,one_shot_candidate 掲載1号 JUMP-2001-50〜JUMP-2001-50
+madb_only_other_candidate,,,M5e69548cc1,電王戦ルポ漫画in平泉中尊寺,one_shot_candidate 掲載1号 JUMP-2016-24〜JUMP-2016-24
+madb_only_other_candidate,,,Me2d672aa18,霧にむせぶ夜,one_shot_candidate 掲載1号 JUMP-1973-33〜JUMP-1973-33
+madb_only_other_candidate,,,M711bedf622,霧の柩,one_shot_candidate 掲載1号 JUMP-1978-18〜JUMP-1978-18
+madb_only_other_candidate,,,Meb96428c98,青の祓魔師,one_shot_candidate 掲載1号 JUMP-2011-05〜JUMP-2011-05
+madb_only_other_candidate,,,M6ba0a3f95c,青ヒゲおじさん,one_shot_candidate 掲載1号 JUMP-1974-52〜JUMP-1974-52
+madb_only_other_candidate,,,M328c765a6e,青春120％,one_shot_candidate 掲載1号 JUMP-1981-09〜JUMP-1981-09
+madb_only_other_candidate,,,Me6629a308c,青春忍伝!毒河童,one_shot_candidate 掲載1号 JUMP-2002-39〜JUMP-2002-39
+madb_only_other_candidate,,,Mad36c07317,青木波濤 ～「がんばろうKOBE」'95ブルーウェーブの軌跡～,one_shot_candidate 掲載2号 JUMP-1996-01〜JUMP-1996-02
+madb_only_other_candidate,,,M8a917f0855,非正規雇用死神パマパマ～青垣大和が殺せない～,one_shot_candidate 掲載1号 JUMP-2017-01〜JUMP-2017-01
+madb_only_other_candidate,,,M4dfa006d75,面,one_shot_candidate 掲載1号 JUMP-1968-09〜JUMP-1968-09
+madb_only_other_candidate,,,M44303353e1,頭狂駅改札寸話,one_shot_candidate 掲載1号 JUMP-1982-15〜JUMP-1982-15
+madb_only_other_candidate,,,M7be3289f62,頭突け!!横浜謳歌高校XXxX部,one_shot_candidate 掲載1号 JUMP-2017-02〜JUMP-2017-02
+madb_only_serialization_candidate,,,M1600d5d673,風と真理子の物語,serialization_candidate 掲載14号 JUMP-1994-48〜JUMP-1995-38
+madb_only_other_candidate,,,Mc9e6d3e674,風と踊れ! -時代を疾走ぬけた男バロン西-,one_shot_candidate 掲載1号 JUMP-1994-36〜JUMP-1994-36
+madb_only_other_candidate,,,Me3bdfe73bd,風のシュプール,one_shot_candidate 掲載1号 JUMP-1980-05〜JUMP-1980-05
+madb_only_other_candidate,,,Mf42aaacfd5,風の中のオレ,one_shot_candidate 掲載1号 JUMP-1969-20〜JUMP-1969-20
+madb_only_other_candidate,,,M152326f4a4,風天忍法帳,one_shot_candidate 掲載1号 JUMP-1968-03〜JUMP-1968-03
+madb_only_other_candidate,,,M3682abef0d,風来坊バッケ野郎,one_shot_candidate 掲載1号 JUMP-1970-47〜JUMP-1970-47
+madb_only_other_candidate,,,M44a29090c1,食戟のソーマ エトワール,one_shot_candidate 掲載1号 JUMP-2015-27〜JUMP-2015-27
+madb_only_other_candidate,,,M6c89a93c32,馬っ子先生,one_shot_candidate 掲載1号 JUMP-1971-23〜JUMP-1971-23
+madb_only_other_candidate,,,M19471d1c1f,馬な奴鹿な奴,one_shot_candidate 掲載1号 JUMP-1996-02〜JUMP-1996-02
+madb_only_other_candidate,,,Mc700e74812,駄々,one_shot_candidate 掲載1号 JUMP-2015-08〜JUMP-2015-08
+madb_only_other_candidate,,,M6a57a8d5a7,高校教師,one_shot_candidate 掲載1号 JUMP-1974-35〜JUMP-1974-35
+madb_only_other_candidate,,,Ma08e2e03d8,鬼より申す!,one_shot_candidate 掲載1号 JUMP-2004-43〜JUMP-2004-43
+madb_only_other_candidate,,,Mb71ce304e4,鬼斬嵐ケンタロウ,one_shot_candidate 掲載1号 JUMP-2001-40〜JUMP-2001-40
+madb_only_other_candidate,,,M39623f28f3,魔剣戦記 DEICIDE,one_shot_candidate 掲載1号 JUMP-1993-30〜JUMP-1993-30
+madb_only_other_candidate,,,Mca17914bcc,魔境旅行師グラム,one_shot_candidate 掲載1号 JUMP-2010-28〜JUMP-2010-28
+madb_only_other_candidate,,,Mcf55df03b4,魔法の料理 かおすキッチン,one_shot_candidate 掲載1号 JUMP-2008-31〜JUMP-2008-31
+madb_only_other_candidate,,,M4ad50775a8,魔法使いムク,one_shot_candidate 掲載1号 JUMP-2005-40〜JUMP-2005-40
+madb_only_other_candidate,,,M3bdccd1547,魔海伝説,one_shot_candidate 掲載1号 JUMP-1983-17〜JUMP-1983-17
+madb_only_other_candidate,,,Mf082d520ad,魔界不思議犬ブルブルブルズ,one_shot_candidate 掲載1号 JUMP-2005-50〜JUMP-2005-50
+madb_only_other_candidate,,,Mfe4efab4d2,魔神のガルド!,one_shot_candidate 掲載1号 JUMP-2013-25〜JUMP-2013-25
+madb_only_other_candidate,,,M98cb639e6c,魔神村のBUBUL,one_shot_candidate 掲載1号 JUMP-1997-22〜JUMP-1997-22
+madb_only_other_candidate,,,Mc984243bba,魔術探偵 マンドレーク,unclassified 掲載3号 JUMP-1968-02〜JUMP-1968-09
+madb_only_other_candidate,,,M939c29f89d,鳥山明もっと調査隊 トリモチ,one_shot_candidate 掲載1号 JUMP-1998-15〜JUMP-1998-15
+madb_only_other_candidate,,,M302e92bd4f,鳴目が原の決闘,one_shot_candidate 掲載1号 JUMP-1969-03〜JUMP-1969-03
+madb_only_other_candidate,,,M7d010a61f0,鶴に恩返し,one_shot_candidate 掲載1号 JUMP-2015-04〜JUMP-2015-04
+madb_only_serialization_candidate,,,Mc163836892,鹿兵のケラケラ日記,serialization_candidate 掲載280号 JUMP-1969-13〜JUMP-1975-24
+madb_only_serialization_candidate,,,M7ed60d72d0,麦っ子たち はだしのゲン＝終戦編,serialization_candidate 掲載4号 JUMP-1974-13〜JUMP-1974-16
+madb_only_other_candidate,,,M83e7cd5b0b,黄金の追跡,one_shot_candidate 掲載1号 JUMP-1969-05〜JUMP-1969-05
+madb_only_other_candidate,,,M9a62b40689,黄金仮面,unclassified 掲載3号 JUMP-1969-20〜JUMP-1969-22
+madb_only_other_candidate,,,M649d149411,黒き妖のゴゴゴ,one_shot_candidate 掲載1号 JUMP-2014-20〜JUMP-2014-20
+madb_only_other_candidate,,,M314663e712,黒ヒゲクライシス,one_shot_candidate 掲載1号 JUMP-1988-41〜JUMP-1988-41
+madb_only_other_candidate,,,Mf73eaf99db,黒子のバスケ Replace PLUS,one_shot_candidate 掲載1号 JUMP-2015-27〜JUMP-2015-27
+madb_only_other_candidate,,,M6468f02abf,黒幕はだれだ!?,one_shot_candidate 掲載1号 JUMP-1968-05〜JUMP-1968-05
+madb_only_other_candidate,,,M2b1b8ed9a9,黒梟,one_shot_candidate 掲載1号 JUMP-2008-04〜JUMP-2008-04
+madb_only_other_candidate,,,Mbdcf6a449e,黒獅子魂,one_shot_candidate 掲載1号 JUMP-1978-37〜JUMP-1978-37
+madb_only_other_candidate,,,Mc9e9f7e8a1,黒蜜様参る!,one_shot_candidate 掲載1号 JUMP-2009-29〜JUMP-2009-29
+madb_only_other_candidate,,,M8e8949610e,黒鉄-クロガネ-,one_shot_candidate 掲載1号 JUMP-2011-03〜JUMP-2011-03
+madb_only_other_candidate,,,M9c99b956e3,鼻の中の君よ,one_shot_candidate 掲載1号 JUMP-1997-44〜JUMP-1997-44
+madb_only_other_candidate,,,M0399a9e44d,龍刃伝ガガ丸,one_shot_candidate 掲載1号 JUMP-2015-40〜JUMP-2015-40

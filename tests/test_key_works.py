@@ -97,3 +97,29 @@ def test_candidate_files_keep_everything():
     assert not exc, "確定除外は根拠がある場合のみ（現時点 0件）"
     assert all(r["determination_status"] == "unresolved" for r in prov)
     assert not any(r["determination_status"].startswith("confirmed") for r in all_c)
+
+
+def _recon():
+    import csv
+    p = MASTER / "work_union.csv"
+    if not p.exists():
+        pytest.skip("work_union not generated")
+    return list(csv.DictReader(open(p, encoding="utf-8")))
+
+
+def test_wikipedia_reconciliation_key_works():
+    u = _recon()
+    def rows(t):
+        return [r for r in u if r["title"] == t and r["in_wikipedia"] == "True"]
+    k = rows("こちら葛飾区亀有公園前派出所")
+    assert k and k[0]["in_madb"] == "True"
+    assert k[0]["wiki_start_issue_id"] == "JUMP-1976-42" == k[0]["madb_first_serialization_issue_id"]
+    assert k[0]["wiki_end_issue_id"] == "JUMP-2016-42" == k[0]["madb_last_serialization_issue_id"]
+    d = rows("ドラゴンボール")
+    assert d and d[0]["match_type"] == "creator_and_period"
+    g = rows("男一匹ガキ大将")
+    assert g and g[0]["wiki_end_issue_id"] == "JUMP-1973-13"  # 1983年5号は連載終了号ではない
+    # ルリドラゴンは MADB 目次範囲外 → Wikipedia のみ
+    assert all(r["in_madb"] == "False" for r in rows("ルリドラゴン"))
+    # Wikipedia 一致では判定状態を上げない
+    assert not any(r["determination_status"].startswith(("probable", "confirmed")) for r in u if r["determination_status"])

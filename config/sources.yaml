@@ -84,3 +84,15 @@ sources:
     url: https://zebrack-comic.shueisha.co.jp/
     status: not_used
     note: "利用規約への同意が必要。サイト表示「このサイトのデータの著作権は集英社が保有します。無断複製転送放送等は禁止」。自動取得しない。"
+  - source_id: WIKIPEDIA_WSJ_LIST
+    name: Wikipedia日本語版「週刊少年ジャンプ連載作品の一覧」
+    layer: 4
+    url: https://ja.wikipedia.org/w/index.php?oldid=111958090
+    version: "revid 111958090（2026-11-29T18:15:33Z、2026年53号まで反映）"
+    access_method: "MediaWiki API（action=parse, prop=wikitext）を1リクエスト"
+    license: "CC BY-SA 4.0。原wikitextはコミットしない。作品名・号数の事実のみ照合に派生利用し、出典（permalink）を表示"
+    redistribution_of_raw: not_committed
+    derived_from: "本誌各号・西村繁男『まんが編集術』巻末全作品リスト（〜1998年）を参考文献に挙げる。MADB由来の記載なし"
+    independent_research: true
+    status: fetched
+    note: "一般百科事典（第4層）で専門資料ではない。MADB候補との照合に使うが、一致しても判定状態を上げない。改題作品は別作品扱い、単行本巻数継続の第2部は同一作品扱いという独自の単位（凡例）。"

@@ -40,3 +40,23 @@
 | 2020s | 334 | 0 | — | — | — | 0 | 0 | 0 |
 
 判定方法は docs/research_policy.md「発行号の網羅性の測り方」。「欠落検出」は日付間隔の要確認を含み、実際の欠号とは限らない。
+
+## 独立資料（Wikipedia 連載作品一覧）との突合
+
+- Wikipedia 一覧 797 行 / MADB 候補 2297 件 → 和集合 2430 行（data/master/work_union.csv）
+- 一致: Wikipedia 672 行 / MADB 候補 677 件（うち連載候補 643 件）
+- Wikipedia は第4層。一致しても判定状態（possible → probable）は上げない。出典: https://ja.wikipedia.org/w/index.php?oldid=111958090 （CC BY-SA 4.0）
+
+| 区分 | 件数 |
+|---|---:|
+| creator_mismatch | 18 |
+| duplicate_or_series_merge_candidate | 19 |
+| end_issue_mismatch | 44 |
+| madb_only_other_candidate | 1589 |
+| madb_only_serialization_candidate | 31 |
+| matches_provisional_exclusion | 35 |
+| same_title_different_work_candidate | 2 |
+| start_issue_mismatch | 28 |
+| title_mismatch | 70 |
+| wiki_only_in_madb_contents_range | 4 |
+| wiki_only_outside_madb_contents_range | 121 |

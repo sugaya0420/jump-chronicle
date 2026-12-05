@@ -44,6 +44,8 @@ def main() -> int:
          "note": "サイト自己申告。MADB欠落分のみ独自補完（本誌・ネット・コミックス）。項目ごとの由来は区別不能"},
         {"source_id": "SHUEISHA_WSJ_BACKNUMBER", "depends_on": "publisher", "relation": "official_publisher_listing",
          "note": "MADBとは独立（出版社自身の公表）"},
+        {"source_id": "WIKIPEDIA_WSJ_LIST", "depends_on": "NISHIMURA_MANGA_HENSHUJUTSU_LIST", "relation": "cites_as_reference",
+         "note": "参考文献に西村繁男『まんが編集術』巻末全作品リスト（〜1998年）と本誌各号。MADB由来の記載なし。編集者・時期ごとの依拠資料は区別不能"},
     ]
     write_csv(MASTER / "source_dependencies.csv", deps, DEP_FIELDS)
     genres = load_yaml("genres.yaml")["genres"]
