@@ -73,6 +73,10 @@ def main() -> int:
     ap.add_argument("--meta", default=str(ROOT / "data/raw/wikipedia/週刊少年ジャンプ連載作品の一覧.meta.json"))
     a = ap.parse_args()
     if not Path(a.wikitext).exists():
+        import os
+        if os.environ.get('JC_STRICT') == '1' and not os.environ.get('JC_PUBLIC_ONLY'):
+            print('ERROR: wikipedia raw wikitext not present (strict mode)')
+            return 2
         print("wikipedia raw wikitext not present; skip (see data/reference/fetch_manifest_wikipedia.json)")
         return 0
     meta = json.loads(Path(a.meta).read_text(encoding="utf-8"))

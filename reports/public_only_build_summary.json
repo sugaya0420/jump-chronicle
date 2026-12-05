@@ -1,0 +1,21 @@
+{
+  "build_mode": "public_only (MADB + Wikipedia; Zebrack excluded)",
+  "manga_master_rows": 807,
+  "by_determination_status": {
+    "possible_serialization": 126,
+    "probable_serialization": 643,
+    "unresolved": 38
+  },
+  "start_end_appearance": {
+    "present/present": 643,
+    "present/absent": 3,
+    "absent/absent": 2,
+    "present/no_contents_data": 21,
+    "absent/present": 3,
+    "no_contents_data/no_contents_data": 104,
+    "no_contents_data/absent": 20,
+    "no_contents_data/not_applicable": 1
+  },
+  "publication_records_madb": 41884,
+  "note": "公開資料だけで再計算した結果。リポジトリの master はゼブラック照合を含むローカルビルドの結果"
+}

@@ -1,0 +1,733 @@
+manga_id,wiki_no,candidate_id,candidate_titles,search_basis,decision,reason,appearances_total,appearances_in_span,appearances_in_window,creator_match
+W4dd8866fe5,p001,Mcf43c1ac52,くじら大吾,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W39a22fb00d,p002,M2548edf50f,父の魂,exact_title,linked,同名・期間内・作者一致,126,126,126,True
+W57031b6fec,p003,M6c10970ef0,おれはカミカゼ,exact_title,linked,同名・期間内・作者一致,21,21,21,True
+W543c195386,p005,Mb143ac1aba,漫画コント55号,exact_title,linked,同名・期間内・作者一致,57,57,57,True
+Wb0e764cfd7,p006,M6e53892e57,男の条件,exact_title,linked,同名・期間内・作者一致,19,19,19,True
+Wb009a2acfd,p007,Mc605243008,男一匹ガキ大将,exact_title,linked,同名・期間内・作者一致,159,157,157,True
+W071e4b8e06,p004,M90c08d0366,ハレンチ学園,exact_title,linked,同名・期間内・作者一致,118,115,118,True
+Wefdd479320,p008,M62c917efca,爆発野郎,exact_title,linked,同名・期間内・作者一致,14,14,14,True
+Wc911c6f279,p009,Mdb0f05eabb,黒ひげ探偵長,exact_title,linked,同名・期間内・作者一致,14,14,14,True
+Wb7f34f9e4c,p010,Md35dee9fdd,キック王 沢村旋風,exact_title,linked,同名・期間内・作者一致,5,5,5,True
+W803a37b9d8,p011,M30654379b8,光速エスパー,exact_title,linked,同名・期間内・作者一致,16,15,16,True
+W130d994470,p012,Mecfd4b5381,トワイライトゾーン,exact_title,linked,同名・期間内・作者一致,5,4,5,True
+Wba1bf83aa8,p013,Mb1e2e6383f,革命児ゲバラ,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+W12953069be,p014,M12592abc3f,ハロー!ジュリー,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+W12953069be,p014,Me84c09706c,ハロ～!ジュリ～,exact_title,linked,同名・期間内・作者一致,6,6,6,True
+Wc72c4360ad,p015,Mecc52b0001,挑戦者ケーン,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wad017f1001,p016,M820d0df299,勝つまで泣くな!,exact_title,linked,同名・期間内・作者一致,5,5,5,True
+Wc967c92a6e,p017,Mca670a5e60,燃えろ!グズ六,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+Wb08e58b99c,p018,M70ba88c292,無法松の一生,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+Wd8c3986c0b,p019,Mce5110f047,どうどう野郎,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+W15b00d2847,p020,Mf0c6bb375a,デロリンマン,exact_title,linked,同名・期間内・作者一致,44,44,44,True
+W7557315fae,p021,M7ae0403c9a,モサ,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W866be7d276,p022,M897a303c23,赤塚ギャグ笑待席,exact_title,linked,同名・期間内・作者表記不一致（要確認）,11,11,11,False
+W8a864abf64,p023,M0c561dfbf6,おれとおまえとあいつ,exact_title,linked,同名・期間内・作者一致,9,9,9,True
+Wb2f1cdff76,p024,M569eff08ad,荒っくれ!,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+W69d60808ad,p025,Me4c3340f57,男なら勝利の歌を!,exact_title,linked,同名・期間内・作者一致,6,6,6,True
+W09c96f6f6f,p026,Mb03f3a030e,ほらふき一代,exact_title,linked,同名・期間内・作者一致,19,19,19,True
+W8070849ff1,p027,Mb78b834723,アニマル球場,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+Wb479597f97,p028,M26bab35be6,ヌスット,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+Wae391937cb,p030,Ma994c81043,かさね,exact_title,linked,同名・期間内・作者一致,6,6,6,True
+W2696da0ec1,p031,Mb42032e60c,シベリアの牙,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W603d289074,p032,M9f055246b8,おれはゲバ鉄!,exact_title,linked,同名・期間内・作者一致,18,18,18,True
+W39ead9bac6,p033,M13b931b9dc,突撃ラーメン,exact_title,linked,同名・期間内・作者一致,14,13,14,True
+Wccf1f27dae,p034,Mf6c3199e3b,ワースト,exact_title,linked,同名・期間内・作者一致,37,37,37,True
+Wddf8d87270,p035,M872459f83d,暗黒列島,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+Wabb76bf2f4,p036,M229a49bc9c,あらし!三匹,exact_title,linked,同名・期間内・作者一致,163,163,163,True
+W11e44179f5,p037,Md5ee4dc314,千年王国,exact_title,linked,同名・期間内・作者一致,30,30,30,True
+W682a7c2c19,p038,Me9c77884eb,涙の逆転ホーマー,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+W84bae006a9,p039,Ma2b9dafd42,ケッパレ!太田投手,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W77edf35b5e,p040,M8112aefdd6,1970たぎり,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+W40fbe18e61,p041,Md2207e3f5a,人生二勝一敗,exact_title,linked,同名・期間内・作者一致,44,44,44,True
+W3b604e9e30,p042,M67d14d1731,球速0．25秒!!,exact_title,linked,同名・期間内・作者一致,2,2,2,True
+W3b604e9e30,p042,M7e38d1c3a9,球速0.25秒!,exact_title,linked,同名・期間内・作者一致,8,8,8,True
+W58ec7c81f7,p043,Mc8e2c8825d,オキナワ,exact_title,linked,同名・期間内・作者一致,7,7,7,True
+W4840d03a85,p044,M1ea765c406,命ぎりぎり,exact_title,linked,同名・期間内・作者一致,2,2,2,True
+W558b241fac,p045,M7deea6309e,赤毛の狼,exact_title,linked,同名・期間内・作者一致,4,4,4,True
+We157500bff,p046,M2d8531a40f,カジコ,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+W2a73959d93,p047,Mb9c1cab2b5,漫画ドリフターズ,exact_title,linked,同名・期間内・作者一致,267,267,267,True
+Waab5e369e2,p048,Mcc2d75bbc8,ど根性ガエル,exact_title,linked,同名・期間内・作者一致,295,294,295,True
+Wda789c198c,p049,M9cd8589857,夜明けのタテガミ,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+W42fa19d440,p050,M9dffda9d01,ブラックプロファイタータケル,exact_title,linked,同名・期間内・作者一致,8,8,8,True
+W81a377aa56,p051,M6dd54265a9,悪魔の水,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+W5a10ba87e3,p052,M51e2095029,トイレット博士,exact_title,linked,同名・期間内・作者一致,318,314,318,True
+Wd1afd773e6,p053,Md55f99183b,現約聖書,exact_title,linked,同名・期間内・作者一致,33,33,33,True
+W0f8d24af92,p054,Mb815dd886e,ガッツ4 | ガッツ４,exact_title,linked,同名・期間内・作者一致,5,5,5,True
+W8b60f6084f,p055,Ma8d71e8846,ジャンボ野郎,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+Wa1820424d2,p056,M5127a6af2d,あいつ!,exact_title,linked,同名・期間内・作者一致,37,37,37,True
+W6dd157fc88,p057,Mb91d768b60,切りさかれた青春,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+W000de1b36d,p058,Mc5c59e801c,明日はつかめるか,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wbe10d09e78,p059,M2b939babf5,吼えろレーサー,exact_title,linked,同名・期間内・作者一致,2,2,2,True
+Wb468d2cefa,p060,Mf53e0dfc10,若い嵐,exact_title,linked,同名・期間内・作者一致,4,4,4,True
+Wae27bc5d26,p061,Maddd96fcd1,人間の条件,exact_title,linked,同名・期間内・作者一致,12,12,12,True
+W19234ed739,p062,M33c588bcc7,怒りのマウンド,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W2ce42a3945,p063,M03f468afe2,プロレス捜査網,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+Wcef8219491,p065,M9053110ae7,美女丸,exact_title,linked,同名・期間内・作者一致,7,7,7,True
+Wcc20539416,p066,Mf28ca064fa,キーガール,exact_title,linked,同名・期間内・作者一致,20,20,20,True
+W63709fa51e,p067,Mdd6fe13eb3,グズ六行進曲,exact_title,linked,同名・期間内・作者一致,24,24,24,True
+Wdf830476a7,p069,M2f153436cb,4タロウ1ヒメ,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+W515ae9e369,p070,M065b058af8,ネッけつ団,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+W9f89be3b97,p071,Mb36e3d6279,ブラック・イーグル,exact_title,linked,同名・期間内・作者一致,4,4,4,True
+Waaffc6a037,p072,Mc222ebbd21,ばらの坂道,exact_title,linked,同名・期間内・作者一致,39,39,39,True
+W51f545ea99,p074,M3c3ef4021b,侍ジャイアンツ,exact_title,linked,同名・期間内・作者一致,149,149,149,True
+W0ff74b3f53,p075,Me560796286,青春最前線,exact_title,linked,同名・期間内・作者一致,4,4,4,True
+W3c9fbedd7d,p076,Mfb79940b06,荒野の少年イサム,exact_title,linked,同名・期間内・作者一致,110,110,110,True
+Wb6a54247c3,p077,Mfec9b591ec,闇の戦士,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+W7e39172c80,p078,M9e689cf387,ずうずうしい奴,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W1ac6762e8c,p079,M9fb276d191,ヘッド!牙,exact_title,linked,同名・期間内・作者一致,4,4,4,True
+Wc093f28841,p080,Mda89eb9797,おれは竜,exact_title,linked,同名・期間内・作者一致,8,8,8,True
+Wd198b3bef1,p081,M8efa3a3fe8,連勝野郎,exact_title,linked,同名・期間内・作者一致,8,8,8,True
+W494641bd8d,p082,M415aeeb06e,武蔵,exact_title,linked,同名・期間内・作者一致,25,25,25,True
+Wd8a4e0ce1f,p083,M09469cf39b,ホップステップ,exact_title,linked,同名・期間内・作者一致,47,47,47,True
+Wa1b392c4fe,p085,Maebf8f7b3b,ミステリオス,exact_title,linked,同名・期間内・作者一致,20,20,20,True
+W4e968a31f6,p086,Mad6b652cad,少年の国,exact_title,linked,同名・期間内・作者一致,27,27,27,True
+W4c5041c82b,p088,Md10a3d3a02,悪仮面,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+Wf518dbbef9,p089,Mcb610cdb35,ザ・キッカー,exact_title,linked,同名・期間内・作者一致,6,6,6,True
+W990072480a,p090,M6361935779,アストロ球団,exact_title,linked,同名・期間内・作者一致,183,183,183,True
+Wbdc6a16e62,p091,M13093f8ddb,燃えて走れ!,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W29234d4f78,p092,M8331cdbd95,ぼくの動物園日記上野動物園西山登志雄半生記,exact_title,linked,同名・期間内・作者一致,95,95,95,True
+Wbd92bada60,p093,Mea9ff9a258,マジンガーZ,exact_title,linked,同名・期間内・作者一致,44,44,44,True
+W7e016e9902,p094,M678d3ab68c,スパイクNO.1,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+We04668b60f,p095,Mfc110c227f,ドリーム仮面,exact_title,linked,同名・期間内・作者一致,34,33,34,True
+W1067a13c2f,p096,M491a6b8f63,アウターレック,exact_title,linked,同名・期間内・作者一致,20,20,20,True
+W43a106e990,p097,M643be9eb3c,わが輩はノラ公,exact_title,linked,同名・期間内・作者表記不一致（要確認）,15,15,15,False
+Wf957e21a1c,p098,Mddd88dca31,鬼っ子,exact_title,linked,同名・期間内・作者一致,24,24,24,True
+W7c0920ff89,p099,Mb2a3d2ebfa,はだしのゲン,exact_title,linked,同名・期間内・作者一致,55,55,55,True
+W7ed83ad66d,p100,M58d504d52b,クライム・スイーパー,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+Wcbab8be75c,p101,M695cff686e,プレイボール,exact_title,linked,同名・期間内・作者一致,201,201,201,True
+Wb093b3cddc,p102,M082137b435,包丁人味平,exact_title,linked,同名・期間内・作者一致,212,212,212,True
+Wbb8a8f49ab,p103,M2b47d59eef,太陽の島,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W81be0e66d5,p104,Mc46d5ae7c8,大ぼら一代,exact_title,linked,同名・期間内・作者一致,88,88,88,True
+Wf2e74867f7,p105,Mbd4a4ff186,灰になる少年,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W3bcd70aff9,p106,Me983efe7ce,空の城,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wcd8e907dd9,p107,Me91f3fa2fa,女だらけ,exact_title,linked,同名・期間内・作者一致,90,88,90,True
+W6c23c18611,p108,M86b22f6bc0,あすなろ旋風,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wc97dc20be5,p109,M3c8502656a,風!花!龍!,exact_title,linked,同名・期間内・作者一致,23,23,23,True
+Wbb1cf0aef8,p111,M82cecf1b33,どはずれ天下一,exact_title,linked,同名・期間内・作者一致,25,25,25,True
+W6cbc38a8b1,p112,M8cd78631fc,もえろ!弁天,exact_title,linked,同名・期間内・作者一致,24,24,24,True
+W26c701464f,p113,M8b3c6e8165,妖怪ハンター,exact_title,linked,同名・期間内・作者一致,5,5,5,True
+W47e7163a4f,p114,M4e8d63e742,スケ番あらし,exact_title,linked,同名・期間内・作者表記不一致（要確認）,27,25,27,False
+W977932c8e3,p115,M73fc9dc2c0,ごろんぼ医者,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wb4f82665d4,p116,M81974fcb23,炎の巨人,exact_title,linked,同名・期間内・作者一致,56,56,56,True
+W0ada516242,p117,Md8ac9e184b,友だち学園,exact_title,linked,同名・期間内・作者一致,5,5,5,True
+Wb0194d51c9,p118,M5dcc3a91a6,サーキットの狼,exact_title,linked,同名・期間内・作者一致,229,229,229,True
+Wac2eb8a6d8,p119,Mf6ad7596ee,かわいいギャンブラ～,exact_title,linked,同名・期間内・作者一致,11,10,11,True
+Wd93a4acc53,p120,Mb97e80a25d,花も嵐も,exact_title,linked,同名・期間内・作者一致,32,32,32,True
+W8b1c5d5d53,p121,Me2c0c3ee18,虎のレーサー,exact_title,linked,同名・期間内・作者表記不一致（要確認）,14,14,14,False
+W96c8a44381,p122,M543d2a01d9,友情学園,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+Waf0a353ee1,p123,M2778b384ea,ドーベルマン刑事,exact_title,linked,同名・期間内・作者一致,212,212,212,True
+Wbbe598774b,p124,Mf1b28cfbd8,学園よろず屋,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+W6c77b4e317,p125,M934ec59c76,江戸っ子辰ちゃん,exact_title,linked,同名・期間内・作者一致,4,3,4,True
+Wd74aa8556e,p126,Mcc21973946,ゼロの白鷹,exact_title,linked,同名・期間内・作者一致,34,34,34,True
+We012f6a2d9,p127,M8dd478963a,1・2のアッホ!!,exact_title,linked,同名・期間内・作者一致,129,129,129,True
+Wa81754a787,p128,M694f214c14,ブルーシティ,exact_title,linked,同名・期間内・作者一致,18,18,18,True
+W00a9dbe02f,p129,M831538e44e,温泉ボーイ,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+Wb3c3577953,p130,Mc0ccf9f444,悪たれ巨人,exact_title,linked,同名・期間内・作者一致,203,203,203,True
+W7a3fb0736b,p131,Mbd2105afd8,サテライトの虹,exact_title,linked,同名・期間内・作者一致,27,27,27,True
+W50e850193c,p132,M43e7a4c80b,暗黒神話,exact_title,linked,同名・期間内・作者一致,6,6,6,True
+W0421d433b6,p133,M9343ed32ef,プロレス対柔道,exact_title,linked,同名・期間内・作者一致,6,6,6,True
+Wfcc1e7a919,p134,Mf031cc5dfe,保安官ジョー,exact_title,linked,同名・期間内・作者表記不一致（要確認）,12,12,12,False
+W73a4398d9d,p135,M85cef1bf25,熱風の虎,exact_title,linked,同名・期間内・作者一致,33,33,33,True
+W7eef1825a5,p136,M3df794a299,東大一直線,exact_title,linked,同名・期間内・作者一致,167,167,167,True
+Wa846c05484,p137,M32cc8b94e8,べらんめえホームズ,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+Wd2ba434e90,p138,M80e1452e01,ボロンボ先生,exact_title,linked,同名・期間内・作者一致,12,11,12,True
+Wec96fb5c42,p139,M02ae0b813d,コンドルの翼,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+W6c0a749544,p140,Mc094392441,四丁目の怪人くん,exact_title,linked,同名・期間内・作者一致,33,33,33,True
+W07c90d512f,p141,M768c056c54,実録 巨人軍物語,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+W528d819654,p142,Mcfe58175d0,北斗の騎士,exact_title,linked,同名・期間内・作者一致,14,14,14,True
+Wef0cf07595,p143,Me25ebe2d6e,こちら葛飾区亀有公園前派出所,exact_title,linked,同名・期間内・作者一致,1949,1948,1949,True
+W8c11d092be,p144,M08652fc755,UFO狩り,exact_title,linked,同名・期間内・作者一致,4,4,4,True
+W2c1e5e7a73,p145,Mdc75c82f69,リングにかけろ,exact_title,linked,同名・期間内・作者一致,241,241,241,True
+W957044b374,p146,Mce7cafc8e6,闇の逃亡医,exact_title,linked,同名・期間内・作者一致,24,24,24,True
+W8407349583,p147,Mb6a86c7eff,朝太郎伝,exact_title,linked,同名・期間内・作者一致,107,107,107,True
+W761087b7e6,p148,M30ae66e9ec,やっちん,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+Wb1f2b274dc,p149,Mfc8eaf1ebc,JUMP民話劇場,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+W22ceabeaba,p150,Md4cbba3207,ジャンボでごめんなすって,exact_title,linked,同名・期間内・作者一致,9,9,9,True
+W074a28039c,p151,M9bef76694b,ホールインワン,exact_title,linked,同名・期間内・作者一致,126,126,126,True
+Wc6e421909f,p152,M5626592a57,白い狩人,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+Wa768cda0f5,p153,Mcae9de066a,ユーカリの木のもとで,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W26e3cdb46d,p154,Me213f40599,BIG1,exact_title,linked,同名・期間内・作者表記不一致（要確認）,20,20,20,False
+Wd1d14df6c1,p155,M0a6ae7f33e,怪奇!真夏の夜話,exact_title,linked,同名・期間内・作者一致,7,7,7,True
+W410979d28f,p156,Mae96f06619,すすめ!!パイレーツ,exact_title,linked,同名・期間内・作者一致,150,149,150,True
+W409ae360d4,p157,M5d3b1184c3,巨人たちの伝説,exact_title,linked,同名・期間内・作者一致,7,7,7,True
+We66ef06604,p158,M35daab60ae,孔子暗黒伝,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W9604987480,p159,Md8e9e1846d,ピンボケ写太,exact_title,linked,同名・期間内・作者一致,27,27,27,True
+W1cfb8611e3,p160,M41bab8e432,家族動物園,exact_title,linked,同名・期間内・作者一致,11,10,11,True
+Wf04305d25c,p161,M38e1c83fb9,さわやか万太郎,exact_title,linked,同名・期間内・作者一致,83,82,83,True
+W90e3da286c,p162,Mbf50f04f17,警察犬物語 警視庁・鑑識課雨野しげお奮闘記,exact_title,linked,同名・期間内・作者一致,47,47,47,True
+Wb27f647349,p163,Md34090839a,怪艇ポセイドン,exact_title,linked,同名・期間内・作者一致,9,9,9,True
+W5a265fa4d9,p164,M77bf410e70,カラテいのち,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+W0370af60c1,p166,M1bd82ec362,ロックンロールベースボール,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W20bd671bf1,p167,M131be525d9,ルーズ!ルーズ!!,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+W4676afe14b,p168,M033d93802e,渡り教師,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+Wd09af36ca8,p169,Mf439d1153d,びくびくニャンコ,exact_title,linked,同名・期間内・作者一致,12,10,12,True
+W1f37bfffe3,p170,M4d37390072,コブラ,exact_title,linked,同名・期間内・作者一致,2,2,2,True
+Wbf9e786857,p171,M50a064b88d,スタジオHELP,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+Wa51c902f66,p174,M65a5f5f24e,スカイイーグル,exact_title,linked,同名・期間内・作者一致,12,12,12,True
+W61b3f2a66d,p175,Ma01ebb3326,さすらい騎士道,exact_title,linked,同名・期間内・作者一致,12,12,12,True
+W19c8b9ea5e,p176,M15ceba5b7d,私立極道高校,exact_title,linked,同名・期間内・作者一致,42,41,42,True
+W0914426656,p177,Mdbba42a868,キン肉マン,exact_title,linked,同名・期間内・作者一致,400,398,399,True
+Wd2bc2831b8,p178,Ma7711684f2,テニスボーイ,exact_title,linked,同名・期間内・作者一致,87,87,87,True
+Wc311aca2f1,p179,M5269e562a5,黒き鷹,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W9523fc9121,p180,M6388874026,おはようミミちゃん,exact_title,linked,同名・期間内・作者一致,4,3,4,True
+W6c82b76bee,p181,Md26f2aa479,アイ・アム・ドッシー,exact_title,linked,同名・期間内・作者一致,5,3,5,True
+W769deded0a,p182,M3b9e9fb66a,あっぱれ一家,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+Wc93c558c8f,p183,M8da24cd4ee,ラジコン戦争,exact_title,linked,同名・期間内・作者一致,20,19,20,True
+W8f9d7840c2,p184,M2e2612d8c9,熱球水滸伝,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+Wcfae5bd5e8,p185,M5005f02f64,真直がいく,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+Wae6767e0a9,p186,Mf30096af60,ふたりのダービー,exact_title,linked,同名・期間内・作者一致,25,25,25,True
+W7d11d59088,p187,Mbbae44d17f,万年雪のみえる家,exact_title,linked,同名・期間内・作者一致,22,22,22,True
+W278cf125f5,p188,M54e89c4a86,リッキー台風,exact_title,linked,同名・期間内・作者一致,79,79,79,True
+W53c87bbce6,p189,M804d89d651,いずみちゃんグラフィティー,exact_title,linked,同名・期間内・作者一致,37,37,37,True
+Wc795167efe,p190,Mab1fbadf44,ダイヤモンドスター,exact_title,linked,同名・期間内・作者一致,18,18,18,True
+W6d00cc7ab1,p191,M3cf7646e99,Dr.スランプ,exact_title,linked,同名・期間内・作者一致,236,234,234,True
+W6bfdbe4135,p193,M12213509c2,出口兄弟奮戦記,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+W1be7dc5f37,p194,M9d02c8ab12,ビッグガン,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W6b0bc68a42,p195,Mc3e6303f4d,スーパー巨人,exact_title,linked,同名・期間内・作者一致,18,18,18,True
+Wcffff977fd,p196,M41cc5895af,山崎銀次郎,exact_title,linked,同名・期間内・作者一致,44,44,44,True
+W1f4ca6cb28,p197,Ma5b108765f,ワンマン・アーミー,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W0f6788a3e1,p198,M4886cea9fe,ショーアップ・ハイスクール,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W69c4ce0429,p199,M93a9edd6f1,ああ一郎,exact_title,linked,同名・期間内・作者表記不一致（要確認）,39,38,39,False
+Wfd9b3ca660,p200,Meded517cc5,マウンドの稲妻,exact_title,linked,同名・期間内・作者表記不一致（要確認）,10,10,10,False
+W928f589c11,p201,M29d25ed657,暴走ハンター,exact_title,linked,同名・期間内・作者一致,14,14,14,True
+W1cf2602918,p202,M1119b89973,激!!極虎一家,exact_title,linked,同名・期間内・作者一致,111,111,111,True
+W06834111c5,p203,M412ba9be3c,黄金のバンタム,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+W3c3f2a87e0,p204,M3cdfb7fe3b,3年奇面組,exact_title,linked,同名・期間内・作者一致,78,78,78,True
+W7bc97fd7bf,p205,M854fb45b8f,ぼくたちの戦線,exact_title,linked,同名・期間内・作者一致,5,5,5,True
+W40a0a46ce2,p206,Md57ac274b1,ブンの青シュン!,exact_title,linked,同名・期間内・作者一致,60,60,60,True
+Wb8210f3677,p207,M241357f716,マリオ,exact_title,rejected,同名別作品候補（作者不一致・期間外）,1,0,0,False
+W895835bfd1,p209,Me026e933fd,ひのまる劇場,exact_title,linked,同名・期間内・作者一致,24,24,24,True
+W01c0240817,p210,M1c7bb9f955,フォーエバー神児くん,exact_title,linked,同名・期間内・作者一致,30,30,30,True
+W86d2dbe384,p211,Mc76bcc8da5,キャプテン翼,exact_title,linked,同名・期間内・作者一致,363,356,357,True
+W0cd55e35ca,p212,Md377e458a8,ファインプレイ,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W2f98309f5f,p213,Mbcd3c881da,魔剣士,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+W65e741b92d,p214,Mb292ea1075,ロックンロール物語,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wa80d5d8822,p215,M20b7b7abbe,ガッツトライ,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wec7e799ae7,p217,Ma4d2f909b6,街道レーサーGO,exact_title,linked,同名・期間内・作者一致,23,23,23,True
+W2e4032f1a0,p218,Mdf9172d931,シャカの息子,exact_title,linked,同名・期間内・作者一致,19,19,19,True
+W0fc968fe12,p219,Mf09d43365d,ギャルがライバル!!,exact_title,linked,同名・期間内・作者一致,37,37,37,True
+W0425d9dc2b,p220,M2fc3e4cc72,青空フィッシング,exact_title,linked,同名・期間内・作者一致,42,42,42,True
+Wcefa875d6e,p221,Md41506adbe,甲子園の狼,exact_title,linked,同名・期間内・作者一致,4,4,4,True
+Wf13ae991bc,p222,M946a066ed5,キャッツアイ,exact_title,linked,同名・期間内・作者一致,1,0,1,True
+W72bea53a15,p223,M013f4b8b85,ストップ!!ひばりくん!,exact_title,linked,同名・期間内・作者一致,61,61,61,True
+W60139792cc,p224,M0433fefe28,ブラックエンジェルズ,exact_title,linked,同名・期間内・作者一致,179,179,179,True
+W8acc223c2f,p225,M747432d9ea,イカロスの拳,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wf4446767d8,p226,Mcc6796beaa,コマンダー0,exact_title,linked,同名・期間内・作者表記不一致（要確認）,15,15,15,False
+W205863fa6a,p228,M889011206d,ごめんください!!アリゲーター,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+Wd6a12b67ae,p229,M753479eb75,風魔の小次郎,exact_title,linked,同名・期間内・作者一致,96,96,96,True
+Wd2ebb16f29,p230,Ma8cf66fc19,キックオフ,exact_title,linked,同名・期間内・作者一致,97,96,97,True
+Wf888d3cc6a,p231,M1ad61596ce,ハイスクール!奇面組,exact_title,linked,同名・期間内・作者一致,261,261,261,True
+Wac5cae8372,p233,M0c32a6307c,よろしく春一番,exact_title,linked,同名・期間内・作者一致,12,12,12,True
+W7c879c94e8,p236,M5ab05cde5b,おみそれ!トラぶりっ娘,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W8f9813579f,p237,Me09f4f120a,やぶれかぶれ,exact_title,linked,同名・期間内・作者一致,28,28,28,True
+W9e3bbf209a,p238,Me00fe702b7,野武がゆく,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+Wac85ee4944,p240,M3d1bcc17b4,翔と大地,exact_title,linked,同名・期間内・作者一致,31,30,31,True
+W578b6ca87a,p241,M5d003ba116,海の戦士,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wfc4f3eadee,p242,M0f4ebbd839,よろしくメカドック,exact_title,linked,同名・期間内・作者一致,88,88,88,True
+W9d9676ea00,p243,M698f48f6e4,鉄のドンキホーテ,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wd6d6046ec1,p244,M8fb9517eb2,滅菌部隊,exact_title,linked,同名・期間内・作者一致,5,5,5,True
+Wf4768e2edf,p246,M305d5d924f,スキャンドール,exact_title,linked,同名・期間内・作者一致,36,36,36,True
+W9b4b72ca5f,p247,Md25b89e922,嗚呼!!毘沙門高校,exact_title,linked,同名・期間内・作者一致,20,20,20,True
+Wba2fa6737a,p252,Ma5cbb08cb8,天地を喰らう,exact_title,linked,同名・期間内・作者一致,62,62,62,True
+W40f675ede3,p253,M8fc9b558f5,アルバトロス飛んだ,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+We33c37a04c,p254,M55328818ae,北斗の拳,exact_title,linked,同名・期間内・作者一致,243,243,243,True
+Wf78e1ae9c6,p255,M8eeabd176c,魔少年ビーティー,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W14df065e0b,p256,Md11f59a33f,あした天兵,exact_title,linked,同名・期間内・作者一致,22,22,22,True
+Wf675d02213,p257,M3ef7e344c3,銀牙-流れ星 銀-,exact_title,linked,同名・期間内・作者一致,164,164,164,True
+Wedb655b1bc,p258,M4c60b86e90,機械戦士ギルファー,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+W46d0e1c795,p259,M1f2485b8c8,ボギーTHE GREAT,exact_title,linked,同名・期間内・作者一致,29,29,29,True
+W63ba8c1246,p260,M330b2c775f,Mr.ホワイティ,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W7575c97408,p261,M85c560eeb9,きまぐれオレンジ・ロード,exact_title,linked,同名・期間内・作者一致,156,156,156,True
+W127a2736df,p262,Ma5010a0070,とっても少年探検隊,exact_title,linked,同名・期間内・作者一致,8,8,8,True
+Wf64421182a,p264,M85456839a2,キラーBOY,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+W1c270c2543,p265,M21d8ed2dab,男坂,exact_title,linked,同名・期間内・作者一致,30,30,30,True
+W79547a3d4b,p266,Mb9377ce488,海人ゴンズイ,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+Wa2424471e0,p267,M422842ca3b,ガクエン情報部HIP,exact_title,linked,同名・期間内・作者一致,29,29,29,True
+W066f0a739c,p268,M19e1a4f861,バオー来訪者,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+Wbe837f3c68,p270,M5751703cd5,ばくだん,exact_title,linked,同名・期間内・作者一致,29,29,29,True
+We86ea2d8b6,p273,M2be7b61cba,ついでにとんちんかん,exact_title,linked,同名・期間内・作者一致,211,209,211,True
+W8e9b07b73b,p274,M7258da5f60,魁!!男塾,exact_title,linked,同名・期間内・作者一致,310,310,310,True
+W7a0b2be698,p276,M6ff33b6c5e,飛ぶ教室,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+W37d045477f,p277,Mc7587dc86f,BLACK KNIGHT バット,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wc1e90bcd94,p278,Mbdb61d1798,ジャストACE,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W410fa86a7f,p279,M903b1716d3,ウルフにKISS,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+W99eccbbe4f,p280,Mddcfdfc044,ショーリ!!,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+Wbe8dd5b113,p282,M24282ad968,ラブ＆ファイヤー,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+Wa52abe835a,p283,M946feb851a,超機動員ヴァンダー,exact_title,linked,同名・期間内・作者一致,20,20,20,True
+W029d4a1864,p284,M8ff53d0d2b,聖闘士星矢,exact_title,linked,同名・期間内・作者一致,245,245,245,True
+W5a13319cdb,p286,Mf5414d52b9,赤龍王,exact_title,linked,同名・期間内・作者一致,50,50,50,True
+W74dd754fc6,p287,M8c792366e6,アニマル拳士,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wde164bebee,p288,Mdd32485184,ターヘルアナ富子,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+W9e2c7d4556,p289,Mdc1160caa6,はなったれBoogie,exact_title,linked,同名・期間内・作者一致,9,9,9,True
+Wa5831aca19,p290,Me65b17cfbd,メタルK,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wb00114f236,p292,Ma234f25bea,空のキャンバス,exact_title,linked,同名・期間内・作者一致,59,59,59,True
+W5233ca7a44,p293,M381468a746,ハッスル拳法つよし,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W71a801b44b,p294,Meeaa76460f,くおん・・・,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W075a0cebd9,p295,Meb2fce7eb5,県立海空高校野球部員山下たろ～くん,exact_title,linked,同名・期間内・作者一致,178,178,178,True
+W1368d5709f,p296,M6bf4929b43,キララ,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+Wf27294aa5a,p297,M72937e2ae7,アカテン教師梨本小鉄,exact_title,linked,同名・期間内・作者一致,30,30,30,True
+Wee8a119794,p298,Ma9bf514657,ジョジョの奇妙な冒険,exact_title,linked,同名・期間内・作者一致,595,592,595,True
+W7052cc9cc3,p299,M003fac3050,スタア爆発,exact_title,linked,同名・期間内・作者一致,19,19,19,True
+Wf10203e664,p300,M0dc3c533c4,PANKRABOY,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W98d59ac58c,p301,Mc2114a7061,魔神竜バリオン,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+Wda4908cdd1,p302,M32fc99dbf7,燃える!お兄さん,exact_title,linked,同名・期間内・作者一致,188,188,188,True
+Wddda84e91c,p303,Mde90b97d50,ゴッドサイダー,exact_title,linked,同名・期間内・作者一致,78,78,78,True
+W9d548cfa56,p304,Mc71e66a639,特別交通機動隊SUPER PATROL,exact_title,linked,同名・期間内・作者一致,16,15,16,True
+W7d83b209da,p305,Mc039d88f8a,プレゼント・フロムLEMON,exact_title,linked,同名・期間内・作者一致,19,19,19,True
+W34ae7d52aa,p306,M38d3b33728,ゆうれい小僧がやってきた!,exact_title,linked,同名・期間内・作者一致,42,41,42,True
+Wfeeacfeb0b,p309,Md545fb51f3,おとぼけ茄子先生,exact_title,linked,同名・期間内・作者一致,21,21,21,True
+Wc451d078f1,p311,M1546413b51,コスモスストライカー,exact_title,linked,同名・期間内・作者表記不一致（要確認）,13,13,13,False
+Wf3ca5b8efb,p312,M7c967efa75,はるかかなた,exact_title,linked,同名・期間内・作者一致,20,20,20,True
+Wa1b99db07d,p313,M018daca040,BASTARD!! 暗黒の破壊神,exact_title,rejected,期間外,12,0,0,True
+Wa1b99db07d,p313,Mb12d9ff5ea,BASTARD!! -暗黒の破壊神-,exact_title,linked,同名・期間内・作者一致,82,73,73,True
+W7a230315ad,p315,M88b7f370da,セコンド,exact_title,linked,同名・期間内・作者一致,6,6,6,True
+W59d4f2a72e,p316,M02c0fb1966,神様はサウスポー,exact_title,linked,同名・期間内・作者一致,109,109,109,True
+Wc6b13d27df,p318,Mb233796715,虹のランナー,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+We43a58dda6,p319,Md513bab8e4,ろくでなしBLUES,exact_title,linked,同名・期間内・作者一致,420,420,420,True
+Wd43acf090d,p320,Ma3709b0f25,-甲冑の戦士-雅武,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+W56529bf923,p321,M5d0befd914,舞って!セーラー服騎士,exact_title,linked,同名・期間内・作者一致,12,12,12,True
+Wd55fa0695c,p322,M2a5f2d27b3,翔の伝説,exact_title,linked,同名・期間内・作者一致,25,25,25,True
+W7d3aff1368,p323,M49d8201715,まじかる☆タルるートくん,exact_title,linked,同名・期間内・作者一致,188,187,188,True
+W5bd2b2f6e3,p324,Ma90989b4a5,ボクはしたたか君,exact_title,linked,同名・期間内・作者一致,69,69,69,True
+W03df68b5a0,p325,Mc89cedbca5,恐竜大紀行,exact_title,linked,同名・期間内・作者一致,12,12,12,True
+W601595360b,p326,M9561a4e3fa,CYBERブルー,exact_title,linked,同名・期間内・作者一致,31,31,31,True
+Wa322f24c57,p327,M754e8b6ec2,スーパーマシンRUN,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+Wfe515fc43e,p329,M4a628807eb,CYBORGじいちゃんG,exact_title,linked,同名・期間内・作者表記不一致（要確認）,32,31,32,False
+W379f53331e,p330,Mf5b208e521,隼人18番勝負,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+W4f1ca20191,p331,M923443f72f,SCRAP三太夫,exact_title,linked,同名・期間内・作者一致,19,17,19,True
+W3f1f8d3ccf,p332,M31c3c2d5dc,てんで性悪キューピッド,exact_title,linked,同名・期間内・作者一致,32,32,32,True
+Wf6635c0de5,p333,Md8b8be4574,カメレオンジェイル,exact_title,linked,同名・期間内・作者表記不一致（要確認）,12,12,12,False
+W6d30977a18,p334,M31489dab25,剣客渋井柿之介,exact_title,linked,同名・期間内・作者一致,13,11,13,True
+We3b0548695,p335,Mac809685ce,ザ・グリーン・アイズ,exact_title,linked,同名・期間内・作者一致,21,21,21,True
+Wea6ae01f2c,p336,Me564c4c1d5,とびっきり!,exact_title,linked,同名・期間内・作者一致,32,32,32,True
+W059814309e,p337,M2cf3fe6a5c,DRAGON QUEST ダイの大冒険,exact_title,linked,同名・期間内・作者一致,342,342,342,True
+W5af268570e,p341,M46ae6db4fa,花の慶次-雲のかなたに-,exact_title,linked,同名・期間内・作者一致,166,165,166,True
+W0664d0e645,p342,M24f1fdd5c4,ひかる!チャチャチャッ!!,exact_title,linked,同名・期間内・作者一致,60,60,60,True
+W186da073d0,p343,M3ff49dd173,酒呑・ドージ,exact_title,linked,同名・期間内・作者表記不一致（要確認）,16,15,16,False
+Wf23f73b30e,p344,Me9669585d9,クライシスダイバー,exact_title,linked,同名・期間内・作者一致,12,12,12,True
+W546d7f2b17,p348,M11de989c4b,蹴撃手マモル,exact_title,linked,同名・期間内・作者一致,32,32,32,True
+Wa0c87fd7d6,p350,M019cdb2cc0,SLAM　DUNK,exact_title,linked,同名・期間内・作者一致,273,273,273,True
+W9088a12375,p351,M6525bfbf7b,珍遊記-太郎とゆかいな仲間たち-,exact_title,linked,同名・期間内・作者一致,62,62,62,True
+W6e46651452,p352,M0ff6882464,てんぎゃん-南方熊楠伝-,exact_title,linked,同名・期間内・作者一致,12,12,12,True
+Wc0c4b1717c,p353,M56f9201abf,幽☆遊☆白書,exact_title,linked,同名・期間内・作者一致,174,174,174,True
+W2535716e2d,p354,M3b81cad3b0,超機動暴発蹴球野郎 リベロの武田,exact_title,linked,同名・期間内・作者一致,83,83,83,True
+W474e5c377c,p355,M43acab46c9,アウターゾーン,exact_title,linked,同名・期間内・作者一致,121,120,121,True
+W07ed5897ae,p356,Me80d2aec56,ペナントレース やまだたいちの奇蹟,exact_title,linked,同名・期間内・作者一致,126,126,126,True
+We15e1e9e3f,p357,Ma319b4b234,タイムウォーカー零,exact_title,linked,同名・期間内・作者一致,23,22,23,True
+W1c774cce7f,p358,M08f5d3d1c2,ドンボルカン-聖なる男の伝説-,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+Wa087112933,p359,M5dcf3682ad,Fの閃光 アイルトン・セナの挑戦!!,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+Wb9a4ff3a6c,p360,M10835e020c,天より高く!,exact_title,linked,同名・期間内・作者一致,18,18,18,True
+W9324a4c0ec,p361,M1d85535955,天外君の華麗なる悩み,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+W502c18f243,p362,Me9c7dea727,天燃色男児BURAY,exact_title,linked,同名・期間内・作者表記不一致（要確認）,13,13,13,False
+W74770bb677,p364,M0ca51bbdcf,チェンジUP!!,exact_title,linked,同名・期間内・作者一致,21,21,21,True
+W10f86c5123,p365,M1b0bd3e1ef,モンモンモン,exact_title,linked,同名・期間内・作者一致,85,84,85,True
+We9d05b838b,p366,Meb26d910e6,柳生烈風剣連也,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wb043e92314,p367,Meb486112e9,爆発!宇宙クマさん タータ・ベア ＆菊千代くん | 爆発!宇宙クマさん タータ・ベア＆菊千代くん,exact_title,linked,同名・期間内・作者一致,14,14,14,True
+W4118ace242,p368,M94d03bb51c,瑪羅門の家族,exact_title,linked,同名・期間内・作者一致,38,37,38,True
+W27285cffff,p370,Macf9f55736,ボンボン坂高校演劇部,exact_title,linked,同名・期間内・作者一致,141,141,141,True
+Wadd83eb565,p371,Mc89e30af80,SILENT KNIGHT翔,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+Wf047880c6b,p372,Mbfce0f8652,大相撲刑事,exact_title,linked,同名・期間内・作者一致,11,10,11,True
+W9593e9d8a1,p373,M437f5a9734,CHIBI,exact_title,linked,同名・期間内・作者一致,54,53,54,True
+W203aa8f5b6,p374,Mfca36ca76b,究極 変態仮面,exact_title,linked,同名・期間内・作者一致,54,53,54,True
+W226c51808d,p376,M83da59006f,PSYCHO+,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W660b734e9c,p377,M4e52b4d7e3,力人伝説 -鬼を継ぐ者-,exact_title,linked,同名・期間内・作者一致,21,21,21,True
+Wf53d57cae6,p378,M39daf2cec7,ファイアスノーの風,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+We52fb11e45,p379,M02b057f7c6,原色超人PAINT MAN,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+Webf5fca557,p380,M073dd0e314,VICE -ヴァイス-,exact_title,linked,同名・期間内・作者表記不一致（要確認）,10,10,10,False
+Wb3c2aa662e,p382,Md8072887e5,こもれ陽の下で・・・,exact_title,linked,同名・期間内・作者一致,25,25,25,True
+W16b0034417,p383,M1cd401b030,とってもラッキーマン,exact_title,linked,同名・期間内・作者一致,189,188,189,True
+W48558d3368,p384,M25253c6145,D・N・A²～何処かで失くしたあいつのアイツ～,exact_title,linked,同名・期間内・作者一致,42,42,42,True
+W4e226d949b,p385,Mb20cca002e,地獄先生ぬ～べ～,exact_title,linked,同名・期間内・作者一致,277,276,276,True
+Wcd3ca6ecc6,p387,Mfcd84a0b38,超弩級戦士ジャスティス,exact_title,linked,同名・期間内・作者一致,14,14,14,True
+Waff8e35ce3,p388,M3b197a49d1,暗闇をぶっとばせ!,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+Wdbf19ff434,p389,Md33da77e24,BOMBER GIRL,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W2eda985c21,p390,M3e99a540dc,翠山ポリスギャング,exact_title,linked,同名・期間内・作者一致,20,20,20,True
+W4d1d2da384,p391,Ma105ff84b7,地獄戦士 魔王,exact_title,linked,同名・期間内・作者表記不一致（要確認）,28,28,28,False
+Wcf1026238f,p392,M0486f8b064,影武者徳川家康,exact_title,linked,同名・期間内・作者一致,51,50,51,True
+W1ced3fd3b8,p393,Me38b90bd5a,王様はロバ～はったり帝国の逆襲～,exact_title,linked,同名・期間内・作者一致,126,126,126,True
+W811a05adf3,p394,M60690e632e,キャプテン翼 ワールドユース編,exact_title,linked,同名・期間内・作者一致,158,158,158,True
+Wfd09323c25,p395,M4201f106e7,るろうに剣心 -明治剣客浪漫譚-,exact_title,linked,同名・期間内・作者一致,257,255,256,True
+W2fb92ebafd,p396,M48da805e83,まんゆうき ～ばばあと あわれな げぼくたち～,exact_title,linked,同名・期間内・作者一致,21,21,21,True
+W90e3e4c96b,p397,M10afc88fa4,不可思議堂奇譚,exact_title,linked,同名・期間内・作者一致,10,9,10,True
+Wed7ef42773,p398,Mf8012e12c0,うるとら☆イレブン,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W52b4c0129a,p399,Ma2faa93d55,奴の名はMARIA,exact_title,linked,同名・期間内・作者表記不一致（要確認）,9,9,9,False
+W6daa8bb057,p400,M82abb38898,東京犯罪物語 -菩薩と不動-,exact_title,linked,同名・期間内・作者一致,9,9,9,True
+W9f2185ba5b,p401,M51e31b40a0,BAKUDAN,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+Wd74b7f519e,p402,M9ebb6dea33,RASH!!,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+W17eaf5d8d4,p403,M4eefdfa69a,みどりのマキバオー,exact_title,linked,同名・期間内・作者一致,150,150,150,True
+W6e8f399bd6,p404,M2552eb6d6d,MIND ASSASSIN,exact_title,linked,同名・期間内・作者一致,28,27,28,True
+Wd7cf213388,p405,Mfebe5e2cc3,密・リターンズ!,exact_title,linked,同名・期間内・作者一致,58,58,58,True
+Wed5ebf3f5c,p406,Meb5f7a8c36,陣内流柔術武闘伝 真島クンすっとばす!!,exact_title,linked,同名・期間内・作者一致,140,140,140,True
+Wbbd84c7244,p407,M7fbfa7d09d,元気やでっ,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W582fe19afc,p408,M3a1215b604,猛き龍星,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+W44ecba356f,p409,M0927ec5bf2,人形草紙あやつり左近,exact_title,linked,同名・期間内・作者一致,31,30,31,True
+W179b0713b5,p410,Md6cbd917b1,竜童のシグ,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+W417547536f,p411,M5054eeeed3,SHADOW LADY,exact_title,linked,同名・期間内・作者一致,24,23,24,True
+W3a5a21740b,p412,Mcc3572344d,モートゥル・コマンドーGUY,exact_title,linked,同名・期間内・作者一致,13,12,13,True
+W943f0c0274,p413,M66005506a7,惑星をつぐ者,exact_title,linked,同名・期間内・作者一致,9,9,9,True
+W1c9aa1bb9c,p414,M9606aca937,レベルE,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+W3b39cc9856,p415,Mc3112d3896,水のともだちカッパーマン,exact_title,linked,同名・期間内・作者一致,35,35,35,True
+W08ef45e7e1,p416,Mc6ea38aacf,かおす寒鰤屋,exact_title,linked,同名・期間内・作者一致,10,9,10,True
+W21b8973dfa,p417,M251de3b9e5,セクシーコマンドー外伝 すごいよ!!マサルさん,exact_title,linked,同名・期間内・作者一致,79,79,79,True
+W0a47d38537,p418,M9c5ad2861f,WILD HALF,exact_title,linked,同名・期間内・作者一致,142,142,142,True
+W4186f31010,p419,M4d4da0a09d,鬼が来たりて,exact_title,linked,同名・期間内・作者一致,14,13,14,True
+W8c6e8387a3,p420,M30d9669fda,幕張,exact_title,linked,同名・期間内・作者一致,82,82,82,True
+Wc4ed93302a,p421,Mb2e7a9d228,神光援団紳士録,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+Wc57e5e4612,p423,M556be5ed6a,K.O.マサトメ,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+W1ca83ad997,p424,Md845f9d7a4,封神演義,exact_title,linked,同名・期間内・作者一致,206,206,206,True
+W4d2d5e42e4,p425,M4be84a8422,ドルヒラ,exact_title,linked,同名・期間内・作者一致,14,14,14,True
+W7413b9b1b8,p426,Mbc9b1bd248,心理捜査官 草薙葵,exact_title,linked,同名・期間内・作者一致,23,23,23,True
+Wbaa64c8398,p427,M5724047b2f,遊☆戯☆王,exact_title,linked,同名・期間内・作者一致,343,343,343,True
+W68e05b82f4,p428,M12c7bf3089,魔女娘Vivian,exact_title,linked,同名・期間内・作者一致,43,43,43,True
+W66791164dc,p429,M9ba10bd91a,BE TAKUTO～野蛮なれ～,exact_title,linked,同名・期間内・作者一致,20,20,20,True
+Wd7025874fc,p431,M416e69b241,私のカエル様,exact_title,linked,同名・期間内・作者一致,14,13,14,True
+W20f68ee709,p432,Mda163ae958,花さか天使テンテンくん,exact_title,linked,同名・期間内・作者一致,162,161,162,True
+W39723b0c4a,p433,Maab4d3d965,仏ゾーン,exact_title,linked,同名・期間内・作者一致,19,19,19,True
+W3bdd386807,p434,Meb71ef0826,I''s,exact_title,linked,同名・期間内・作者一致,86,86,86,True
+Wf3ae547bf0,p435,M73d0d408e8,Wrestling with もも子,exact_title,linked,同名・期間内・作者一致,18,18,18,True
+W8f2b547e5b,p436,Md980a67d45,Merry Wind,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+Wa94319b63b,p437,Mf1533f99ee,JOKER,exact_title,linked,同名・期間内・作者一致,16,15,16,True
+Wea652a9b71,p438,Maebf9e960c,世紀末リーダー伝たけし!,exact_title,linked,同名・期間内・作者一致,237,237,237,True
+W894535205b,p439,M692ecec5e9,ONE PIECE,exact_title,linked,同名・期間内・作者一致,873,873,873,True
+Wde212a81f6,p440,Md92d293096,COOL～RENTAL BODYGUARD～,exact_title,linked,同名・期間内・作者一致,19,18,19,True
+Wcfc490402c,p441,Maf4590dbf5,きりん～The Last Unicorn～,exact_title,linked,同名・期間内・作者一致,20,20,20,True
+W55d420477d,p442,M958b768e20,COWA!,exact_title,linked,同名・期間内・作者一致,14,14,14,True
+W07ff85684a,p443,Mbe06ca35c1,明稜帝梧桐勢十郎,exact_title,linked,同名・期間内・作者一致,95,95,95,True
+Wbace774e5a,p444,M82c64df207,画-ROW,exact_title,linked,同名・期間内・作者一致,9,9,9,True
+W67ef5726e8,p445,Ma92b44c4bd,ROOKIES,exact_title,linked,同名・期間内・作者一致,233,233,233,True
+We7efe43b41,p446,Mdb63ff83d8,少年探偵Q,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+W33ed120374,p447,M00c83ddf2f,河童レボリューション,exact_title,linked,同名・期間内・作者一致,20,17,20,True
+Wcb723d3010,p448,Madfe9d05f5,ホイッスル!,exact_title,linked,同名・期間内・作者一致,216,216,216,True
+W1fbcc430d5,p449,Mcd098f2318,HUNTER×HUNTER,exact_title,linked,同名・期間内・作者一致,366,366,366,True
+Wfb152a460f,p450,Md43d2bfe8c,シャーマンキング,exact_title,linked,同名・期間内・作者一致,283,283,283,True
+Wa7e21efa37,p451,M226f634d4e,カジカ,exact_title,linked,同名・期間内・作者一致,12,12,12,True
+Wca41cee480,p452,M225c3af703,Base Boys,exact_title,linked,同名・期間内・作者一致,18,18,18,True
+W4b4e2255b1,p454,M346cac5b39,ライジングインパクト,exact_title,linked,同名・期間内・作者一致,145,145,145,True
+W0135329a10,p455,M303061898e,身海魚 SHINKAIGYO,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wcd35ff6c25,p456,M89e4862c5e,ヒカルの碁,exact_title,linked,同名・期間内・作者一致,197,196,197,True
+W029dd192aa,p457,M78d75a446c,邪馬台幻想記,exact_title,linked,同名・期間内・作者一致,18,17,18,True
+Wa91c57039b,p459,Mbbfe96dca3,大好王 ダイスキング,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+W9b8cda18cc,p460,M67298afc9f,武士沢レシーブ,exact_title,linked,同名・期間内・作者一致,20,20,20,True
+W735513d5bc,p461,M296441d3bb,マッハヘッド,exact_title,linked,同名・期間内・作者一致,14,13,14,True
+W3016fd45aa,p462,M35c26b3d47,サバイビー,exact_title,linked,同名・期間内・作者一致,20,20,20,True
+W5ad8a736fe,p463,M6d5412da36,テニスの王子様,exact_title,linked,同名・期間内・作者一致,381,379,380,True
+Wfa561699a8,p464,M9b855c9570,CHILDRAGON,exact_title,linked,同名・期間内・作者表記不一致（要確認）,13,12,13,False
+Wbc16252670,p465,M0c9aff39eb,ZOMBIE POWDER,exact_title,linked,同名・期間内・作者一致,27,27,27,True
+W8fc6ace999,p466,Mcb19b0d0f3,NARUTO-ナルト-,exact_title,linked,同名・期間内・作者一致,709,698,709,True
+Wbcba0c5e82,p467,Mc0881c239e,ROMANCERS,exact_title,linked,同名・期間内・作者一致,20,19,19,True
+W9ba92e50d0,p468,M6f2d2e3258,ジョジョの奇妙な冒険 Part6 ストーンオーシャン,exact_title,linked,同名・期間内・作者一致,155,155,155,True
+W34b39e33c7,p469,Me96296efd8,無頼男 -ブレーメン-,exact_title,linked,同名・期間内・作者一致,82,82,82,True
+W38ac1c7ff8,p470,M0ed58d94e6,ツリッキーズ ピン太郎,exact_title,linked,同名・期間内・作者一致,19,19,19,True
+Wc5c8fade17,p471,M4ec335a253,三獣士,exact_title,linked,同名・期間内・作者一致,20,19,20,True
+Wf8287c9d52,p472,M0833ee3b0e,SAND LAND,exact_title,linked,同名・期間内・作者一致,14,14,14,True
+W76dd888931,p473,Mcd2fe0f853,ノルマンディーひみつ倶楽部,exact_title,linked,同名・期間内・作者一致,46,46,46,True
+W128eeb02c4,p474,M493e53c921,BLACK CAT,exact_title,linked,同名・期間内・作者一致,185,185,185,True
+Wa1042dcdd5,p475,Mf2af32f170,カイゼルスパイク,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+W8c378a4230,p476,M3e55d7c132,ロケットでつきぬけろ!,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W5601fbba56,p477,M8cf8fbe00e,ピューと吹く!ジャガー,exact_title,linked,同名・期間内・作者一致,436,436,436,True
+We7e8a56d0d,p478,Mf4c793d6b1,純情パイン,exact_title,linked,同名・期間内・作者一致,14,13,14,True
+W22496e6827,p479,M8fda6ddc2f,りりむキッス,exact_title,linked,同名・期間内・作者一致,25,24,25,True
+Wbceb8931be,p480,M4b6a027902,バカバカしいの!,exact_title,linked,同名・期間内・作者一致,13,12,13,True
+Wf9ad4e1a8d,p481,M96951f9b59,GUN BLAZE WEST,exact_title,linked,同名・期間内・作者一致,28,28,28,True
+W17a225fa9a,p482,M4a2adef47e,重臣 猪狩虎次郎,exact_title,linked,同名・期間内・作者一致,22,22,22,True
+W80bb401560,p483,M535e0cac5a,ボボボーボ・ボーボボ,exact_title,linked,同名・期間内・作者一致,247,230,247,True
+W4971a3bbc8,p484,M3d97598471,Mr.FULLSWING,exact_title,linked,同名・期間内・作者一致,227,227,227,True
+W17c1189639,p485,M20361e6f5f,鴉MAN,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+Wb034dbc5b2,p487,Mf3c0ad3ba5,BLEACH,exact_title,linked,同名・期間内・作者一致,700,700,700,True
+W1249289777,p488,M114acaedcb,I'm A Faker!,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+Wac816f746e,p489,M2e70760712,グラン・バガン,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+Wa14dfd50de,p490,Mba51768331,もののけ!にゃんタロー,exact_title,linked,同名・期間内・作者一致,12,11,12,True
+W467ddd9359,p491,M839fb06d8c,ソワカ,exact_title,linked,同名・期間内・作者一致,22,22,22,True
+Waadb758da6,p492,Mf2ca66e886,サクラテツ対話篇,exact_title,linked,同名・期間内・作者一致,19,19,19,True
+Wea51887045,p493,Me79399ef3a,あっけら貫刃帖,exact_title,linked,同名・期間内・作者一致,13,12,13,True
+W549ea770de,p494,Md0904f5543,いちご100％,exact_title,linked,同名・期間内・作者一致,167,167,167,True
+W623ccdce65,p495,Ma364ac482c,少年エスパーねじめ,exact_title,linked,同名・期間内・作者一致,21,20,21,True
+W7aef3c0bd3,p496,M826455fd2f,プリティフェイス,exact_title,linked,同名・期間内・作者一致,52,52,52,True
+W8a3e8986f6,p497,M2b5dfc0033,NUMBER 10,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W3742f6d6b1,p498,M162083b969,アイシールド21,exact_title,linked,同名・期間内・作者一致,335,333,335,True
+W85f350db1e,p499,M72bf7873bf,SWORD BREAKER,exact_title,linked,同名・期間内・作者一致,17,16,17,True
+We09d01cfe4,p501,M4b2db55158,Ultra Red,exact_title,linked,同名・期間内・作者一致,34,34,34,True
+W22d280f7c7,p502,M4cbf660b47,グラナダ -究極科学探検隊-,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+W9bd1386ff1,p503,M33ef9076b3,TATTOO HEARTS,exact_title,linked,同名・期間内・作者一致,15,14,14,True
+W4814c61152,p504,M57db64f0b3,闇神コウ～暗闇にドッキリ!～,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+Wd58ed6747d,p505,Ma0d98c1e51,★SANTA!★,exact_title,linked,同名・期間内・作者一致,12,12,12,True
+W4f34e7758f,p506,M1880936982,キックスメガミックス!!,exact_title,linked,同名・期間内・作者一致,1,0,1,True
+W4f34e7758f,p506,Ma348525dfe,キックスメガミックス,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+Wcfbbba4b13,p507,Me5bbba9754,ごっちゃんです!!,exact_title,linked,同名・期間内・作者一致,37,37,37,True
+Wa22288c349,p508,M8856750fad,武装錬金,exact_title,linked,同名・期間内・作者一致,79,79,79,True
+W29b2883315,p509,M9660f6343a,神奈川磯南風天組,exact_title,linked,同名・期間内・作者一致,18,18,18,True
+W70ae161321,p510,M8cc417a7dc,戦国乱破伝サソリ,exact_title,linked,同名・期間内・作者一致,12,12,12,True
+W3115a75fdc,p511,Me240994367,サラブレッドと呼ばないで,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+W94de7e3b6d,p512,M0b0f655a15,神撫手,exact_title,linked,同名・期間内・作者一致,14,13,14,True
+Wf0a4162ba8,p513,Mb4634fb3b5,DEATH NOTE,exact_title,linked,同名・期間内・作者一致,110,108,110,True
+W5370b3ad42,p514,Mbe6aaf24b4,銀魂,exact_title,linked,同名・期間内・作者一致,644,644,644,True
+Wfc12eafed3,p515,M6990f01ad9,LIVE,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wdfdb01f490,p517,M467d9f6977,未確認少年ゲドー,exact_title,linked,同名・期間内・作者一致,48,47,48,True
+W1e3aa9bed9,p518,Mee64556211,無敵鉄姫スピンちゃん,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W973639be3d,p519,M2187c9302a,少年守護神,exact_title,linked,同名・期間内・作者一致,12,11,12,True
+W30a0453413,p520,M7c0de0d3c7,家庭教師ヒットマンREBORN!,exact_title,linked,同名・期間内・作者一致,410,409,410,True
+Wd3daa00017,p521,M5908f15a0b,D.Gray-man,exact_title,linked,同名・期間内・作者一致,186,186,186,True
+Wd4f6dda62d,p522,M6df9c9fbed,地上最速青春卓球少年 ぷーやん,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+Wd3ba6c25d3,p524,M9ef32de879,ムヒョとロージーの魔法律相談事務所,exact_title,linked,同名・期間内・作者一致,158,157,158,True
+W7d181324f9,p525,M46c7127cb7,ユート,exact_title,linked,同名・期間内・作者一致,21,21,21,True
+W6bc9b149cd,p526,M030eb5394b,魔人探偵脳噛ネウロ,exact_title,linked,同名・期間内・作者一致,203,202,203,True
+W12b05537e1,p527,M76618b32ea,カイン,exact_title,linked,同名・期間内・作者一致,19,19,19,True
+Wb252cf7c05,p528,M8501378254,タカヤ -閃武学園激闘伝-,exact_title,linked,同名・期間内・作者一致,38,37,38,True
+W0bea3354f6,p529,M9f66cd4ab1,切法師,exact_title,linked,同名・期間内・作者一致,19,18,19,True
+W8c81289073,p530,M55c94d6bb5,みえるひと,exact_title,linked,同名・期間内・作者一致,58,57,58,True
+W1a416aeaa6,p531,M42a9c344c6,太臓もて王サーガ,exact_title,linked,同名・期間内・作者一致,87,87,87,True
+W435fefead5,p532,Mfc26f69458,べしゃり暮らし,exact_title,linked,同名・期間内・作者一致,28,28,28,True
+W5bc2a7da04,p533,M64a823043f,大泥棒ポルタ,exact_title,linked,同名・期間内・作者一致,16,15,16,True
+W37cd60cd84,p534,Md616d4ce57,真説ボボボーボ・ボーボボ,exact_title,linked,同名・期間内・作者一致,58,58,58,True
+W393f3a13a7,p535,M6dd114f8f6,ツギハギ漂流作家,exact_title,linked,同名・期間内・作者一致,22,22,22,True
+Waa92dac857,p536,Mea203b79af,メゾン・ド・ペンギン,exact_title,linked,同名・期間内・作者一致,61,61,61,True
+Wd49cbaae29,p537,M2ce3b7c5f5,タカヤ -夜明けの炎刃王-,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+W8214a00b0d,p538,M0b9a77efd8,謎の村雨くん,exact_title,linked,同名・期間内・作者一致,23,22,23,True
+W2c71444ca9,p539,M703acbc773,To LOVEる -とらぶる-,exact_title,linked,同名・期間内・作者一致,162,162,162,True
+W9c01f42493,p540,M8d2029fd99,エム×ゼロ,exact_title,linked,同名・期間内・作者一致,99,99,99,True
+Wff86633802,p541,M0dfa9afd16,OVER TIME,exact_title,linked,同名・期間内・作者一致,19,19,19,True
+Wafa118a965,p542,M02b9ec7c36,斬,exact_title,linked,同名・期間内・作者一致,19,18,19,True
+W24cd44ce5f,p543,M004c5007d5,P2! -let's Play Pingpong!-,exact_title,linked,同名・期間内・作者一致,58,58,58,True
+W667db4da49,p545,M897a5922de,BLUE DRAGON ラルΩグラド,exact_title,linked,同名・期間内・作者一致,29,29,29,True
+We3431c152c,p546,M575f4d3fa6,神力契約者 M＆Y,exact_title,linked,同名・期間内・作者一致,11,10,11,True
+Wef1374dcca,p547,M2604228c25,重機人間ユンボル,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+Wdaa7f8e71d,p548,Mf74689e361,サムライうさぎ,exact_title,linked,同名・期間内・作者一致,67,67,67,True
+W0709521db6,p549,Me549b152b8,バレーボール使い 郷田豪,exact_title,linked,同名・期間内・作者一致,23,23,23,True
+Wed64682d72,p550,M2c41207e1a,ぼくのわたしの勇者学,exact_title,linked,同名・期間内・作者一致,60,60,60,True
+Wba2463aba3,p551,Md6f3a502bc,瞳のカトブレパス,exact_title,linked,同名・期間内・作者一致,16,15,16,True
+W32c900a1ce,p552,Mef779d5cb1,ベルモンド Le VisiteuR,exact_title,linked,同名・期間内・作者一致,19,19,19,True
+Wb5673a49f6,p553,M5d0a007328,SKET DANCE,exact_title,linked,同名・期間内・作者一致,289,288,289,True
+Waaf0ebaa4c,p554,M0a1f1a375b,初恋限定。,exact_title,linked,同名・期間内・作者一致,32,32,32,True
+We48e465f86,p555,Maa61bb960e,PSYREN-サイレン-,exact_title,linked,同名・期間内・作者一致,145,145,145,True
+W376be3416c,p556,M225abdda77,K.O.SEN,exact_title,linked,同名・期間内・作者一致,12,12,12,True
+Wfe23a42df4,p557,Me6c8dfa4ed,MUDDY,exact_title,linked,同名・期間内・作者一致,13,12,13,True
+We41b462894,p558,Macccf0c2be,私立ポセイドン学園高等部,exact_title,linked,同名・期間内・作者一致,18,18,18,True
+W783e6987ab,p559,M754bd26193,ぬらりひょんの孫,exact_title,linked,同名・期間内・作者一致,208,207,208,True
+W835832b346,p560,M985040fa46,バリハケン,exact_title,linked,同名・期間内・作者一致,34,34,34,True
+W88e6e2a11b,p561,Maa746528d2,ダブルアーツ,exact_title,linked,同名・期間内・作者一致,23,23,23,True
+W4d3ce2921d,p562,M752a410fb5,ヘタッピマンガ研究所R,exact_title,linked,同名・期間内・作者一致,18,18,18,True
+W11c3c300eb,p563,Mdc5423c243,トリコ,exact_title,linked,同名・期間内・作者一致,398,396,397,True
+W94c9b3c1e7,p564,Me9b4b57f4a,どがしかでん!,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+W80b74a06c5,p565,M708ed04745,バクマン。,exact_title,linked,同名・期間内・作者一致,176,176,176,True
+W9dd2613c1b,p566,Mb0e884b6c1,いぬまるだしっ,exact_title,linked,同名・期間内・作者一致,182,181,182,True
+W7f6a2066a0,p567,Mcf49797592,チャゲチャ,exact_title,linked,同名・期間内・作者一致,8,8,8,True
+W3740955aae,p568,M770b46ec24,アスクレピオス,exact_title,linked,同名・期間内・作者一致,20,19,20,True
+W1f097d32aa,p569,Md2c56821b6,マイスター,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W96ae226c43,p570,Md2f6405619,黒子のバスケ,exact_title,linked,同名・期間内・作者一致,277,275,277,True
+W6d71fa81c5,p571,M3c3db956a3,ぼっけさん,exact_title,linked,同名・期間内・作者一致,18,18,18,True
+W921a35bef3,p572,Mc2f4646b7d,べるぜバブ,exact_title,linked,同名・期間内・作者一致,241,240,241,True
+Wd71fd97e1e,p573,Me8e40e2165,フープメン,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+Wab7c1a4933,p574,Ma3b2c6d594,めだかボックス,exact_title,linked,同名・期間内・作者一致,193,192,193,True
+Wba4ba332fe,p575,M90630f0727,AKABOSHI-異聞水滸伝-,exact_title,linked,同名・期間内・作者一致,24,24,24,True
+Wd904b5eb26,p576,Mfea5c443bd,あねどきっ,exact_title,linked,同名・期間内・作者一致,26,26,26,True
+W7a665aced8,p577,Mae88fe2fdc,鍵人-カギジン-,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+Wecf30469dd,p578,M6eff5a3098,わっしょい!わじマニア,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+W6308c8be33,p579,M01d8c13da5,保健室の死神,exact_title,linked,同名・期間内・作者一致,87,87,87,True
+W4e703fe3f6,p580,M217d78cfe7,賢い犬リリエンタール,exact_title,linked,同名・期間内・作者一致,33,32,33,True
+Wb80687b43f,p581,M58a68b0c00,ねこわっぱ!,exact_title,linked,同名・期間内・作者一致,14,13,14,True
+Wb67c574186,p582,M231f402029,新世紀アイドル伝説 彼方セブンチェンジ,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+W1b08e758f3,p583,M27c4417ea7,LOCK ON!,exact_title,linked,同名・期間内・作者一致,19,18,19,True
+W1bd7b45ca3,p585,M1511d6f123,メタリカメタルカ,exact_title,linked,同名・期間内・作者一致,18,17,18,True
+Wdbf17a203b,p586,Mebfe55129d,少年疾駆,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+Wa1ce91e649,p588,Me8b39237e9,逢魔ヶ刻動物園,exact_title,linked,同名・期間内・作者一致,38,37,38,True
+W1a3172b1bb,p590,Mdb18b966bf,LIGHT WING,exact_title,linked,同名・期間内・作者一致,21,21,21,True
+W62191fc5ad,p591,Me6e13f1ee8,DOIS SOL,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+W20e1a530fc,p592,Me52aad2f9d,メルヘン王子グリム,exact_title,linked,同名・期間内・作者一致,20,18,20,True
+W5e854b99c7,p593,M22873222d5,magico,exact_title,linked,同名・期間内・作者一致,64,64,64,True
+W8e30b1ddf6,p594,M469d35fe5c,戦国ARMORS,exact_title,linked,同名・期間内・作者一致,18,17,18,True
+W3595979373,p595,M249c6f239b,奇怪噺 花咲一休,exact_title,linked,同名・期間内・作者表記不一致（要確認）,15,15,15,False
+W7d87e4789d,p596,M66b900ae99,ST＆RS -スターズ-,exact_title,linked,同名・期間内・作者一致,39,39,39,True
+W219e5d47a3,p597,M6df7f603a7,鏡の国の針栖川,exact_title,linked,同名・期間内・作者一致,29,29,29,True
+Wbd25a29037,p598,M036d5436f7,クロガネ,exact_title,linked,同名・期間内・作者一致,69,68,68,True
+Wdadfbd8e9c,p599,M0992ff3b10,ニセコイ,exact_title,linked,同名・期間内・作者一致,229,229,229,True
+W5fc1c6ec1c,p600,M657cb3a430,現存!古代生物史パッキー,exact_title,linked,同名・期間内・作者一致,23,23,23,True
+W51fd482d11,p601,Me95d81d3f9,ハイキュー!!,exact_title,linked,同名・期間内・作者一致,263,262,263,True
+W3c64988223,p602,M3deb575a52,パジャマな彼女。,exact_title,linked,同名・期間内・作者一致,26,26,26,True
+Wea717835c8,p603,M7546fbb299,恋染紅葉,exact_title,linked,同名・期間内・作者一致,29,28,29,True
+W319c7ab12f,p604,M60c02f22fb,斉木楠雄のΨ難,exact_title,linked,同名・期間内・作者一致,251,251,251,True
+W68fb35a394,p605,Maf0b89838d,戦星のバルジ,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+W820dfa11b9,p606,M7ecfb8578d,こがねいろ,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+W938c645080,p607,M93a58f76eb,暗殺教室,exact_title,linked,同名・期間内・作者一致,184,184,184,True
+Wfc25f99e9e,p608,M98431ab568,タカマガハラ,exact_title,linked,同名・期間内・作者一致,18,17,18,True
+W83ad04e95e,p609,Mea733e327a,烈!!!伊達先パイ,exact_title,linked,同名・期間内・作者一致,21,20,21,True
+W7b0d40f6c7,p610,Me992ac311b,クロス・マネジ,exact_title,linked,同名・期間内・作者一致,43,42,43,True
+Wc2b8c253a0,p611,Mff847581bd,HUNGRY JOKER,exact_title,linked,同名・期間内・作者一致,25,24,25,True
+W063e1a7740,p612,M948416b12c,新米婦警キルコさん,exact_title,linked,同名・期間内・作者一致,24,24,24,True
+W86a7b1e4f0,p613,M7ff5d3d103,食戟のソーマ,exact_title,linked,同名・期間内・作者一致,224,224,224,True
+Wbfe3578b5c,p614,M064e5f97b9,恋するエジソン,exact_title,linked,同名・期間内・作者一致,26,25,26,True
+W18854cc224,p615,Mb8650c0ba6,ワールドトリガー,exact_title,linked,同名・期間内・作者一致,164,164,164,True
+W850ea3a8f6,p616,Me36850de19,SOUL CATCHER(S),exact_title,linked,同名・期間内・作者一致,56,56,56,True
+W4ae731d71d,p617,Ma533fff076,無刀ブラック,exact_title,linked,同名・期間内・作者一致,13,12,13,True
+W860f39f03d,p618,M0cd4815964,スモーキーB.B.,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+Wa9978ce9cb,p619,Mbc0a2706b8,銀河パトロール ジャコ,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W175e89cdbb,p620,M713c6d7efa,クロクロク,exact_title,linked,同名・期間内・作者一致,18,17,18,True
+W3612c320b0,p621,Mf5b0c43558,ひめドル!!,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+W01238670e4,p622,M7b5b5ceee9,HACHI -東京23宮-,exact_title,linked,同名・期間内・作者一致,21,21,21,True
+Wc651bb67d1,p623,Mc31d04b733,恋のキューピッド 焼野原塵,exact_title,linked,同名・期間内・作者一致,21,20,21,True
+Wf62e3e93d8,p624,M1c7db98f50,磯部磯兵衛物語～浮世はつらいよ～,exact_title,linked,同名・期間内・作者一致,177,177,177,True
+Wf826b50e85,p625,M6fa5d2659b,アイアンナイト,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+W4fec2bd071,p626,M280d53cc06,ILLEGAL RARE,exact_title,linked,同名・期間内・作者一致,29,29,29,True
+W9359a2b562,p627,M646d9c0c73,i・ショウジョ,exact_title,linked,同名・期間内・作者一致,20,20,20,True
+W57d29f5530,p628,Mb27485a0d2,ステルス交境曲,exact_title,linked,同名・期間内・作者一致,20,20,20,True
+W7ad16f50e5,p629,M90e29805a1,TOKYO WONDER BOYS,exact_title,linked,同名・期間内・作者一致,10,10,10,True
+W52be604ba7,p630,Mb207935514,火ノ丸相撲,exact_title,linked,同名・期間内・作者一致,154,153,154,True
+W0461bdbbaa,p631,Mab27b567b9,それいけ!融合くん,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+W49f425124a,p632,M039a4a516d,僕のヒーローアカデミア,exact_title,linked,同名・期間内・作者一致,145,145,145,True
+W13969be887,p633,M247049c55a,三ツ首コンドル,exact_title,linked,同名・期間内・作者一致,17,16,17,True
+W98e0f73be7,p634,M04846fc680,ヨアケモノ,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+Wa1f409e40d,p635,Mff23157bc9,ジュウドウズ,exact_title,linked,同名・期間内・作者一致,19,18,19,True
+W06fdad821b,p636,Ma7a68c736b,ハイファイクラスタ,exact_title,linked,同名・期間内・作者一致,18,18,18,True
+W1610a4006d,p637,Md5a9647f7c,Sporting Salt,exact_title,linked,同名・期間内・作者一致,18,18,18,True
+Waccdb67b6e,p638,M5c6269ecf9,モロモノの事情,exact_title,linked,同名・期間内・作者一致,3,3,3,True
+W3df9622997,p639,M400870ccb5,卓上のアゲハ,exact_title,linked,同名・期間内・作者一致,23,22,23,True
+W28bfa09f3d,p640,M0ad66d4325,E-ROBOT,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W28bfa09f3d,p640,Mc2e1ee4258,E-Robot,exact_title,linked,同名・期間内・作者一致,1,0,1,True
+Wb62ec85236,p641,M87f947e2ca,学糾法廷,exact_title,linked,同名・期間内・作者一致,21,21,21,True
+W63a2873c8a,p642,M4d3edd77be,カガミガミ,exact_title,linked,同名・期間内・作者一致,39,39,39,True
+W4610847281,p643,Me1305b93b0,ブラッククローバー,exact_title,linked,同名・期間内・作者一致,117,117,117,True
+W9257d5b853,p644,M7390028621,改造人間ロギイ,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W4bffb2719b,p645,M308912c2e7,Ultra Battle Satellite,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+Wa96af307b0,p647,M2fd433d902,背すじをピン!と～鹿高競技ダンス部へようこそ～,exact_title,linked,同名・期間内・作者一致,86,86,86,True
+W823d36d619,p648,M4b6ac2bf16,レディ・ジャスティス,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+W5f22609ed3,p649,Mefd4e15ec5,デビリーマン,exact_title,linked,同名・期間内・作者一致,16,16,16,True
+W384a81d740,p650,M707ba742a6,ベストブルー,exact_title,linked,同名・期間内・作者一致,19,19,19,True
+Wd8535c67da,p651,M4c9d5f0316,ものの歩,exact_title,linked,同名・期間内・作者一致,43,43,43,True
+W2f1b5bf28e,p652,Md7c23b4b7a,左門くんはサモナー,exact_title,linked,同名・期間内・作者一致,83,83,83,True
+W48f0164ae4,p653,M4a8210f2df,バディストライク,exact_title,linked,同名・期間内・作者一致,11,11,11,True
+W5b7c3f79b8,p654,M2cd1b6ccf6,ゆらぎ荘の幽奈さん,exact_title,linked,同名・期間内・作者一致,71,71,71,True
+W4c34dda8d0,p655,M06d2899be2,鬼滅の刃,exact_title,linked,同名・期間内・作者一致,70,70,70,True
+We183aeb79d,p656,M2da8977b81,BORUTO-ボルト- -NARUTO NEXT GENERATIONS-,exact_title,linked,同名・期間内・作者一致,15,15,15,True
+W27ba98d88e,p657,M22c19151b1,たくあんとバツの日常閻魔帳,exact_title,linked,同名・期間内・作者一致,21,20,21,True
+W25d20a1509,p658,Med5630611a,約束のネバーランド,exact_title,linked,同名・期間内・作者一致,47,47,47,True
+Wf434b71d90,p659,M9ddde20ad6,ラブラッシュ!,exact_title,linked,同名・期間内・作者一致,13,13,13,True
+W5789f6ff28,p660,M9c69c69255,レッドスプライト,exact_title,linked,同名・期間内・作者一致,14,14,14,True
+W8be66f6121,p661,Mb5b8a6e333,歪のアマルガム,exact_title,linked,同名・期間内・作者一致,18,18,18,True
+Wfdd6253894,p662,M26f53672eb,青春兵器ナンバーワン,exact_title,linked,同名・期間内・作者一致,37,37,37,True
+Wba8c8b7708,p663,Madfceadf8d,デモンズプラン,exact_title,linked,同名・期間内・作者一致,12,12,12,True
+Wf3d99f0d1e,p664,M26a18f0543,オレゴラッソ,exact_title,linked,同名・期間内・作者一致,12,12,12,True
+Wb649086eec,p665,M6583212b15,ぼくたちは勉強ができない,exact_title,linked,同名・期間内・作者一致,23,23,23,True
+Wd0306fd734,p666,M56ac2c761f,U19,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+W246a8634a1,p667,Mab511aba16,ポロの留学記,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+W14b7ea8aff,p668,Mcadafd34b3,腹ペコのマリー,exact_title,linked,同名・期間内・作者一致,20,20,20,True
+W8bc5106305,p669,M653324a60c,Dr.STONE,exact_title,linked,同名・期間内・作者一致,19,19,19,True
+W3d39684274,p670,Mfd3fc4cf6a,ROBOT×LASERBEAM,exact_title,linked,同名・期間内・作者一致,17,17,17,True
+W1b81fb7586,p671,M5bd1fa29c6,シューダン!,exact_title,linked,同名・期間内・作者一致,6,6,6,True
+W6428c9cb9c,p672,Mfd778c3e09,クロスアカウント,exact_title,linked,同名・期間内・作者一致,5,5,5,True
+W5149d1debe,p673,M9829edb68c,トマトイプーのリコピン,exact_title,linked,同名・期間内・作者一致,1,0,1,True
+W42052efc41,p684,M45ea5d9378,アリスと太陽,exact_title,linked,同名・期間内・作者一致,1,0,1,True
+W2a73959d93,p047,M9cbd3e1e13,漫画ドリフターズ＋ヤングおー!おー!,title_prefix,linked,表記ゆれ・期間内・作者一致,1,1,1,True
+W5a10ba87e3,p052,Mcfac561560,トイレット博士＋ど根性ガエル,title_prefix,linked,表記ゆれ・期間内・作者一致,1,1,1,True
+W5a10ba87e3,p052,M63508fedda,トイレット博士＋女だらけ,title_prefix,linked,表記ゆれ・期間内・作者一致,1,1,1,True
+W5a10ba87e3,p052,M67f7b733aa,トイレット博士＋女だらけ＋スケ番あらし,title_prefix,linked,表記ゆれ・期間内・作者一致,1,1,1,True
+Wa1820424d2,p056,Md5a28222b4,あいつの風,title_prefix,rejected,作者不一致,1,0,1,False
+Wa385bc01c5,p064,M0f37ab6cf2,ライオンブックス,title_prefix,linked,表記ゆれ・期間内・作者一致,24,24,24,True
+W7ed83ad66d,p100,Macf6d7599b,クライムスイパー第2部ピンク!パンチ!雅,title_prefix,rejected,期間外,9,0,9,True
+Wef0cf07595,p143,Mbfcac266d2,こちら葛飾区亀有公園前派出所 みんなのこち亀,title_prefix,rejected,作者不一致,1,0,1,False
+Wef0cf07595,p143,M9474c720a8,こちら葛飾区亀有公園前派出所 みんなのこと亀×ぬらりひょんの孫,title_prefix,rejected,作者不一致,1,0,1,False
+Wd09af36ca8,p169,M8474039190,びくびくニャンコ 男一匹ニャン次郎,title_prefix,rejected,期間外,1,0,1,True
+Wd2bc2831b8,p178,M42c52a68a9,テニスボーイ in AMERICA,title_prefix,linked,表記ゆれ・期間内・作者一致,43,43,43,True
+W2a8b73e544,p192,M03e612eab8,男の旅立ち WILD ADVENTURE,title_prefix,linked,表記ゆれ・期間内・作者一致,50,50,50,True
+W0f6788a3e1,p198,Md6a11b1059,ショーアップ・ハイスクール SHOW UP HI-SCHOOL,title_prefix,rejected,期間外,1,0,1,True
+Wb8210f3677,p207,M9501a275f1,マリオ THE STRIKER,title_prefix,linked,表記ゆれ・期間内・作者一致,12,12,12,True
+W86d2dbe384,p211,M68604987b3,キャプテン,title_prefix,rejected,作者不一致,1,0,0,False
+W86d2dbe384,p211,Me6e362d43b,キャプテン翼＜ワールドユース編＞序ー葵の章ー,title_prefix,rejected,期間外,5,0,0,True
+W86d2dbe384,p211,M60690e632e,キャプテン翼 ワールドユース編,title_prefix,rejected,他作品（Wikipedia 別行）と同名一致済み。続編・外伝・別部の可能性（要確認）,158,0,0,True
+Wcefa875d6e,p221,M97fb9a8f45,甲子園,title_prefix,rejected,作者不一致,1,0,0,False
+Wf13ae991bc,p222,Mb277514b2b,キャッツ・アイ CATS・EYE,title_prefix,linked,表記ゆれ・期間内・作者一致,156,155,156,True
+We7bca12686,p227,M307c120c8e,スクラム SCRUM,title_prefix,linked,表記ゆれ・期間内・作者一致,11,11,11,True
+W13b91aaf6e,p232,Mc9644869d0,THEファイター FIGHTER JAPAN X STORY,title_prefix,linked,表記ゆれ・期間内・作者一致,14,14,14,True
+Wfc4f3eadee,p242,M7e3a920ea4,よろしくメカドックPART2,title_prefix,linked,表記ゆれ・期間内・作者一致,25,25,25,True
+W9b4b72ca5f,p247,M76a68a0d96,嗚呼!!毘沙門高校柔道部,title_prefix,rejected,期間外,1,0,1,True
+W9b4b72ca5f,p247,M8fdd72fc9c,嗚呼!!毘沙門高校野球部,title_prefix,rejected,期間外,1,0,1,True
+Wf440282baf,p250,M33fee9a4c9,マッドドッグス MAD DOGS,title_prefix,rejected,作者不一致,1,0,0,False
+Wf15d410a94,p251,Mc046557737,シェイプアップ乱 SHAPE UP RAN,title_prefix,linked,表記ゆれ・期間内・作者一致,128,128,128,True
+W923bbd5c6a,p263,Mde3adb19e2,KIDきっど,title_prefix,linked,表記ゆれ・期間内・作者一致,19,19,19,True
+Wf1253edcfb,p275,M3eb8bb8e27,すもも SUMOMO,title_prefix,linked,表記ゆれ・期間内・作者一致,10,10,10,True
+W51e2f7f3d8,p285,M231b19de9a,うわさのBOY【あいつ】,title_prefix,linked,表記ゆれ・期間内・作者一致,19,19,19,True
+W78577796b5,p291,M0665f07a5e,サスケ忍伝 SASUKENINDEN,title_prefix,linked,表記ゆれ・期間内・作者一致,10,10,10,True
+Wee8a119794,p298,M6f2d2e3258,ジョジョの奇妙な冒険 Part6 ストーンオーシャン,title_prefix,rejected,他作品（Wikipedia 別行）と同名一致済み。続編・外伝・別部の可能性（要確認）,155,0,68,True
+Wda4908cdd1,p302,Mb7fe13dcf5,燃える!お兄さん2,title_prefix,linked,表記ゆれ・期間内・作者一致,22,22,22,True
+Wd1554a1eba,p307,Ma56397d192,THE MoMoTARoH ザ・モモタロウ,title_prefix,linked,表記ゆれ・期間内・作者一致,109,109,109,True
+Wa662da2841,p308,Mb3e7aa4ac0,ノーサイドNO SIDE,title_prefix,linked,表記ゆれ・期間内・作者一致,11,11,11,True
+W7b6882b5f5,p310,M1e67c0fee1,ハードラック HARD LUCK,title_prefix,linked,表記ゆれ・期間内・作者一致,11,11,11,True
+Wc1dc1bf813,p314,Mf4c41ea49b,ジャングルの王者ターちゃん,title_prefix,linked,表記ゆれ・期間内・作者一致,111,111,111,True
+Wa322f24c57,p327,Md84215d004,スーパーマシンRUN -マキシムの果て-,title_prefix,rejected,期間外,1,0,1,True
+Wfef72f159a,p328,M05d122a4da,THE EDGE,title_prefix,linked,表記ゆれ・期間内・作者表記不一致（要確認）,16,16,16,False
+W8896ca7d17,p338,Mef6dbfedcb,電影少女 VIDEO-GIRL,title_prefix,linked,表記ゆれ・期間内・作者一致,27,27,27,True
+W8896ca7d17,p338,M590000aa85,電影少女 VIDEO-GIRL-AI,title_prefix,linked,表記ゆれ・期間内・作者一致,88,88,88,True
+W8896ca7d17,p338,Ma90891bb14,電影少女 VIDEO-GIRL-LEN,title_prefix,linked,表記ゆれ・期間内・作者一致,12,12,12,True
+W2906887984,p339,M9643b9e1c9,ATLady オートマチック レイディー,title_prefix,linked,表記ゆれ・期間内・作者表記不一致（要確認）,11,10,11,False
+W13f792069e,p345,M8ee502f03d,新 ジャングルの王者ターちゃん,title_prefix,linked,表記ゆれ・期間内・作者一致,234,234,234,True
+W0bf19dc361,p346,M44f5531407,GP BOY【グランプリボーイ】,title_prefix,linked,表記ゆれ・期間内・作者一致,17,17,17,True
+W779c5be3f8,p347,M28cd8bff63,不思議ハンター FUSHIGI HUNTER,title_prefix,linked,表記ゆれ・期間内・作者一致,17,17,17,True
+Wa3ead7af19,p349,M96e67e81bf,METAL FINISH メタル・フィニッシュ,title_prefix,linked,表記ゆれ・期間内・作者一致,14,14,14,True
+W9088a12375,p351,M774c5faeae,珍遊記,title_prefix,linked,表記ゆれ・期間内・作者一致,1,1,1,True
+Wb043e92314,p367,M39add22917,爆発!宇宙クマさん タータ・ベア,title_prefix,linked,表記ゆれ・期間内・作者一致,7,6,7,True
+Wa2a421cc94,p369,Mf360c30d57,HARELUYA-ハレルヤ-,title_prefix,linked,表記ゆれ・期間内・作者一致,10,10,10,True
+W811a05adf3,p394,M68604987b3,キャプテン,title_prefix,rejected,作者不一致,1,0,0,False
+W811a05adf3,p394,Mc76bcc8da5,キャプテン翼,title_prefix,rejected,他作品（Wikipedia 別行）と同名一致済み。続編・外伝・別部の可能性（要確認）,363,0,5,True
+Wfd09323c25,p395,M8189879f62,るろうに,title_prefix,rejected,期間外,1,0,1,True
+W582fe19afc,p408,Mdf9c773900,猛き龍星 新世紀翔龍伝説,title_prefix,linked,表記ゆれ・期間内・作者一致,9,9,9,True
+Wd6b1da0a3c,p422,Maabd2c2e25,ダイヤモンド DIAMOND,title_prefix,linked,表記ゆれ・期間内・作者一致,17,17,17,True
+Wd6b1da0a3c,p422,Mab1fbadf44,ダイヤモンドスター,title_prefix,rejected,他作品（Wikipedia 別行）と同名一致済み。続編・外伝・別部の可能性（要確認）,18,0,0,False
+Wd6b1da0a3c,p422,Mb4b26eb9c1,ダイヤモンド大作戦,title_prefix,rejected,作者不一致,1,0,0,False
+Wbaa64c8398,p427,Mea84da8441,遊☆戯☆王ZEXAL,title_prefix,rejected,作者不一致,1,0,0,False
+W983f28015f,p430,M018daca040,BASTARD!! 暗黒の破壊神,title_prefix,linked,表記ゆれ・期間内・作者一致,12,12,12,True
+W983f28015f,p430,Mb12d9ff5ea,BASTARD!! -暗黒の破壊神-,title_prefix,rejected,他作品（Wikipedia 別行）と同名一致済み。続編・外伝・別部の可能性（要確認）,82,9,9,True
+W894535205b,p439,M82f474d011,ONE PIECE PARTY,title_prefix,rejected,作者不一致,1,1,1,False
+W894535205b,p439,Mad6982eef0,「ONE PIECE」公式スピンオフコメディ!!「ワンピースパーティー」JC2巻発売記念SP漫画劇場!!,title_prefix,rejected,作者不一致,1,1,1,False
+W33ed120374,p447,M2c37f1cb98,河童レボリューション 踊れ!カッパステップ,title_prefix,linked,表記ゆれ・期間内・作者一致,3,3,3,True
+W1f294f18f2,p453,M85ebcff68f,ぼくは少年探偵ダン!!,title_prefix,linked,表記ゆれ・期間内・作者一致,19,19,19,True
+W9ba92e50d0,p468,Ma9bf514657,ジョジョの奇妙な冒険,title_prefix,rejected,他作品（Wikipedia 別行）と同名一致済み。続編・外伝・別部の可能性（要確認）,595,3,73,True
+Wb034dbc5b2,p487,M199528751a,BLEACH×カラブリ!,title_prefix,linked,表記ゆれ・期間内・作者一致,1,1,1,True
+Wfc12eafed3,p515,Ma775317fa2,LIVEALIVE ～はじまりの歌～,title_prefix,rejected,作者不一致,1,0,1,False
+W2c71444ca9,p539,M7133e21dad,To LOVEる -とらぶる- ダークネス,title_prefix,rejected,期間外,2,0,0,True
+W80b74a06c5,p565,M13a1c76247,バクマン。age 13,title_prefix,rejected,期間外,1,0,0,True
+W80b74a06c5,p565,M7fb6ebe7c6,バクマン。age 14,title_prefix,rejected,期間外,1,0,0,True
+W96ae226c43,p570,Mf73eaf99db,黒子のバスケ Replace PLUS,title_prefix,rejected,作者不一致,1,0,1,False
+Wd9a3fd80be,p587,M5acba62803,SWOT スウォット,title_prefix,linked,表記ゆれ・期間内・作者一致,21,20,21,True
+W86a7b1e4f0,p613,M25ca077c54,「食戟のソーマ」原作附田祐斗先生 in ミラノ万博,title_prefix,linked,表記ゆれ・期間内・作者一致,1,1,1,True
+W86a7b1e4f0,p613,M44a29090c1,食戟のソーマ エトワール,title_prefix,rejected,作者不一致,1,1,1,False
+W850ea3a8f6,p616,Mf60d73c2af,SOUL,title_prefix,rejected,作者不一致,1,0,0,False
+Wf62e3e93d8,p624,M8f94e957c6,磯部磯兵衛物語,title_prefix,linked,表記ゆれ・期間内・作者一致,8,4,8,True
+W49f425124a,p632,M8a5b9c325a,僕のヒーローアカデミアすまっしゅ!!,title_prefix,linked,表記ゆれ・期間内・作者表記不一致（要確認）,4,4,4,False
+W1610a4006d,p637,Mde87a57636,Sporting Salt -塩谷の解剖学-,title_prefix,rejected,期間外,1,0,1,True
+Wf689417fe8,p646,Mcb19b0d0f3,NARUTO-ナルト-,title_prefix,rejected,他作品（Wikipedia 別行）と同名一致済み。続編・外伝・別部の可能性（要確認）,709,10,89,True
+W92af9bfb8d,p676,Mcadae292b2,BOZE,title_prefix,rejected,期間外,1,0,1,True
+W7305a72583,p699,M653324a60c,Dr.STONE,title_prefix,rejected,他作品（Wikipedia 別行）と同名一致済み。続編・外伝・別部の可能性（要確認）,19,0,0,True
+Wd8a3b75cf8,p068,M694433244b,征服者ジャパッシュ,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,25,25,25,True
+W335d62dc5b,p073,Mbe5d6e3e73,V【勝利】の口笛,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,15,15,15,True
+W50936bd818,p084,M12938491ff,ヤングおー!おー!,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,115,115,115,True
+W859bfdceb1,p087,M91b92fd8a4,くそ坊主ガン鉄,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,10,10,10,True
+Wf90cec9d58,p110,Macf6d7599b,クライムスイパー第2部ピンク!パンチ!雅,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,9,9,9,True
+W4dc65160b2,p165,M1b5782ecf0,命,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,11,11,11,True
+Wfd004ff4e9,p172,Mdc83d76e9c,野性のバイブル,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,13,13,13,True
+W9509d7863a,p173,Mea013d5067,GO・シュート,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,53,53,53,True
+W5a34dd2a02,p208,M9a2e1da420,あしがら山スーパー伝説熊元拳,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,13,13,13,True
+Wd95921d2b1,p216,M603057c532,SUPER POLICE スーパーポリス,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,11,11,11,True
+W9af5d7ce62,p234,Mde665605c6,コスモ・エンド,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,13,13,13,True
+W90666b9694,p235,M2198ba81a9,ウィニング・ショット WINNING・SHOT,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,23,23,23,True
+W963bab3e08,p239,M43c1f99eba,ジュン JUN,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,10,10,10,True
+Weafc8444dc,p245,Mf48ad5dae7,黒部秘境物語破砕帯をぬけ,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,6,6,6,True
+W8a8859eba9,p248,M9c8ea3a33c,WING-MAN ウィングマン,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,113,113,113,True
+Wf440282baf,p250,Md7ce4c1085,MADDOG マッドドッグ,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,10,10,10,True
+W525e2fc7c0,p269,M09cb682c23,DRAGON　BALL,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,515,515,515,True
+W1e3ab7edf4,p271,Mee9a5288b6,ミスター❤ライオン,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,10,10,10,True
+W827f155346,p272,Me5513e4491,CITY HUNTER シティ・ハンター,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,336,335,336,True
+W91e85fa393,p281,M4a739a7b35,ROADRUNNER ロードランナー,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,22,22,22,True
+W4ebd47e86f,p317,M5e770d4bb1,変幻戦忍アスカ ASUKA,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,18,18,18,True
+W0d77bcac5b,p340,M8cb13fa967,エース!-ACE-,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,72,72,72,True
+Wa92a014e61,p363,M14ad26d3e7,魔神冒険譚-アラビアン-ランプ・ランプ,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,23,23,23,True
+W1dfbed5a32,p375,Me6d9386d5e,BOY-ボーイ-HARELUYAⅡ,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,297,296,297,True
+Wcb7e6167d6,p381,M1643ebda6d,NINK〔U_ 〕-忍空-,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,54,54,54,True
+Wcb7e6167d6,p381,M4d7f132d9d,NINK〔U_ 〕-忍空- SECOND STAGE,creator_and_period,rejected,作者一致だが掲載期間の重なりが不十分,27,27,27,True
+W12cafc9c42,p386,M0880fbd2da,ニューラルネットワーク ミリンダ❤ファイト,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,11,11,11,True
+Wb6f9553cb8,p458,M5351760f39,FW陣! ー蹴球伝ーフィールドの狼,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,17,17,17,True
+W1fc259c859,p486,Mb9c340951d,魔術師^2 マジシャン・スクエア,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,17,16,17,True
+W0bbe4030ab,p500,M96b1ce9134,A・O・M,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,10,10,10,True
+Wc7a13b5b2e,p516,M3664b4c628,STEEL BALL RUN,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,22,22,22,True
+We06bcff31a,p523,M3780469aa5,Waqwaq ワークワーク,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,34,34,34,True
+W5bfd02537c,p544,M52512ccfd5,HAND’S -ハンズ-,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,11,10,11,True
+W9f2547f30e,p584,M864ea03631,詭弁学派、四ツ谷先生の怪談。,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,19,18,19,True
+Wf65d27a79f,p589,M870a99eb3a,エニグマ,creator_and_period,linked,表記が異なる（作者一致・連載期間の目次の過半に掲載）,55,55,55,True

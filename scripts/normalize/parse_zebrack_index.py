@@ -70,6 +70,10 @@ def main() -> int:
     a = ap.parse_args()
     d = Path(a.index_dir)
     if not d.exists():
+        import os
+        if os.environ.get('JC_STRICT') == '1' and not os.environ.get('JC_PUBLIC_ONLY'):
+            print('ERROR: zebrack raw index not present (strict mode)')
+            return 2
         print("zebrack raw index not present; skip")
         return 0
     # backnumber id (集英社公式一覧の id。合併号は後ろの号数のこともある) -> issue_id（合併号は前の号数）

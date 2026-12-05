@@ -9,7 +9,7 @@
 
 ## 絶対ルール
 1. 推測・架空の値で欠損を埋めない。分からないものは null / unknown。
-2. 作品名一覧起点の調査は禁止。必ず「発行号 → 目次 → 作品」の順で逆引きする。
+2. 単一の作品一覧のみに依存した調査を禁止する。作品一覧起点（Wikipedia 等）と雑誌掲載記録起点（発行号 → 目次 → 作品）の両方の調査を実施し、候補の和集合と差分を管理する。一覧に無い作品を調査対象から除外しない（Gate 2 再レビューで改訂、2026-12-05）。
 3. 第3・4層資料だけの情報を一次資料確認済みにしない。公的アーカイブ書誌と現物確認も区別する。
 4. 同一元データ由来の資料を独立資料として数えない（data/master/source_dependencies.csv）。
 5. 号数上の年 / 表示日付 / 発売日 を分離。release_date は資料の発売日フィールドからのみ。
@@ -23,6 +23,7 @@
 
 ## 作業手順
 - ブランチを切って作業 → PR（変更内容・検証結果・残課題）→ CI（validate.yml）緑で main へ。
-- パイプライン: `python scripts/fetch/fetch_madb.py ...` → `python scripts/run_pipeline.py --source-id <SID>` → `pytest`
+- パイプライン: `python scripts/fetch/fetch_madb.py ...` → `python scripts/run_pipeline.py --source-id <SID> [--strict] [--public-only]` → `pytest`
+- ゼブラック・Wikipedia の原本はコミットしない。ゼブラック由来の掲載記録も data/interim のみ。外部公開は利用条件の整理が終わるまで行わない（docs/data_sources_and_licenses.md）。
 - MADB の ID は URI ではなく末尾識別子（C119459 等）で照合（2024-11 に名前空間変更あり）。
 - 少年ジャンプ: MADB C119465（1968-08-01〜1969-10-13 月2回刊）/ 週刊少年ジャンプ: C119459（1969年20号〜）。

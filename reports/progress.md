@@ -6,7 +6,7 @@
 - 収録範囲: JUMP-1968-01 〜 JUMP-2026-53（最終表示日付 2022-12-12）
 - 目次細目あり: 2371 号 / 細目 74854 件
 - 未解決の不一致: 27 件 {'minor': 1, 'major': 10, 'review': 13}
-- manga_master（Wikipedia 一覧ベース・未検証）: 797 件。確定した連載作品数ではない。判定状態: possible_serialization 2 / probable_serialization 771 / unresolved 24
+- manga_master（Wikipedia 一覧ベース・未検証）: 807 件。確定した連載作品数ではない。判定状態: possible_serialization 2 / probable_serialization 788 / unresolved 17
 - 発行号の検証状態: {'secondary_archive_bibliographic': 2221, 'primary_official_listing': 600}
 - 号単位の項目照合（verification_records）: {('existence', 'match'): 206, ('release_date', 'match'): 203, ('release_date', 'mismatch'): 1, ('combined_issue_number', 'match'): 16, ('release_date', 'different_date_kind'): 2, ('existence', 'source_only'): 394}
 

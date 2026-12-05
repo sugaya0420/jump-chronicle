@@ -1,0 +1,22 @@
+target_type,target_id,judgment,related_wiki_no,reason,evidence,decided_at,decided_by
+candidate,Me94cf853f4,same_work,p249,[CAN・えぶりでい] 掲載期間（1983年15〜26号）が Wikipedia「CAN☆キャンえぶりでい」と完全一致。作者表記の揺れ（ひすわし/ひすゎし）,Wikipedia revid 111958090 p249 / MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,M04c32c223a,same_work,p434,"[I”s] タイトルの引用符の文字差のみ（”/""）。作者・期間一致",Wikipedia revid 111958090 p434 / MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,M4d7f132d9d,part_of_series,p381,[NINK〔U_ 〕-忍空- SECOND STAGE] Wikipedia 備考「第2部 1994.51 - 1995.38」と期間一致。同一作品の第2部,Wikipedia revid 111958090 p381 備考,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,M959375ef28,same_work,p170,[SPACE ADVENTURE コブラ] Wikipedia「コブラ」（寺沢武一、1978年45号〜1984年48号）と作者・期間一致。目次上のタイトル表記違い,Wikipedia revid 111958090 p170 / MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,M01a17b8c5e,part_of_series,p170,[SPACE HARD ROMAN コブラ] 「コブラ」連載期間内（1981年42〜45号）の同作者・同シリーズ表記。章題の可能性（要確認）,Wikipedia revid 111958090 p170 / MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,Me6e362d43b,part_of_series,p394,[キャプテン翼＜ワールドユース編＞序ー葵の章ー] 「キャプテン翼 ワールドユース編」開始号（1994年18号）からの序章表記,Wikipedia revid 111958090 p394 / MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,M888c9dcd39,special_or_project,,[J連作 1コマギャグ] 作者欄なし・1コマ企画の表記。Wikipedia 一覧になし（暫定、要一次資料確認）,MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,M4733534f23,special_or_project,,[爆裂1コマ漫画] 作者欄なし・1コマ企画の表記。Wikipedia 一覧になし（暫定、要一次資料確認）,MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,Mae0d524371,special_or_project,,[マンギリ] 作者欄なし・年間を通じた企画枠の可能性。Wikipedia 一覧になし（暫定、要一次資料確認）,MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,M7b28b17a23,special_or_project,,[・・・のマル秘エピソードをマンガ化!!] エピソードを漫画化する企画名の表記。Wikipedia 一覧になし（暫定、要一次資料確認）,MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,M5d408e7edd,not_manga_work,,[新読者ページ] 読者ページの表記。マンガ作品ではない可能性が高い（暫定、要一次資料確認）,MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,Mbb7ae289d0,unresolved,,[プロジェクトSQ. -ジャンプSQ.を作る男女達-] 5号連続掲載。他誌（ジャンプSQ.）関連の企画の可能性があるが根拠なし,MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,M0daa5e66b2,unresolved,,[HANG TIME マイケル・ジョーダン物語] 4号連続掲載。Wikipedia 一覧になし。短期集中連載か企画かを判別できない,MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,Maf9ec15194,unresolved,,[ハレハレ笑学校] 作者欄なし・1971〜1978年に断続38号。読者参加ページの可能性があるが根拠なし,MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,M7c335da0dd,unresolved,,[ミオとヒロシの週間パトロール] 73号連続。Wikipedia 一覧になし。コーナー企画か連載かを判別できない,MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,Mdf2d1c908e,unresolved,,[モグラのモグちゃん] 4号連続（石森章太郎）。Wikipedia 一覧になし,MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,M8c5bdcff19,unresolved,,[ロク郎テレ助サウンド道中記] 5号連続。Wikipedia 一覧になし,MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,M3e10554893,unresolved,,[紅三四郎] 4号連続（吉田竜夫/タツノコプロ）。Wikipedia 一覧になし,MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,M1600d5d673,unresolved,,[風と真理子の物語] 1994〜1995年に断続14号。Wikipedia 一覧になし,MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,Mc163836892,unresolved,,[鹿兵のケラケラ日記] 1969〜1975年に280号。Wikipedia 一覧になし。コーナー企画の可能性があるが根拠なし,MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）
+candidate,M7ed60d72d0,unresolved,p099,[麦っ子たち はだしのゲン＝終戦編] 「はだしのゲン」連載期間内（1974年13〜16号）。同作の一部か別作品か判別できない,Wikipedia revid 111958090 p099 / MADB 目次,2026-12-05,Claude Code（暫定。ChatGPT/オーナー確認待ち）

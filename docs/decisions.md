@@ -59,3 +59,14 @@ contents_status を導入。2,371/2,821 は「目次データ保有率」であ�
 - 連載期間内で目次があるのに掲載が無い3号超の区間は period_type=unknown（休載確定にしない）。
 - 電子版限定作品（7行）は scope_status=needs_review_digital_only、判定 unresolved。
 - ゼブラック目次（集英社の電子版、2014年27号〜）はオーナーの明示許可を得て照合にのみ使う。生データは Mac / data/raw のみ、コミットしない。電子版の収録内容であり紙版と異なる可能性がある。
+
+## D-015 Gate 2 再レビュー対応（2026-12-05）
+- CLAUDE.md 絶対ルール2を改訂（単一の作品一覧への依存を禁止し、一覧起点と目次起点の和集合・差分を管理）。
+- 作品マスターを統合候補マスター化: Wikipedia 797作品＋Wikipedia に対応しない MADB 連載候補（判定表 reports/madb_only_serialization_judgments.csv、手動判定は data/corrections/work_judgments.csv）。手動判定は Claude の暫定判定で、確認待ち。
+- 候補照合（検索）と作品ID確定（採否）を分離（data/master/work_candidate_links.csv）。採否ルール: 同名は連載期間内の掲載があれば採用（作者表記の不一致はフラグ）。前方一致は、他行と同名一致済みの候補（続編・外伝・別部）には使わない。作者＋期間は、同名・前方一致の採用がない作品に限り、候補の掲載の8割以上が期間内かつ期間内の目次の過半に掲載がある場合のみ。
+- probable_serialization は「開始号・終了号に掲載がある」ことの判定であり、正式な連載開始・終了の確認ではない。項目単位の検証は field_verifications.csv（appearance_in_contents と official_serialization_start/end を分離）。verification_level（作品単位）とは別。
+- 不定期・隔週の連載中作品の直近52号以内の掲載は、連載継続の確定根拠にしない（field_verifications の result=absent_latest_recent_irregular、review_flags=ongoing_not_confirmed_irregular）。
+- 掲載区間は非重複の区間に分割（serialization / unknown 掲載記録なし / unknown 目次データなし）。目次欠損号は区間を分割し、非掲載に数えない。末尾の非掲載も処理する（scripts/lib/periods.py）。
+- edition_scope: print / print_then_digital / digital_only / digital_after_print。電子版限定作品も対象に含める。
+- 厳格ビルド（--strict）は入力不足をエラーにする。--public-only はゼブラックを除く公開資料だけで再計算し、master を上書きせず reports/public_only_build_summary.json に出す。
+- 掲載実績件数は MADB 由来（保存）とゼブラック由来（ローカルのみ）と作品×号の重複除去を分けて報告する。

@@ -1,31 +1,59 @@
 {
-  "work_list_source": "WIKIPEDIA_WSJ_LIST",
+  "work_list_sources": [
+    "WIKIPEDIA_WSJ_LIST",
+    "MADB_DATASET_1_2_22 (MADB-only serialization candidates)"
+  ],
   "contents_sources": [
     "MADB_DATASET_1_2_22",
     "ZEBRACK_INDEX"
   ],
-  "manga_master_rows": 797,
-  "print": 790,
-  "digital_only": 7,
+  "build_mode": "local_with_zebrack",
+  "manga_master_rows": 807,
+  "from_wikipedia": 797,
+  "madb_only_candidates_in_master": 10,
+  "madb_only_serialization_candidates_total": 21,
+  "edition_scope": {
+    "print": 799,
+    "print_then_digital": 1,
+    "digital_only": 6,
+    "digital_after_print": 1
+  },
   "by_determination_status": {
     "possible_serialization": 2,
-    "probable_serialization": 771,
-    "unresolved": 24
+    "probable_serialization": 788,
+    "unresolved": 17
   },
-  "start_end_checks": {
-    "absent/absent": 5,
-    "absent/present": 5,
-    "present/absent": 7,
+  "start_end_appearance": {
+    "absent/absent": 1,
+    "absent/present": 3,
+    "present/absent": 3,
+    "present/absent_latest_recent_irregular": 2,
     "present/no_contents_data": 1,
-    "present/not_applicable": 2,
-    "present/present": 775,
-    "present/present_recent_irregular": 2
+    "present/not_applicable": 1,
+    "present/present": 786
   },
-  "publication_records": 55766,
-  "serialization_periods": 1016,
+  "publication_records": {
+    "madb_derived": 41884,
+    "zebrack_derived": 12520,
+    "unique_work_issue_pairs": 50082,
+    "stored_in_repository": 41884,
+    "local_only_not_committed": 12520
+  },
+  "candidate_links": {
+    "exact_title:linked": 615,
+    "exact_title:rejected": 2,
+    "title_prefix:linked": 44,
+    "title_prefix:rejected": 36,
+    "creator_and_period:linked": 34,
+    "creator_and_period:rejected": 1
+  },
+  "candidates_linked_to_multiple_works": 0,
+  "publication_rows_assigned_to_multiple_works": 54,
+  "serialization_periods": 1298,
+  "field_verifications": 3164,
   "issues_with_contents": {
     "MADB_DATASET_1_2_22": 2371,
     "ZEBRACK_INDEX": 600
   },
-  "note": "manga_master は Wikipedia 一覧を作品リストとし、目次で開始号・終了号の掲載を照合したもの。全件 verification_level U。行数を確定した連載作品数として扱わない。"
+  "note": "全件 verification_level U。行数を確定した連載作品数として扱わない。"
 }

@@ -67,7 +67,7 @@ def test_black_clover_end_from_list_not_reference_date(manga):
     """ブラッククローバーは Wikipedia 上 2023年38号で本誌終了（移籍）。MADB 目次は 2017年33号までなので終了号の照合は未了。"""
     m = manga["ブラッククローバー"]
     assert m["last_serialization_issue_id"] == "JUMP-2023-38"
-    assert m["end_issue_check"] in ("no_contents_data", "present")
+    assert m["end_issue_appearance"] in ("no_contents_data", "present")
     assert m["verification_level"] == "U"
 
 

@@ -42,6 +42,10 @@ def main() -> int:
     sid = ap.parse_args().source_id
     wiki_path = INTERIM / "wikipedia_wsj_list.csv"
     if not wiki_path.exists():
+        import os
+        if os.environ.get("JC_STRICT") == "1":
+            print("ERROR: wikipedia list not available (strict mode)")
+            return 2
         print("wikipedia list not available; skip")
         return 0
     issues = read_csv(MASTER / "issue_master.csv")

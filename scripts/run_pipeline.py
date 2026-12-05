@@ -20,7 +20,8 @@ STEPS = [
     ["scripts/normalize/parse_wikipedia_list.py"],
     ["scripts/normalize/parse_zebrack_index.py"],
     ["scripts/reconcile/reconcile_candidates.py", "--source-id", "{sid}"],
-    ["scripts/normalize/build_wiki_master.py", "--source-id", "{sid}"],
+    ["scripts/normalize/build_integrated_master.py", "--source-id", "{sid}"],
+    ["scripts/reconcile/build_review_queue.py"],
     ["scripts/validate/validate_master.py"],
     ["scripts/export/render_reports.py"],
 ]
@@ -29,11 +30,20 @@ STEPS = [
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--source-id", required=True)
+    ap.add_argument("--strict", action="store_true", help="入力不足をエラーにする（スキップして正常終了しない）")
+    ap.add_argument("--public-only", action="store_true",
+                    help="公開資料のみで作品照合を再計算し reports/public_only_build_summary.json に出力（master は上書きしない）")
     a = ap.parse_args()
+    import os
+    env = dict(os.environ)
+    if a.strict:
+        env["JC_STRICT"] = "1"
+    if a.public_only:
+        env["JC_PUBLIC_ONLY"] = "1"
     for step in STEPS:
         cmd = [sys.executable] + [s.format(sid=a.source_id) for s in step]
         print("+", " ".join(cmd[1:]), flush=True)
-        r = subprocess.run(cmd, cwd=ROOT)
+        r = subprocess.run(cmd, cwd=ROOT, env=env)
         if r.returncode:
             return r.returncode
     return 0
